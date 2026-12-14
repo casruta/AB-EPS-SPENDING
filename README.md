@@ -49,9 +49,14 @@ Frequency and severity can also move in opposite directions. Edmonton’s violen
 
 **Level 1 and level 2 assaults accounted for 92% of the net increase** in the violent-crime rate from 2019 to 2025. Robbery fell.
 
+**What do the levels mean?** [Statistics Canada](https://www23.statcan.gc.ca/imdb/p3VD.pl?CLV=1&CPV=1.1&CST=01012015&CVD=257742&D=1&Function=getVD&MLV=3&TVD=257740) uses these labels nationally to group police reports. The Criminal Code describes the offences without numbering them by level.
+
+- **Level 1** means common assault ([section 266](https://laws-lois.justice.gc.ca/eng/acts/C-46/section-266.html)). An example is deliberately shoving someone without their consent and causing no injury.
+- **Level 2** covers assault involving bodily harm, choking, suffocation or strangulation. It also includes carrying, using or threatening to use a weapon or imitation weapon during an assault ([section 267](https://laws-lois.justice.gc.ca/eng/acts/C-46/section-267.html)).
+
 ![Changes across all 23 violent offence categories. Level 1 and 2 assaults rose the most and robbery fell the most.](figures/02-violence-mix.png)
 
-**Figure 3. Changes in incidents per 100,000 residents.** Level 2 assault involves a weapon or bodily harm. Rounded offence rates can sum to a slightly different total. [Chart data](output/tables/fig2_violence_mix.csv) · [Selected offences, including homicide](data/clean/crime_selected_offences.csv) · [Offence definitions and rates](https://doi.org/10.25318/3510018301-eng)
+**Figure 3. Changes in incidents per 100,000 residents.** Rounded offence rates can sum to a slightly different total. [Chart data](output/tables/fig2_violence_mix.csv) · [Selected offences, including homicide](data/clean/crime_selected_offences.csv) · [Offence definitions and rates](https://doi.org/10.25318/3510018301-eng)
 
 ## 4. Did violent crime fall after a budget increase?
 
