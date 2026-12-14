@@ -1,7 +1,7 @@
 """Render the root README to a searchable and linked print PDF.
 
 Requires Python 3 with lxml, Playwright and PyMuPDF, Pandoc and modern Chromium/Chrome
-(131+ for CSS page numbers). Fontconfig embeds specified fonts when available. Use
+(131+ for CSS page numbers). Fonts are bundled under docs/fonts. Use
 CHROMIUM_BIN, --chrome, or a browser installed on PATH. Files given with a
 relative path are interpreted from the repository root.
 
@@ -31,22 +31,15 @@ def browser(explicit,playwright_path):
    if v.returncode==0 and re.search(r'(?:Chrome|Chromium)\s+\d+',v.stdout):return s
   except (OSError,subprocess.SubprocessError):continue
  raise SystemExit('No supported Chromium executable found. Install Chromium or set CHROMIUM_BIN.')
-def embed_fonts():
- if not shutil.which('fc-match'): return ''
+def embed_fonts(offline=False):
  rules=[]
- for alias,names in [('ReportSerif',('Lora','Liberation Serif','DejaVu Serif')),('ReportSans',('IBM Plex Sans','Liberation Sans','DejaVu Sans'))]:
-  family=None
-  for name in names:
-   result=subprocess.run(['fc-match','-f','%{family}',name],capture_output=True,text=True)
-   if result.returncode==0 and name.lower() in result.stdout.lower():family=name;break
-  if not family:continue
-  for style,weight,italic in [('Regular',400,'normal'),('Bold',700,'normal'),('Italic',400,'italic'),('Bold Italic',700,'italic')]:
-   path=Path(subprocess.check_output(['fc-match','-f','%{file}',f'{family}:style={style}'],text=True).strip())
-   if not path.is_file() or path.suffix.lower() not in {'.ttf','.otf','.woff','.woff2'}:continue
-   kind=path.suffix.lower().lstrip('.')
-   encoded=base64.b64encode(path.read_bytes()).decode('ascii')
-   rules.append(f'@font-face{{font-family:{alias};font-style:{italic};font-weight:{weight};src:url(data:font/{kind};base64,{encoded})}}')
+ for alias,weight,name in [('Inter',400,'Inter_400Regular.ttf'),('Inter',700,'Inter_700Bold.ttf'),
+                           ('JetBrains Mono',400,'JetBrainsMono-Regular.ttf')]:
+  path=Path('docs/fonts')/name
+  url=path.as_posix() if offline else 'data:font/ttf;base64,'+base64.b64encode((ROOT/path).read_bytes()).decode('ascii')
+  rules.append(f'@font-face{{font-family:"{alias}";font-weight:{weight};src:url("{url}")}}')
  return '\n'.join(rules)
+
 def parse_gfm(source):
  # Dollar amounts occur throughout this study. TeX math starts with an explicit delimiter in projects that need it.
  return subprocess.check_output(['pandoc','--from=gfm-tex_math_dollars-tex_math_gfm','--to=html5','--wrap=none',str(source)],encoding='utf-8')
@@ -137,8 +130,8 @@ def make_index(source,dest):
   f=(ROOT/old).resolve();light=ROOT/'figures'/'print'/f.name
   if not f.is_file():raise ValueError(f'Unresolved chart in offline HTML: {old}')
   if f.parent==ROOT/'figures' and light.is_file():
-   img.getparent().replace(img,pic);etree.SubElement(pic,'source',{'media':'(prefers-color-scheme: dark)','srcset':old})
-   img.set('src',light.relative_to(ROOT).as_posix());pic.append(img)
+   img.getparent().replace(img,pic);etree.SubElement(pic,'source',{'media':'print','srcset':light.relative_to(ROOT).as_posix()})
+   pic.append(img)
  for table in doc.xpath('.//table'):
   wrap=html.Element('div',{'class':'table-wrap','role':'region','aria-label':'Results table','tabindex':'0'})
   table.getparent().replace(table,wrap);wrap.append(table)
@@ -147,7 +140,7 @@ def make_index(source,dest):
   u=urlsplit(link.get('href'))
   if not u.scheme and not u.netloc and u.path:
    if u.path.startswith('/') or '..' in Path(u.path).parts:raise ValueError('Nonportable project link in web index: '+u.path)
- style="""*{box-sizing:border-box}html{color-scheme:light dark;scroll-behavior:auto}body{--ink:#192838;--muted:#485e6c;--paper:#fff;--accent:#135c7c;--edge:#d7e1e4;--panel:#f2f6f7;margin:0;color:var(--ink);background:var(--paper);font:17px/1.6 Georgia,'Times New Roman',serif}.wrap{display:grid;grid-template-columns:minmax(145px,13.5rem) minmax(0,45rem);gap:3rem;align-items:start;justify-content:center;padding:2.4rem 2rem 4rem}.contents{position:sticky;top:1rem;font:14px/1.45 system-ui,sans-serif;color:var(--muted);border-top:2px solid var(--accent);padding-top:.45rem;}.contents-title{text-transform:uppercase;font-weight:bold;letter-spacing:.07em}.contents ul{padding:0;list-style:none}.contents{max-height:calc(100vh - 2rem);overflow:auto}.contents li{margin:.55rem 0}.report{min-width:0}h1,h2{line-height:1.16;letter-spacing:-.025em}h1{font-size:clamp(2.15rem,4.1vw,3.3rem);margin:.1rem 0 1rem}h2{font-size:1.85rem;margin:2.25rem 0 .7rem}a{color:var(--accent);text-underline-offset:.14em;overflow-wrap:break-word}p{margin:.65rem 0}img{width:100%;height:auto;display:block}.table-wrap{overflow:auto;margin:1.15rem 0}table{font:0.88rem/1.4 system-ui,sans-serif;border-collapse:collapse;width:100%;border-block:1px solid var(--edge)}th,td{padding:.48rem .55rem;text-align:left;border-bottom:1px solid var(--edge);vertical-align:top}thead,tr:nth-child(even){background:var(--panel)}li{margin:.45rem 0}code{font-size:.88em}.report>p:first-of-type,.report>p:nth-of-type(2){font:0.94rem/1.5 system-ui,sans-serif;color:var(--muted)}:focus-visible{outline:2px solid var(--accent);outline-offset:3px}@media(prefers-color-scheme:dark){body{--ink:#e5edf4;--muted:#a9bbc7;--paper:#0d1117;--accent:#74c8ef;--edge:#31414d;--panel:#17212b}}@media(max-width:850px){.wrap{display:flex;flex-direction:column;align-items:stretch;padding:1rem;gap:1.5rem}.report{width:100%;max-width:100%}.contents{position:static;width:100%}.contents{max-height:none}.contents ul{display:block}.contents li{margin:.15rem 0}}@media print{body{--ink:#111;--paper:#fff;--muted:#555;--edge:#ccc;--panel:#f4f4f4;--accent:#13495d;font-size:11pt}.contents{display:none}.wrap{display:block;padding:0}.table-wrap{overflow:visible}img,table{break-inside:avoid}}"""
+ style=embed_fonts(offline=True)+"""*{box-sizing:border-box}html{color-scheme:light;scroll-behavior:auto}body{--ink:#0b0c0f;--muted:#5e5f66;--paper:#f7f4ed;--accent:#1a3a6e;--edge:#d8d1c2;--panel:#efece5;margin:0;color:var(--ink);background:var(--paper);font:17px/1.6 Inter,sans-serif}.wrap{display:grid;grid-template-columns:minmax(145px,13.5rem) minmax(0,45rem);gap:3rem;align-items:start;justify-content:center;padding:2.4rem 2rem 4rem}.contents{position:sticky;top:1rem;font:14px/1.45 Inter,sans-serif;color:var(--muted);border-top:2px solid var(--accent);padding-top:.45rem;}.contents-title{text-transform:uppercase;font-weight:bold;letter-spacing:.07em}.contents ul{padding:0;list-style:none}.contents{max-height:calc(100vh - 2rem);overflow:auto}.contents li{margin:.55rem 0}.report{min-width:0}h1,h2{line-height:1.16;letter-spacing:-.025em}h1{font-size:clamp(2.15rem,4.1vw,3.3rem);margin:.1rem 0 1rem}h2{font-size:1.85rem;margin:2.25rem 0 .7rem}a{color:var(--accent);text-underline-offset:.14em;overflow-wrap:break-word}p{margin:.65rem 0}img{width:100%;height:auto;display:block}.table-wrap{overflow:auto;margin:1.15rem 0}table{font:0.88rem/1.4 Inter,sans-serif;border-collapse:collapse;width:100%;border-block:1px solid var(--edge)}th,td{padding:.48rem .55rem;text-align:left;border-bottom:1px solid var(--edge);vertical-align:top}thead,tr:nth-child(even){background:var(--panel)}li{margin:.45rem 0}code,.contents-title{font-family:"JetBrains Mono",monospace;font-size:.88em}h2{color:var(--accent)}.report>p:first-of-type,.report>p:nth-of-type(2){font:0.94rem/1.5 Inter,sans-serif;color:var(--muted)}:focus-visible{outline:2px solid var(--accent);outline-offset:3px}@media(max-width:850px){.wrap{display:flex;flex-direction:column;align-items:stretch;padding:1rem;gap:1.5rem}.report{width:100%;max-width:100%}.contents{position:static;width:100%}.contents{max-height:none}.contents ul{display:block}.contents li{margin:.15rem 0}}@media print{body{--ink:#111;--paper:#fff;--muted:#555;--edge:#ccc;--panel:#f4f4f4;--accent:#13495d;font-size:11pt}.contents{display:none}.wrap{display:block;padding:0}.table-wrap{overflow:visible}img,table{break-inside:avoid}}"""
  index='<!DOCTYPE html><html lang="en-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'+h.escape(t)+'</title><style>'+style+'</style></head><body><div class="wrap">'+html.tostring(nav,encoding='unicode',method='html')+html.tostring(doc,encoding='unicode',method='html')+'</div></body></html>'
  dest.write_text(index+'\n',encoding='utf8')
 def verify_and_save(target,out,content):
