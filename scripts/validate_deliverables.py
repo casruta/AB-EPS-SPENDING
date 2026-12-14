@@ -104,7 +104,7 @@ def figure_files(root=ROOT):
 class ReportHTML(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
-        self.headings, self.links, self.images, self.dark_images = [], set(), [], []
+        self.headings, self.links, self.images, self.print_images = [], set(), [], []
         self.heading = None
         self.tables = 0
 
@@ -117,7 +117,7 @@ class ReportHTML(HTMLParser):
         elif tag == "img":
             self.images.append(a.get("src"))
         elif tag == "source" and a.get("srcset"):
-            self.dark_images.append(a["srcset"])
+            self.print_images.append(a["srcset"])
         elif tag == "table":
             self.tables += 1
 
@@ -196,8 +196,8 @@ def check():
     offline.feed((ROOT / "index.html").read_text(encoding="utf8"))
     require(offline.headings == headings and offline.tables == table_count,
             "Offline HTML headings or tables differ from README")
-    require(offline.images == [f"figures/print/{f}" for f, _ in FIGURES]
-            and offline.dark_images == [f"figures/{f}" for f, _ in FIGURES],
+    require(offline.images == [f"figures/{f}" for f, _ in FIGURES]
+            and offline.print_images == [f"figures/print/{f}" for f, _ in FIGURES],
             "Offline HTML figures differ from README inventory")
     require(set(LINK.findall(readme)) - {f"figures/{f}" for f, _ in FIGURES} <= offline.links,
             "A README reference is missing from the offline HTML")
