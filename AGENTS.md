@@ -8,3 +8,9 @@ Use the [research harness](docs/data-analysis-harness.md), its [tool selection w
 - Start each subject with a verb and name the specific change, such as `Move source acquisition scripts into scripts/source` or `Document the repository folder layout`. Use the commit body when the reason for the change, the source vintage, or verification needs explanation.
 - Review the commit list alongside the PR diff. Each subject should describe its staged files, and each commit should leave the affected workflow usable.
 - Squash a PR that delivers one coherent change. Use Rebase and merge when a PR contains multiple reviewed commits whose messages should appear separately on `main`.
+
+## Applying the harness
+
+This study uses [the pinned harness](https://github.com/casruta/data-analysis-harness/tree/24b471dc2aa4a2d7927d1dae048af6ef26ce0492) under docs. Follow its [public records checks](docs/PUBLIC_RECORDS.md) and [chart guide](docs/DATA_VISUALIZATION_STYLE.md). The study protocol takes precedence on jurisdiction. Use municipal primary records for police budgets and accounts, Statistics Canada for service crime rates and prices, and Alberta records for provincial context. Keep research literature separate from observed data. Never substitute a provincial total for a police service.
+
+Use the existing Python pipeline for the matched panel and independent arithmetic checks for the report. Preserve source manifests and SHA-256 values. Investigate changes before refreshing data. Run `python scripts/verify_release.py` on each change and the full source and notebook checks before release. Review the rendered report for legibility and unsupported causal claims.
