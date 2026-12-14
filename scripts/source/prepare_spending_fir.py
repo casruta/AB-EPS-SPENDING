@@ -4,7 +4,7 @@ from pathlib import Path
 import argparse, csv, hashlib, io, json, re, zipfile
 from urllib.request import Request, urlopen
 
-ROOT=Path(__file__).resolve().parents[1]
+ROOT=Path(__file__).resolve().parents[2]
 CATALOG="https://open.alberta.ca/api/3/action/package_show?id=cde4c4fd-a0b2-4816-af43-13de7a3fd3e3"
 ID='cde4c4fd-a0b2-4816-af43-13de7a3fd3e3'
 def save(path,columns,rows):

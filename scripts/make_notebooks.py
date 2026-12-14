@@ -39,7 +39,7 @@ required = ("ucr_extract.csv.gz", "csi_extract.csv.gz", "ucr_table_metadata.csv"
 if any(not (extracts / name).is_file() for name in required):
     cache = Path(os.environ.get("EDM_RAW_CACHE", root / "work/source-cache"))
     print("Rebuilding the crime extracts. Download size is about 303 MB if the cache is empty.")
-    run("fetch_crime.py", "--cache", cache)
+    run("source/fetch_crime.py", "--cache", cache)
 else:
     print("Found the archived crime extracts and metadata. No crime download needed.")
 if not (root / "data/raw/province/statcan_10100005_20261126.zip").is_file():

@@ -13,7 +13,7 @@ import urllib.request
 import zipfile
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 IDS = {'35100183': 'ucr', '35100190': 'csi'}
 GEOS = [b'Alberta [48]', b'Calgary, Alberta, municipal [48014]', b'Edmonton, Alberta, municipal [48033]']
 GEO_PATTERN = re.compile(rb'^"\d{4}",(?:"' + rb'"|"'.join(re.escape(g) for g in GEOS) + rb'"),')
