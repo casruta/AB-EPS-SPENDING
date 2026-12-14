@@ -98,6 +98,7 @@ def main():
 
     print("Checking the files as published.", flush=True)
     run(ROOT, "validate_deliverables.py")
+    run(ROOT, "audit_records.py")
     run(ROOT, "report_tables.py", "--check")
     run(ROOT, "budget_and_crime.py")
     with tempfile.TemporaryDirectory(prefix="edmonton-report-") as temp:
@@ -106,6 +107,7 @@ def main():
             ".git", ".venv", "venv", "__pycache__", ".ipynb_checkpoints", "work"))
         if full:
             run(built, "ensure_source_files.py")
+            run(built, "audit_records.py", "--full")
             for script in CLEAN:
                 run(built, script)
         for script in ["test_crime.py", "analyse.py", "trajectory_checks.py"]:

@@ -21,3 +21,9 @@ Study snapshot, 10 December 2026. Monetary data are nominal Canadian dollars bef
 The [harness version](https://github.com/casruta/data-analysis-harness/tree/50d6361648d69e432feb324bd275fcac9f137adb) is archived under this directory. The study extends its usual federal and provincial source rule to the municipal public records and research literature specifically requested. The municipal source is preferred for what the city actually spent, Statistics Canada for comparable crime, and primary articles or official technical reports for published study estimates.
 
 Python's CSV and ZIP readers and official table downloads retained observation labels, units and status flags. Tabular municipal records were checked at the named page or spreadsheet field and against independent publications. The team used pandas for joins, NumPy/SciPy for association, statsmodels for interval estimation and Matplotlib for charting. Independent code recomputed the principal Edmonton coefficients from the unjoined sources. No previously unvalidated package was promoted to a general harness default.
+
+## Snapshot verification
+
+The [offline register](../data/sources.csv) covers prices, staffing, grant rows and the consolidated spending vector. The [download register](../data/downloaded_sources.csv) covers both crime extracts and the provincial archive. The registers describe the study selections. Run `python scripts/audit_records.py --full` after acquisition. The release check also rebuilds the analysis with `--from-source`.
+
+Municipal publishers retain their own identifiers in the [EPS manifest](../data/metadata/spending/eps_manifest.csv). The offline check verifies the transcribed file hashes and connects each EPS cell to its source and locator. Original municipal documents are external. A matching extract hash cannot establish that every transcription was correct. Compare the cited pages before changing a cell.
