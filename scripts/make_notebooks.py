@@ -102,12 +102,12 @@ md("### Check major assumptions\n\nDrop entire raw years before forming differen
 code("""print(s.query("series==@BASE and outcome=='violent' and variant in ['omit pandemic','province CPI','before 2020']").loc[:,["variant","timing","n","pearson_r"]].round(3).to_string(index=False))
 print(a.query("outcome=='violent' and timing in ['same year','next year']").loc[:,["series","timing","n","pearson_r","spearman_rho"]].round(3).to_string(index=False))
 print(pd.read_csv(tables/"omitted_years.csv").query("series==@BASE and outcome=='violent'").groupby("timing").pearson_r.agg(["min","max"]).round(3).to_string())"""),
-md("### Violent crime after a budget increase\n\nEach row compares the violent-crime rate before a budget increase with the rate in the budget year and the year after it. The net change compares the final rate with the starting rate. The first year is the budget year. [Year-by-year observations](../output/tables/budget_and_crime_by_year.csv)."),
+md("### Annual budget and violent-crime rate changes\n\nEach chart row compares the year with the previous year. Budget changes use the approved gross operating budget in current dollars and after adjusting for Edmonton CPI. Violent crime is measured as a rate per 100,000 residents. The separate outcome counts follow nominal budget increases that have a full year of follow-up. [Year-by-year observations](../output/tables/budget_and_crime_by_year.csv)."),
 code("""run("budget_and_crime.py", "--write")
 display(pd.read_csv(tables / "increase_outcomes.csv"))
 from figures import render
 render()
-chart("03-crime-after-budget-increases.png", "The violent-crime rate fell in both years after four of thirteen Edmonton police budget increases.")"""),
+chart("03-crime-after-budget-increases.png", "Annual percentage changes in Edmonton’s nominal budget, inflation-adjusted budget and violent-crime rate, 2011–2025.")"""),
 md("### Timing, slowdowns and comparison cities\n\nEach dot represents a spending year. The following-year comparison ends in 2024. Check the [annual pairs](../output/tables/fig3_pairs.csv), [six episodes](../output/tables/readme_3_slowdowns.csv) and [city figures](../output/tables/readme_4_geographies.csv)."),
 code("""chart("04-spending-and-violence.png", "The same-year association weakens without 2022. The following-year relationship is nearly flat.")
 chart("05-slowdowns.png", "The rate fell in two of three cases in each spending group.")

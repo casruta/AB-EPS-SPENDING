@@ -80,7 +80,9 @@ The same-year result is sensitive to timing. Dropping the 2022 spending-change p
 
 ## Budget increases and subsequent crime declines
 
-This descriptive follow-up uses the recorded gross operating budget, separate from the original analysis of actual spending. Run `python scripts/budget_and_crime.py --write` to rebuild the annual comparison. The adjusted budget uses Edmonton CPI at 2025 prices and the EPS service population. For each increase ending in year t, compare the crime rate in t with t−1 and in t+1 with t. Both comparisons must be strict declines for a two-year fall. The last year has blank follow-up fields. Results describe overlapping observations.
+Run `python scripts/budget_and_crime.py --write` to rebuild the [annual comparison](../output/tables/budget_and_crime_by_year.csv). Figure 4 compares each year with the year before. It uses the total approved gross operating budget in current dollars (`budget_change_pct`) and after adjustment with Edmonton CPI (`real_budget_change_pct`). The separate real budget per resident series also divides the adjusted total by the EPS service population. The crime column shows the percentage change in the police-reported violent-crime rate per 100,000 residents.
+
+The follow-up counts increases in the approved budget in current dollars. For an increase in year t, the rate change in the budget year compares t with t−1 (`violent_same_change_pct`), the year after compares t+1 with t (`violent_next_change_pct`), and the change from before the increase to one year after compares t+1 directly with t−1 (`violent_net_change_pct`). Both annual comparisons must be strict declines to count as two consecutive falls. The last year has blank follow-up fields. Results describe overlapping observations.
 
 
 ## Reading the seven figures

@@ -63,13 +63,21 @@ A recorded increase can also reflect changes in reporting or investigation. For 
 
 ## 4. How often was the violent-crime rate lower a year after a budget increase?
 
-**After 7 of 13 budget increases, the rate finished below where it started.** It fell at least once in 12 cases and fell twice in 4. Each comparison starts in the year before Edmonton raised the gross operating budget and ends one year after the increase. [Outcome counts](output/tables/increase_outcomes.csv)
+**In 2024, Edmonton’s approved police budget rose 11.52% in current dollars and 8.52% after inflation, while the violent-crime rate fell 2.37%.**
 
-![Thirteen budget increases with annual and cumulative changes in Edmonton’s violent-crime rate. Seven ended lower and four saw two consecutive falls.](figures/03-crime-after-budget-increases.png)
+![Annual percentage changes in Edmonton’s nominal budget, inflation-adjusted budget and violent-crime rate, 2011–2025.](figures/03-crime-after-budget-increases.png)
 
-**Figure 4. Each row follows one increase in the approved budget in current dollars.** The rate fell 8 times in the budget year and 8 times the following year. Adjacent rows share years. The 2025 increase has no 2026 follow-up in this study. [Annual data](output/tables/budget_and_crime_by_year.csv) · [Budgets](review/spending.md) · [Crime rates](https://doi.org/10.25318/3510018301-eng)
+**Figure 4. Every row compares the budget year with the previous year.** The budget is the total approved gross operating budget. The crime rate is police-reported violent incidents per 100,000 residents. [Annual data](output/tables/budget_and_crime_by_year.csv) · [Budgets](review/spending.md) · [Crime rates](https://doi.org/10.25318/3510018301-eng)
 
-For example, the rate fell from 1,278 per 100,000 residents in 2010 to 1,212 in 2011, then rose to 1,226 in 2012. It finished lower despite rising in the second year. With only one budget decrease for comparison, these counts cannot establish what the increases achieved.
+**The violent-crime rate ended below its pre-increase level after 7 of 13 nominal budget increases with a following year of crime data.** It fell in the budget year in 8 cases, the year after in 8 cases, and both years in 4 cases. It fell at least once in 12 cases. The 2025 row shows the change from 2024. This study has no 2026 follow-up. [Outcome counts](output/tables/increase_outcomes.csv)
+
+For the 2024 budget increase, the follow-up compares the violent-crime rate over three windows.
+
+- The rate fell **2.37% in the budget year** (2023 to 2024).
+- It fell **2.51% in the year after** (2024 to 2025).
+- It fell **4.82% from before the increase to one year after** (2023 to 2025).
+
+The last comparison uses the 2023 and 2025 rates directly. Adjacent budget years share observations. With only one budget decrease for comparison, these counts cannot establish what the increases achieved.
 
 **What if we count actual spending after inflation and population growth?** Spending per resident rose in 10 eligible years. The rate fell in 7 of those years, fell the next year in 6, fell both years in 4 and finished below its starting point in 6. [Adjusted spending comparison](output/tables/increase_outcomes.csv)
 

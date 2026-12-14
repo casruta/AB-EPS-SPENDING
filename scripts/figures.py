@@ -170,34 +170,27 @@ def composition(bar, theme):
     return fig
 
 
-def budget_outcomes(data, theme):
-    rows = [r for r in data if r["budget_rose"] and r["violent_fell_next"] != ""]
-    lower = sum(r["violent_next_rate"] < r["violent_previous_rate"] for r in rows)
+def annual_budget_and_crime(rows, theme):
     fig = plt.figure(figsize=(6.4, 6.3))
-    header(fig, f"The rate ended lower in {lower} of {len(rows)} cases",
-           "Edmonton’s police-reported violent-crime rate after a budget increase.", theme)
-    ax = fig.add_axes([.035, .13, .93, .72])
+    header(fig, "Police budget and violent crime by year",
+           "Percentage change from the previous year in Edmonton.", theme)
+    ax = fig.add_axes([.035, .12, .93, .74])
     ax.set_axis_off()
     ax.set(xlim=(0, 1), ylim=(len(rows)-.45, -1.98))
-    positions = [.06, .235, .45, .66, .89]
-    for x, title in zip(positions, ["Budget\nyear", "Budget\nincrease", "Change in\nbudget year", "Change in\nnext year", "Two-year\nchange"]):
+    positions = [.09, .32, .56, .84]
+    for x, title in zip(positions, ["Budget\nyear", "Nominal\nbudget", "Budget after\ninflation", "Violent-crime\nrate"]):
         ax.text(x, -1.33, title, ha="center", va="center", size=LABEL, weight="bold")
-    ax.axvline(.345, color=theme["grid"], lw=1)
-    ax.axvline(.77, color=theme["grid"], lw=1)
+    ax.axvline(.18, color=theme["grid"], lw=1)
+    ax.axvline(.70, color=theme["grid"], lw=1)
     for i, row in enumerate(rows):
         ax.axhline(i-.5, color=theme["grid"], lw=.7)
         ax.text(positions[0], i, str(row["year"]), ha="center", va="center", size=LABEL)
-        for x, field in zip(positions[1:], ["budget_change_pct", "violent_same_change_pct",
-                                            "violent_next_change_pct", "violent_net_change_pct"]):
-            change = float(row[field])
-            total = field == "violent_net_change_pct"
-            if total:
-                ax.plot(x-.08, i, "v" if change < 0 else "^", color=theme["colors"][0], ms=7)
-            ax.text(x, i, signed(change, 2) + "%", ha="center", va="center",
-                    weight="bold" if total else "regular", size=LABEL)
-    footer(fig, "Annual changes compare with the year before. The last column compares the\n"
-           "following year with the year before the increase. Budget amounts use current dollars.\n"
-           "Sources  ·  EPS budgets and Statistics Canada crime rates", theme)
+        for x, field in zip(positions[1:], ["budget_change_pct", "real_budget_change_pct",
+                                            "violent_same_change_pct"]):
+            ax.text(x, i, signed(float(row[field]), 2) + "%", ha="center", va="center", size=LABEL)
+    footer(fig, "The approved gross operating budget is adjusted using Edmonton CPI.\n"
+           "The violent-crime rate is police-reported incidents per 100,000 residents.\n"
+           "Sources  ·  EPS budgets and Statistics Canada price and crime data", theme)
     return fig
 
 
@@ -346,7 +339,7 @@ def render():
         (spending, resources, "00-spending.png"),
         (trends, tr, "01-edmonton-trends.png"),
         (composition, bar, "02-violence-mix.png"),
-        (budget_outcomes, make(), "03-crime-after-budget-increases.png"),
+        (annual_budget_and_crime, make(), "03-crime-after-budget-increases.png"),
         (timing, dots, "04-spending-and-violence.png"),
         (slowdowns, episodes, "05-slowdowns.png"),
         (comparison, geos, "06-city-comparison.png"),

@@ -56,8 +56,11 @@ def make():
     for year in panel:
         cells = [r for r in read('data/raw/spending/eps_fiscal_cells.csv') if r['year']==str(year) and r['measure']=='gross' and r['status']=='budget' and r['source_id'] in ('cska2022','eps2022','eps2024','eps2025')]
         assert cells and all(D(r['original_text'].replace(',',''))*D(r['unit_multiplier'])==budget[year] for r in cells), year
+    def real_budget_total(y):
+        return budget[y] * D(panel[2025]['cpi']) / D(panel[y]['cpi'])
+
     def real_budget(y):
-        return budget[y]*D(panel[2025]['cpi'])/D(panel[y]['cpi'])/D(panel[y]['population'])
+        return real_budget_total(y) / D(panel[y]['population'])
     rows = []
     for y in range(2011,2026):
         r = dict(year=y,previous_budget_cad=budget[y-1],budget_cad=budget[y],budget_rose=int(budget[y]>budget[y-1]),
@@ -80,6 +83,7 @@ def make():
         r['violent_same_change_pct'] = change_pct(before, current)
         r['violent_next_change_pct'] = change_pct(current, following) if following != '' else ''
         r['violent_net_change_pct'] = change_pct(before, following) if following != '' else ''
+        r['real_budget_change_pct'] = change_pct(real_budget_total(y-1), real_budget_total(y))
         rows.append(r)
     return rows
 
@@ -120,6 +124,8 @@ if __name__ == '__main__':
     outcomes = [increase_outcomes(rows, key) for key in ('budget_rose', 'real_actual_per_resident_rose')]
     assert totals(rows, 'real_actual_per_resident_rose', 'violent') == (10, 7, 6, 4)
     assert [(r['fell_at_least_once'], r['finished_lower']) for r in outcomes] == [(12, 7), (9, 6)]
+    assert {r['year']: round(r['real_budget_change_pct'], 2) for r in rows
+            if r['year'] in (2022, 2024, 2025)} == {2022: D('-5.97'), 2024: D('8.52'), 2025: D('4.89')}
     assert rows[-1]['violent_net_change_pct'] == rows[-1]['violent_next_change_pct'] == ''
     resources = benchmarks()
     assert resources['additional_officers_nearest'] == 219
