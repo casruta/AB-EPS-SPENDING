@@ -1,7 +1,7 @@
 # Police spending and violent crime in Edmonton
 
 **An analysis of annual public records, 2010–2025**  
-10 December 2026 · Edmonton Police Service jurisdiction, with Calgary and Alberta comparisons
+14 December 2026 · Edmonton Police Service jurisdiction, with Calgary and Alberta comparisons
 
 [Printable report](output/edmonton-police-spending.pdf) · [Clean data](data/clean/) · [Executed Jupyter notebooks](notebooks/) · [Research protocol](docs/study-protocol.md)
 
@@ -23,11 +23,11 @@ A **crime rate** counts incidents recorded by police per 100,000 residents. It c
 
 ## 1. Did police spending keep pace with prices and population growth?
 
-**No. Edmonton spent about $33 less per resident in 2025 than in 2019**, after inflation. Total real spending grew more slowly than the population served. Over the full 2010–2025 period, real spending per resident rose 3.9%. [Spending, population and crime endpoints](output/tables/readme_1_endpoints.csv)
+**No. Edmonton spent about $33 less per resident in 2025 than in 2019**, after inflation. Total EPS operating spending rose 35.0% in current dollars and 13.4% after inflation. The population served grew 21.0%. Spending per resident rose 11.6% in current dollars but fell 6.3% in 2025 dollars, from $525 to $492. [Spending, population and crime endpoints](output/tables/readme_1_endpoints.csv)
 
 ![Total spending rose faster than prices but more slowly than prices and population combined. Sworn officers per resident fell 9.6%.](figures/00-spending.png)
 
-**Figure 1. What changed between 2019 and 2025?** Each bar compares the same measure across the two years. The percentages have different starting values and cannot be added. [Chart data](output/tables/fig0_spending.csv) · [EPS accounts](review/spending.md) · [Consumer prices](https://doi.org/10.25318/1810000501-eng) · [Officer counts](https://doi.org/10.25318/3510007701-eng)
+**Figure 1. What changed between 2019 and 2025?** Sworn staffing rose from 1,885 to 2,062 full-time equivalents. With the same population used for crime rates, that works out to 184.2 officers per 100,000 residents in 2019 and 166.5 in 2025, a 9.6% decline. [Chart data](output/tables/fig0_spending.csv) · [EPS accounts](review/spending.md) · [Consumer prices](https://doi.org/10.25318/1810000501-eng) · [Officer counts](https://doi.org/10.25318/3510007701-eng)
 
 **What would it have taken to match 2019?** Matching the 2019 ratios in 2025 would have required **$40.93 million more** in operating spending and about **219 more sworn officers**. These benchmarks hold the 2019 ratios constant. [Calculations](output/tables/eps_benchmarks.csv) · [Population and staffing definitions](review/prices-and-personnel.md)
 
@@ -47,16 +47,18 @@ Frequency and severity can also move in opposite directions. Edmonton’s violen
 
 ## 3. Which offences contributed most to the rise in the violent-crime rate?
 
-**Level 1 and level 2 assaults accounted for 92% of the net increase** in the violent-crime rate from 2019 to 2025. Robbery fell.
+**Level 1 and level 2 assaults accounted for 92% of the net increase** in the violent-crime rate from 2019 to 2025. The two rates together rose by 85.50 incidents per 100,000 residents. The overall rate rose by 92.88 after declines in robbery and other offences offset some increases.
 
 **What do the levels mean?** [Statistics Canada](https://www23.statcan.gc.ca/imdb/p3VD.pl?CLV=1&CPV=1.1&CST=01012015&CVD=257742&D=1&Function=getVD&MLV=3&TVD=257740) uses these labels nationally to group police reports. The Criminal Code describes the offences without numbering them by level.
 
 - **Level 1** means common assault ([section 266](https://laws-lois.justice.gc.ca/eng/acts/C-46/section-266.html)). An example is deliberately shoving someone without their consent and causing no injury.
 - **Level 2** covers assault involving bodily harm, choking, suffocation or strangulation. It also includes carrying, using or threatening to use a weapon or imitation weapon during an assault ([section 267](https://laws-lois.justice.gc.ca/eng/acts/C-46/section-267.html)).
 
-![Changes across all 23 violent offence categories. Level 1 and 2 assaults rose the most and robbery fell the most.](figures/02-violence-mix.png)
+**Which offences grew faster?** Police recorded 36.3% more level 1 assaults and 37.9% more level 2 assaults. After accounting for population growth, the rates rose 12.7% and 14.0%. Extortion reports doubled from 141 to 282. Its rate rose 65.2%, adding 8.99 incidents per 100,000 residents compared with 51.17 for level 1 assault.
 
-**Figure 3. Changes in incidents per 100,000 residents.** Rounded offence rates can sum to a slightly different total. [Chart data](output/tables/fig2_violence_mix.csv) · [Selected offences, including homicide](data/clean/crime_selected_offences.csv) · [Offence definitions and rates](https://doi.org/10.25318/3510018301-eng)
+![Rates for 23 offences in 2019 and 2025, ranked by the difference per 100,000. Common assault contributed the most. Extortion grew faster in percentage terms.](figures/02-violence-mix.png)
+
+**Figure 3. Changes in incidents per 100,000 residents.** The bars show how much each offence added to or subtracted from the overall rate. Growth compares each change with its own 2019 rate. Small starting counts can produce large percentages. Published rates are rounded separately. [Chart data](output/tables/fig2_violence_mix.csv) · [Selected offences, including homicide](data/clean/crime_selected_offences.csv) · [Offence definitions and rates](https://doi.org/10.25318/3510018301-eng)
 
 ## 4. Did violent crime fall after a budget increase?
 
@@ -113,6 +115,8 @@ Calgary had different crime trends going into 2019. Its violent-crime rate rose 
 [Local evaluation evidence](review/context.md) · [Study design](docs/study-protocol.md)
 
 ## Detailed results and checks
+
+**Does the starting year matter?** Real spending per resident fell 5.7% from 2018 to 2025 but rose 3.9% from 2010 to 2025. Comparing the 2017–2019 and 2023–2025 annual averages, real spending per resident fell 8.1% and the violent-crime rate rose 9.3%. The earlier years cross changes in police reporting and service boundaries. [Alternative periods and annual changes](output/tables/baseline_windows.csv) · [Comparison review](review/comparisons.md) · [Verified figures](headlines.txt) · [Calculation records](claims.json)
 
 The [full results](output/tables/) include [checks for influential years and fiscal-year alignment](output/tables/additional_checks.csv), the [complete model estimates](output/tables/associations.csv), and the [geographic comparison and pair counts](output/tables/readme_4_geographies.csv). The three Alberta spending series use the same provincial crime rate. Municipal grants are a financing flow already reflected in consolidated accounts. [Provincial accounting scope](docs/sources.md)
 
