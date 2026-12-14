@@ -92,3 +92,9 @@ Figure numbers follow the questions. The file names of the original three charts
 The [outcome counts](../output/tables/increase_outcomes.csv) count at least one decline when either annual comparison falls. A lower endpoint compares t+1 directly with t−1. An increase in actual real per-resident spending uses the same tests as a budget increase, with its own eligible years. These overlapping comparisons are descriptive additions to the original protocol.
 
 The [benchmarks](../output/tables/eps_benchmarks.csv) apply the unrounded 2019 real expense and sworn officer ratios to the 2025 EPS population, then subtract actual 2025 levels. The staffing difference is rounded to the nearest officer. The personnel share divides the change in personnel costs by the change in gross operating expense, using both years from the 2025 EPS annual report. All calculations use the existing source vintage.
+
+### Checking EPS finances independently
+
+Run `python scripts/audit_finance.py`. For 2010–2025 it reads both gross cells from the selected annual source, applies each cell’s dollar multiplier and checks the approved budget and actual expenses separately. It multiplies each total by the ratio of 2025 Edmonton CPI to that year's CPI, then divides by the service population. Year-over-year change uses the previous year's value as the denominator.
+
+The [reconciliation table](../data/clean/spending_reconciliations.csv) preserves alternative figures. In 2024 the variance report lists $563.871 million in actual expenses. The two annual reports agree on $564.376 million, the study value. The $505,000 difference does not affect approved budgets.
