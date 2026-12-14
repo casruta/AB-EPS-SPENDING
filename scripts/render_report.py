@@ -184,6 +184,8 @@ def main():
    page=b.new_page()
    page.emulate_media(media='print')
    page.goto(report_html.as_uri(),wait_until='load',timeout=45000)
+   # Chromium can skip fonts used only in print margin boxes.
+   page.evaluate("""document.fonts.load('8pt "JetBrains Mono"').then(()=>true)""")
    page.evaluate("document.fonts.ready.then(()=>true)")
    if not page.evaluate("Array.from(document.images).every(i=>i.complete && i.naturalWidth>0)"):
     raise RuntimeError('A figure did not load in the print layout')
