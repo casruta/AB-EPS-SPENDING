@@ -21,8 +21,8 @@ FIGURES = [
     ("05-slowdowns.png", "readme_3_slowdowns.csv"),
     ("06-city-comparison.png", "readme_4_geographies.csv"),
 ]
-TABLES = ["readme_1_endpoints.csv", "readme_2_budget_declines.csv",
-          "readme_3_slowdowns.csv", "readme_4_geographies.csv"]
+RESULT_CSVS = ["readme_1_endpoints.csv", "readme_2_budget_declines.csv",
+               "readme_3_slowdowns.csv", "readme_4_geographies.csv"]
 NOTEBOOKS = {
     "01-source-cleaning.ipynb": [],
     "02-levels-and-offences.ipynb": [name for name, _ in FIGURES[:3]],
@@ -61,19 +61,16 @@ def markdown_inventory(body):
     blocks = re.split(r"\n\s*\n", body.strip())
     images = [(i, m) for i, b in enumerate(blocks)
               if (m := re.fullmatch(r"!\[([^\]]+)\]\(([^)]+)\)", b.strip()))]
-    tables = [i for i, b in enumerate(blocks) if b.lstrip().startswith("|")]
-    require((len(images), len(tables)) == (len(FIGURES), len(TABLES)),
-            f"The README must include {len(FIGURES)} result figures and {len(TABLES)} tables.")
+    require(len(images) == len(FIGURES), f"The README must include {len(FIGURES)} result figures.")
     for no, ((i, match), (name, data)) in enumerate(zip(images, FIGURES), 1):
         alt, src = match.groups()
         require(src == f"figures/{name}" and len(alt.split()) >= 6, f"Figure {no} path or alt text")
         caption = blocks[i + 1]
         require(re.match(rf"\*\*Figure {no}\. \S", caption), f"Missing adjacent Figure {no} caption")
         source_note(caption, data)
-    for no, (i, data) in enumerate(zip(tables, TABLES), 1):
-        require(re.match(rf"\*\*Table {no}\. \S", blocks[i - 1]),
-                f"Missing adjacent Table {no} caption")
-        source_note(blocks[i + 1], data)
+    links = set(LINK.findall(body))
+    for data in RESULT_CSVS:
+        require(f"output/tables/{data}" in links, f"Missing linked results CSV: {data}")
     require(len(re.findall(r"^# ", body, re.M)) == 1, "Expected a single report title")
     headings = re.findall(r"^## (.+)$", body, re.M)
     for title in ("Abstract", "Executive summary", "How to read the numbers", "Sources and replication"):
@@ -81,7 +78,7 @@ def markdown_inventory(body):
     questions = re.findall(r"^## (\d+)\. .+\?$", body, re.M)
     require(questions == [str(i) for i in range(1, len(FIGURES) + 1)],
             "Expected seven numbered research questions in order")
-    return headings
+    return headings, sum(block.lstrip().startswith("|") for block in blocks)
 
 
 def figure_files(root=ROOT):
@@ -188,7 +185,7 @@ def check():
             "One of the two observed groups of slowdowns changed")
 
     readme = (ROOT / "README.md").read_text(encoding="utf8")
-    headings = markdown_inventory(readme)
+    headings, table_count = markdown_inventory(readme)
     docs = [ROOT / name for name in ("README.md", "AGENTS.md", "docs/sources.md", "docs/reproduction.md",
                                     "docs/study-protocol.md", "data/clean/README.md")]
     docs += sorted((ROOT / "review").glob("*.md")) + sorted((ROOT / "docs").glob("*publication*.md"))
@@ -197,7 +194,7 @@ def check():
     n_cells = notebooks()
     offline = ReportHTML()
     offline.feed((ROOT / "index.html").read_text(encoding="utf8"))
-    require(offline.headings == headings and offline.tables == len(TABLES),
+    require(offline.headings == headings and offline.tables == table_count,
             "Offline HTML headings or tables differ from README")
     require(offline.images == [f"figures/print/{f}" for f, _ in FIGURES]
             and offline.dark_images == [f"figures/{f}" for f, _ in FIGURES],

@@ -1,8 +1,7 @@
-"""Build the four reader-facing CSVs and check the GitHub Markdown tables.
+"""Build and verify the four reader-facing results CSVs.
 
-Run from any directory. Default mode writes only the CSVs and checks the README.
-With --check every file is read-only. Model outputs retain their published
-precision in the CSVs. Rounding and currency scaling apply only to Markdown.
+Run from any directory. With --check every file is read-only. The optional
+--readme argument checks an earlier Markdown report with embedded results tables.
 """
 from __future__ import annotations
 
@@ -218,16 +217,16 @@ def compare(actual, expected, location):
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--check", action="store_true", help="check committed CSVs without writing")
-    ap.add_argument("--readme", type=Path, default=ROOT / "README.md", help="Markdown report to check")
+    ap.add_argument("--readme", type=Path, help="check an earlier Markdown report with embedded results tables")
     args = ap.parse_args()
     tables = build()
-    markdown = markdown_tables(args.readme)
-    if len(markdown) != len(tables):
-        raise Mismatch(f"{args.readme.name} contains {len(markdown)} tables, expected {len(tables)}")
-    for no, (table, actual) in enumerate(zip(tables, markdown), 1):
-        pretty = [[canonical(v) for v in row] for row in [table.header, *table.display]]
-        compare(actual, pretty, f"{args.readme.name} table {no}")
-    # Validate all Markdown cells before writing any file.
+    if args.readme:
+        markdown = markdown_tables(args.readme)
+        if len(markdown) != len(tables):
+            raise Mismatch(f"{args.readme.name} contains {len(markdown)} tables, expected {len(tables)}")
+        for no, (table, actual) in enumerate(zip(tables, markdown), 1):
+            pretty = [[canonical(v) for v in row] for row in [table.header, *table.display]]
+            compare(actual, pretty, f"{args.readme.name} table {no}")
     for table in tables:
         path = OUTPUT / table.file
         if args.check:
