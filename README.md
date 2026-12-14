@@ -1,140 +1,140 @@
 # Police spending and violent crime in Edmonton
 
-**An analysis of annual public records, 2010–2025**  
-14 December 2026 · Edmonton Police Service jurisdiction, with Calgary and Alberta comparisons
+**This report examines police spending and recorded crime from 2010 to 2025.**
+We compare the area served by the Edmonton Police Service (EPS) with Calgary and Alberta. We published this report on 14 December 2026.
 
 [Printable report](output/edmonton-police-spending.pdf) · [Clean data](data/clean/) · [Executed Jupyter notebooks](notebooks/) · [Research protocol](docs/study-protocol.md)
 
 ## Abstract
 
-**Edmonton’s violent-crime rate fell in the budget year and again the next year for 4 of 13 police budget increases.** It fell in the budget year in 8 cases and in the following year in 8 cases. These groups overlap. We counted increases in the Edmonton Police Service (EPS) operating budget before adjusting for inflation.
+**In 4 of 13 cases, Edmonton’s violent-crime rate fell in the year the police budget rose and again the following year.** The rate fell in the budget year in 8 cases and in the following year in 8 cases. The 4 cases with consecutive declines count in both groups. We counted increases in the approved operating budget before adjusting for inflation.
 
 ## Executive summary
 
-**The records cannot tell us what another increase would achieve.** Across all 14 budget years with follow-up, 4 had declines in both years. Only one year had a budget cut, a 0.04% drop in 2022. A single cut gives us little basis for comparison.
+**The annual records cannot tell us whether a larger budget would reduce violent crime.** From 2011 to 2024, Edmonton raised the EPS operating budget every year except 2022, when it cut the budget by 0.04%. With only one small cut, we have little evidence of what would have happened without an increase.
 
-From 2019 to 2025, actual spending per resident fell 6.3% after inflation and the violent-crime rate rose 7.2%. Across the full study period, growth in spending per resident had little relationship with the following year’s change in violent crime.
+Between 2019 and 2025, inflation-adjusted police spending per resident fell 6.3% and the violent-crime rate rose 7.2%. Across the full study period, changes in spending per resident told us little about how the violent-crime rate changed the following year.
 
 ## How to read the numbers
 
-A **budget** is the amount approved. **Spending** is what EPS actually spent on operations. **Real spending per resident** converts those expenses to 2025 Canadian dollars using Edmonton consumer prices, then divides by the population EPS served. We use 2019 as the last full year before the pandemic and 2010–2025 for the longer record.
+The **budget** is the amount Edmonton approved for police operations. **Spending** is the amount EPS actually spent. To calculate **real spending per resident**, we use Edmonton consumer prices to express each year’s spending in 2025 Canadian dollars. We then divide by the population EPS served that year.
 
-A **crime rate** counts incidents recorded by police per 100,000 residents. It can fall even when police record more incidents if the population grows faster. A **slowdown** can mean a smaller rise or an outright fall. [Definitions and coverage](data/metadata/crime/data_dictionary.md) · [Financial records](review/spending.md)
+A **crime rate** is the number of incidents police recorded per 100,000 residents. If the population grows faster than the number of incidents, the rate falls even though police record more incidents. We use 2019 as a starting point because it was the last full year before the pandemic. [Definitions and coverage](data/metadata/crime/data_dictionary.md) · [Financial records](review/spending.md)
 
 ## 1. Did police spending keep pace with prices and population growth?
 
-**No. Edmonton spent about $33 less per resident in 2025 than in 2019**, after inflation. Total EPS operating spending rose 35.0% in current dollars and 13.4% after inflation. The population served grew 21.0%. Spending per resident rose 11.6% in current dollars but fell 6.3% in 2025 dollars, from $525 to $492. [Spending, population and crime endpoints](output/tables/readme_1_endpoints.csv)
+**After inflation, Edmonton spent about $33 less on policing per resident in 2025 than in 2019.** Total spending rose 35.0% before inflation and 13.4% after inflation. The population EPS served grew 21.0%, outpacing the increase in spending after inflation. Spending per resident rose 11.6% before inflation but fell 6.3% after inflation, from $525 to $492 in 2025 dollars. [Spending, population and crime in 2019 and 2025](output/tables/readme_1_endpoints.csv)
 
-![Total spending rose faster than prices but more slowly than prices and population combined. Sworn officers per resident fell 9.6%.](figures/00-spending.png)
+![From 2019 to 2025, Edmonton’s population grew faster than inflation-adjusted police spending and the number of sworn officers. Spending per resident fell 6.3% after inflation, and officers per 100,000 residents fell 9.6%.](figures/00-spending.png)
 
-**Figure 1. What changed between 2019 and 2025?** Sworn staffing rose from 1,885 to 2,062 full-time equivalents. With the same population used for crime rates, that works out to 184.2 officers per 100,000 residents in 2019 and 166.5 in 2025, a 9.6% decline. [Chart data](output/tables/fig0_spending.csv) · [EPS accounts](review/spending.md) · [Consumer prices](https://doi.org/10.25318/1810000501-eng) · [Officer counts](https://doi.org/10.25318/3510007701-eng)
+**Figure 1. Edmonton’s population grew faster than police staffing and inflation-adjusted spending.** The bars compare 2025 with 2019. The Edmonton Police Service increased sworn staffing from 1,885 to 2,062 full-time equivalents. Over the same period, the number of officers per 100,000 residents fell from 184.2 to 166.5, a drop of 9.6%. [Chart data](output/tables/fig0_spending.csv) · [EPS accounts](review/spending.md) · [Consumer prices](https://doi.org/10.25318/1810000501-eng) · [Officer counts](https://doi.org/10.25318/3510007701-eng)
 
-**What would it have taken to match 2019?** Matching the 2019 ratios in 2025 would have required **$40.93 million more** in operating spending and about **219 more sworn officers**. These benchmarks hold the 2019 ratios constant. [Calculations](output/tables/eps_benchmarks.csv) · [Population and staffing definitions](review/prices-and-personnel.md)
+**What would it have cost to maintain 2019 spending per resident?** In 2025, EPS would have needed another **$40.93 million** to match the purchasing power of its 2019 spending per resident. Matching the number of sworn officers per resident would have required the equivalent of about **219 additional full-time officers**. These comparisons do not establish how many officers Edmonton needs. [Calculations](output/tables/eps_benchmarks.csv) · [Population and staffing definitions](review/prices-and-personnel.md)
 
-**Where did the latest increase go?** Personnel accounted for **96.9%** of the 2024–2025 rise in operating spending. [EPS financial summary](https://2025.epsannualreport.ca/) · [Expense detail](data/clean/spending_operating_details.csv)
+**What accounted for the increase in spending from 2024 to 2025?** Personnel costs accounted for **96.9%** of the increase in operating expenses. [EPS financial summary](https://2025.epsannualreport.ca/) · [Expense detail](data/clean/spending_operating_details.csv)
 
 ## 2. Which crime rates rose or fell from 2019 to 2025?
 
-**Edmonton’s violent-crime rate rose 7.2%, while its nonviolent rate fell 27.9%.** Violent incidents rose faster than the rate because the population grew.
+**Edmonton’s violent-crime rate rose 7.2% from 2019 to 2025, while its nonviolent-crime rate fell 27.9%.** Police recorded 29.7% more violent incidents. The rate grew more slowly than the number of incidents because the population also grew.
 
-![Edmonton’s violent-crime rate ended 7.2% above its 2019 level. Real spending per resident and nonviolent crime ended below their 2019 levels.](figures/01-edmonton-trends.png)
+![The chart compares each year from 2010 to 2025 with 2019. In 2025, compared with 2019, the violent-crime rate was 7.2% higher, the nonviolent-crime rate was 27.9% lower and inflation-adjusted police spending per resident was 6.3% lower.](figures/01-edmonton-trends.png)
 
-**Figure 2. How far was each year from 2019?** Zero means the measure equalled its 2019 value. The lines show the full 2010–2025 record. [Chart data](output/tables/fig1_trends.csv) · [EPS accounts](review/spending.md) · [Crime records](https://doi.org/10.25318/3510018301-eng) · [Prices](https://doi.org/10.25318/1810000501-eng)
+**Figure 2. How did Edmonton’s police spending and crime rates compare with 2019?** The lines track inflation-adjusted police spending per resident and the rates of violent and nonviolent crime per 100,000 residents. For each year from 2010 to 2025, the chart shows the percentage difference from each figure’s 2019 value. At 0%, the value matched its 2019 level. The shading marks the first two years of the pandemic. Edmonton’s violent-crime rate fell from 2024 to 2025 but remained 7.2% above its 2019 level. [Chart data](output/tables/fig1_trends.csv) · [EPS accounts](review/spending.md) · [Crime records](https://doi.org/10.25318/3510018301-eng) · [Prices](https://doi.org/10.25318/1810000501-eng)
 
-Nonviolent crime includes property and other Criminal Code offences and excludes traffic, drug and other federal offences. Property crime accounted for about two-thirds of the overall decline, though the nonviolent rate rose in 2025. [Annual rates](data/clean/crime_service_year.csv)
+We count property crime and other nonviolent Criminal Code offences. We exclude traffic offences, drug offences and offences under other federal laws. The drop in property crime accounted for about two-thirds of the decline in the nonviolent-crime rate between 2019 and 2025. The nonviolent-crime rate rose between 2024 and 2025. [Annual rates](data/clean/crime_service_year.csv)
 
-Frequency and severity can also move in opposite directions. Edmonton’s violent Crime Severity Index, which gives more weight to serious offences, rose 3.2% in 2025. [Severity series](https://doi.org/10.25318/3510019001-eng) · [EPS year-end comparison](https://www.edmontonpolice.ca/News/MediaReleases/2025crimedataJul29)
+**How did the severity of violent crime change?** From 2024 to 2025, Edmonton’s violent-crime rate fell, but its Violent Crime Severity Index rose 3.2%. The index gives more weight to serious offences, so the index can rise even when the number of incidents per resident falls. [Severity series](https://doi.org/10.25318/3510019001-eng) · [EPS year-end comparison](https://www.edmontonpolice.ca/News/MediaReleases/2025crimedataJul29)
 
 ## 3. Which offences contributed most to the rise in the violent-crime rate?
 
-**Level 1 and level 2 assaults accounted for 92% of the net increase** in the violent-crime rate from 2019 to 2025. The two rates together rose by 85.50 incidents per 100,000 residents. The overall rate rose by 92.88 after declines in robbery and other offences offset some increases.
+**Level 1 and level 2 assaults accounted for 92% of the net rise in Edmonton’s violent-crime rate from 2019 to 2025.** Together, the two assault rates rose by 85.50 incidents per 100,000 residents. The overall rate rose by 92.88 incidents per 100,000 after declines in robbery and other offences offset some of the increases.
 
-**What do the levels mean?** [Statistics Canada](https://www23.statcan.gc.ca/imdb/p3VD.pl?CLV=1&CPV=1.1&CST=01012015&CVD=257742&D=1&Function=getVD&MLV=3&TVD=257740) uses these labels nationally to group police reports. The Criminal Code describes the offences without numbering them by level.
+**What do the assault levels mean?** [Statistics Canada](https://www23.statcan.gc.ca/imdb/p3VD.pl?CLV=1&CPV=1.1&CST=01012015&CVD=257742&D=1&Function=getVD&MLV=3&TVD=257740) uses these labels nationally to group police reports. The Criminal Code describes the offences without numbering them by level.
 
 - **Level 1** means common assault ([section 266](https://laws-lois.justice.gc.ca/eng/acts/C-46/section-266.html)). An example is deliberately shoving someone without their consent and causing no injury.
 - **Level 2** covers assault involving bodily harm, choking, suffocation or strangulation. It also includes carrying, using or threatening to use a weapon or imitation weapon during an assault ([section 267](https://laws-lois.justice.gc.ca/eng/acts/C-46/section-267.html)).
 
-**Which offences grew faster?** Police recorded 36.3% more level 1 assaults and 37.9% more level 2 assaults. After accounting for population growth, the rates rose 12.7% and 14.0%. Extortion reports doubled from 141 to 282. Its rate rose 65.2%, adding 8.99 incidents per 100,000 residents compared with 51.17 for level 1 assault.
+**Why did assaults contribute more than extortion even though extortion grew faster?** In 2019, common assault was much more frequent than extortion. By 2025, police recorded 36.3% more level 1 assaults and 37.9% more level 2 assaults. The corresponding rates rose 12.7% and 14.0%. Extortion reports doubled from 141 to 282. Common assault added 51.17 incidents per 100,000 residents, nearly six times the increase for extortion. Small starting counts can produce large percentage changes.
 
-![Rates for 23 offences in 2019 and 2025, ranked by the difference per 100,000. Common assault contributed the most. Extortion grew faster in percentage terms.](figures/02-violence-mix.png)
+![Among 23 categories of violent crime in Edmonton, common assault added the most incidents per 100,000 residents between 2019 and 2025. Robbery showed the largest decline in incidents per 100,000.](figures/02-violence-mix.png)
 
-**Figure 3. Changes in incidents per 100,000 residents.** The bars show how much each offence added to or subtracted from the overall rate. Growth compares each change with its own 2019 rate. Small starting counts can produce large percentages. Published rates are rounded separately. [Chart data](output/tables/fig2_violence_mix.csv) · [Selected offences, including homicide](data/clean/crime_selected_offences.csv) · [Offence definitions and rates](https://doi.org/10.25318/3510018301-eng)
+**Figure 3. Which offences contributed most to the rise in Edmonton’s violent-crime rate?** The bars show the change in reported incidents per 100,000 residents from 2019 to 2025. The last column shows the percentage change from each offence’s 2019 rate. For example, the extortion rate rose from 13.78 to 22.77 per 100,000 residents. That increase of 8.99 represents 65.2% growth. “Other violent offences” is short for Statistics Canada’s “Total other violent violations” (code 180). [Chart data](output/tables/fig2_violence_mix.csv) · [Selected offences, including homicide](data/clean/crime_selected_offences.csv) · [Offence definitions and rates](https://doi.org/10.25318/3510018301-eng)
 
-## 4. Did violent crime fall after a budget increase?
+## 4. Did Edmonton’s violent-crime rate fall after police budget increases?
 
-**After 7 of 13 increases, the rate ended below where it started.** A decline in one year can outweigh a rise in the other. The four budget years with consecutive declines were 2013, 2019, 2020 and 2024.
+**In 7 of 13 cases, the violent-crime rate was lower the year after a budget increase than the year before it.** A decline in one year can outweigh a rise in the other. The rate fell in both years only for the budget increases in 2013, 2019, 2020 and 2024.
 
-![Annual percentage changes in Edmonton’s nominal budget, inflation-adjusted budget and violent-crime rate, 2011–2025.](figures/03-crime-after-budget-increases.png)
+![The chart compares annual percentage changes in Edmonton’s police budget before and after inflation with changes in the violent-crime rate from 2011 to 2025. The budget rose in 2024 and 2025 while the violent-crime rate fell.](figures/03-crime-after-budget-increases.png)
 
-**Figure 4. Every row compares the budget year with the previous year.** The budget is the total approved gross operating budget. The crime rate is police-reported violent incidents per 100,000 residents. [Annual data](output/tables/budget_and_crime_by_year.csv) · [Budgets](review/spending.md) · [Crime rates](https://doi.org/10.25318/3510018301-eng)
+**Figure 4. How did Edmonton’s police budget and violent-crime rate change each year?** Each row from 2011 to 2025 compares the approved operating budget and reported violent incidents per 100,000 residents with the previous year. In 2024, the budget grew 11.52% before inflation and 8.52% after inflation. The violent-crime rate fell 2.37% that year. [Annual data](output/tables/budget_and_crime_by_year.csv) · [Budgets](review/spending.md) · [Crime rates](https://doi.org/10.25318/3510018301-eng)
 
-For example, the violent-crime rate fell 2.37% in 2024 and another 2.51% in 2025. That left it 4.82% below its 2023 level. The chart includes 2025. The two-year counts stop at the 2024 budget because the study ends in 2025.
+Edmonton’s violent-crime rate fell another 2.51% in 2025. By 2025, the rate was 4.82% below its 2023 level. The 2024 budget is the last one we can assess over both years because the records end in 2025.
 
-After adjusting for inflation and population, the budget rose in 9 years with follow-up. The violent-crime rate fell in both years in 4 of those cases. The [annual decline counts](output/tables/readme_2_budget_declines.csv) cover violent and nonviolent crime under different budget measures. The [outcome counts](output/tables/increase_outcomes.csv) also compare years when actual inflation-adjusted spending per resident rose.
+After adjusting for inflation and population growth, the budget per resident rose in 9 of the 14 years from 2011 to 2024. The violent-crime rate fell in both years in 4 of those 9 cases. The [annual decline counts](output/tables/readme_2_budget_declines.csv) cover violent and nonviolent crime under different budget measures. The [outcome counts](output/tables/increase_outcomes.csv) also compare years when actual inflation-adjusted spending per resident rose.
 
-## 5. Did faster spending growth precede slower growth in violent crime?
+## 5. Did larger increases in police spending tend to precede smaller increases in violent crime?
 
-**There was little relationship the following year.** The correlation was −0.05 across 14 pairs of annual changes. In the same year, faster growth in real spending per resident tended to coincide with slower growth in the violent-crime rate (−0.71 across 15 pairs).
+**We found little connection between annual changes in inflation-adjusted police spending per resident and the following year’s change in Edmonton’s violent-crime rate.** We used a statistic called correlation to measure how closely the two changes moved together. A value near zero indicates little consistent linear relationship. A negative value means larger increases in one measure tended to go with smaller increases or larger declines in the other.
 
-![Faster spending growth tended to coincide with slower growth in the violent-crime rate. The following-year pattern is nearly flat. The 2022 spending change stands out.](figures/04-spending-and-violence.png)
+![In Edmonton, faster growth in inflation-adjusted police spending per resident tended to coincide with slower growth in the violent-crime rate. The change in spending showed little relationship with the following year’s change in the crime rate.](figures/04-spending-and-violence.png)
 
-**Figure 5. Each dot pairs a spending change with the same-year or following-year crime-rate change.** The axes use log changes, which approximate percentage changes. Shading shows the approximate 95% interval for the fitted relationship. [Plotted pairs](output/tables/fig3_pairs.csv) · [Annual estimates](output/tables/associations.csv) · [EPS records](review/spending.md) · [Crime rates](https://doi.org/10.25318/3510018301-eng)
+**Figure 5. How did changes in Edmonton’s police spending relate to changes in violent crime?** The chart pairs annual changes in inflation-adjusted spending per resident with changes in violent incidents per 100,000 residents from 2010 to 2025. The left panel uses crime in the same year and the right uses crime in the following year. The diamonds show that spending per resident fell after inflation in 2022, while the violent-crime rate rose in both 2022 and 2023. The dashed lines omit the point for 2022 spending. The axes approximate percentage changes. The correlation (r) measures how closely the changes follow a straight line. The shaded bands show uncertainty around the estimated average relationship. [Plotted pairs](output/tables/fig3_pairs.csv) · [Annual estimates](output/tables/associations.csv) · [EPS records](review/spending.md) · [Crime rates](https://doi.org/10.25318/3510018301-eng)
 
-**The same-year result is sensitive to 2022.** Removing the 2022 spending change weakens the same-year correlation to −0.34. Reversing the order to compare crime growth with the next year’s spending growth also shows little relationship (−0.05). [Sensitivity checks](output/tables/additional_checks.csv)
+**One unusual year strongly influenced the result.** The correlation was −0.71 across 15 annual comparisons in the same year. In 2022, spending per resident fell 8.9% after inflation while the violent-crime rate rose 14.4%. Leaving out the 2022 spending change weakened the correlation to −0.34. [Sensitivity checks](output/tables/additional_checks.csv)
 
-The estimated next-year relationship is consistent with faster or slower crime-rate growth. [Calculation and uncertainty](docs/reproduction.md#crime-and-spending-correlations)
+When we compared spending changes with changes in the violent-crime rate the following year, the correlation was −0.05 across 14 comparisons. We also found little relationship between changes in the violent-crime rate and the following year’s change in inflation-adjusted spending per resident. The records are too limited to rule out a relationship in either direction. [Calculation and uncertainty](docs/reproduction.md#crime-and-spending-correlations)
 
-## 6. When violence was rising, was a slowdown more common if spending rose?
+## 6. When violent crime was rising, was a slowdown more common when spending rose?
 
-**No difference appeared in these six cases.** The violent-crime rate grew more slowly or fell the next year in **3 of 3** cases when real spending per resident rose and **3 of 3** when it fell. In each group the rate actually declined twice.
+**The violent-crime rate rose in six years for which we also have records for the next year.** In three of those years, inflation-adjusted spending per resident rose. In the other three, spending per resident fell. Both groups had the same outcome the following year. The crime rate fell twice and continued to rise more slowly once.
 
-![Six years of rising violent-crime rates grouped by spending direction. In each group two rates fell the following year and one continued to rise more slowly.](figures/05-slowdowns.png)
+![In Edmonton, growth in the violent-crime rate slowed the following year in all three cases when spending per resident rose and all three when it fell. In each group the rate fell twice and rose more slowly once.](figures/05-slowdowns.png)
 
-**Figure 6. A slowdown can be a smaller increase or a decline.** The rate rose more slowly in 2018 than in 2017. [All six cases](output/tables/readme_3_slowdowns.csv) · [EPS accounts](review/spending.md) · [Crime rates](https://doi.org/10.25318/3510018301-eng)
+**Figure 6. When did Edmonton’s violent-crime rate rise more slowly?** The chart covers 2010 to 2025. The circles show annual increases in violent incidents per 100,000 residents. The triangles show the following year’s percentage change. A triangle to the left of 0% means the rate fell. The groups show whether inflation-adjusted police spending per resident rose or fell in the first year. For example, the rate rose 7.2% in 2017 and another 1.2% in 2018. [All six cases](output/tables/readme_3_slowdowns.csv) · [EPS accounts](review/spending.md) · [Crime rates](https://doi.org/10.25318/3510018301-eng)
 
-We selected years when violence was already rising. Unusually large increases often give way to more typical changes the next year, a pattern called **regression to the mean**. With three cases per group, the comparison is inconclusive. [All eligible years](output/tables/growth_episodes.csv) · [Cases where crime rose before spending changed](output/tables/prior_rising_crime.csv)
+We selected years when the violent-crime rate had risen. An unusually large increase can give way to a more typical change the following year even if spending has no effect. Statisticians call this pattern **regression to the mean**. Three cases per group give us too little evidence to draw a firm conclusion. [All eligible years](output/tables/growth_episodes.csv) · [Cases where crime rose before spending changed](output/tables/prior_rising_crime.csv)
 
-## 7. Did Calgary see the same changes as Edmonton?
+## 7. How did police spending and crime rates change in Edmonton and Calgary?
 
-**Real police spending per resident fell in both cities from 2019 to 2025. Violent-crime rates moved in opposite directions.** Nonviolent crime rates fell in both cities.
+**From 2019 to 2025, the violent-crime rate rose 7.2% in Edmonton and fell 2.7% in Calgary.** In both cities, inflation-adjusted police spending per resident and the nonviolent-crime rate fell.
 
-![Real spending per resident fell 6.3% in Edmonton and 9.6% in Calgary. Violent-crime rates moved in opposite directions.](figures/06-city-comparison.png)
+![From 2019 to 2025, inflation-adjusted police spending per resident fell 6.3% in Edmonton and 9.6% in Calgary. The violent-crime rate rose in Edmonton and fell in Calgary.](figures/06-city-comparison.png)
 
-**Figure 7. Each city compared with its own 2019 starting point.** We use each service’s population and local consumer prices. Calgary lacks a comparable 2022 expense figure, so annual spending comparisons skip changes that require it. Both endpoint years are available. [Chart data](output/tables/readme_4_geographies.csv) · [City accounts](review/comparison.md) · [Crime rates](https://doi.org/10.25318/3510018301-eng)
+**Figure 7. Edmonton’s violent-crime rate rose while Calgary’s fell.** Each bar compares 2025 with 2019 for the same jurisdiction. The cities’ crime rates count reported incidents per 100,000 residents. After adjusting for local inflation, police spending per resident fell 6.3% in Edmonton and 9.6% in Calgary. The lower panel shows inflation-adjusted police spending per Albertan. The combined total, contract policing and oversight expenses, and municipal grants overlap, so adding them would count some spending twice. [Chart data](output/tables/readme_4_geographies.csv) · [City accounts](review/comparison.md) · [Crime rates](https://doi.org/10.25318/3510018301-eng)
 
-Calgary had different crime trends going into 2019. Its violent-crime rate rose much faster than Edmonton’s between 2010 and 2019. This makes Calgary a useful comparison but a poor guide to what would have happened under a different Edmonton budget. [Comparison evidence](review/comparison.md)
+Calgary lacks a comparable spending figure for 2022. We can compare 2019 with 2025, but we cannot calculate annual spending changes for 2022 or 2023. Between 2010 and 2019, Calgary’s violent-crime rate grew much faster than Edmonton’s. The cities already had different trends, so Calgary’s experience cannot tell us what would have happened if Edmonton had chosen a different budget. [Comparison evidence](review/comparison.md)
 
-**How did Alberta compare?** The provincial violent-crime rate rose. Combined provincial and local police spending per resident fell in real terms, while spending under the narrower provincial contract policing and oversight program rose. [Provincial accounts](data/clean/province_annual.csv) · [Contract program](data/clean/province_contract_actual.csv) · [Accounting definitions](docs/sources.md)
+**How did Alberta compare?** From 2019 to 2025, Alberta’s violent-crime rate rose 5.3%. After inflation, combined provincial and local police spending per resident fell 13.8%. Spending per resident on the province’s narrower contract policing and oversight program rose 9.3% after inflation. [Provincial accounts](data/clean/province_annual.csv) · [Contract program](data/clean/province_contract_actual.csv) · [Accounting definitions](docs/sources.md)
 
 ## What can council learn before the next budget vote?
 
-- **What will the increase buy?** Separate pay and benefit increases for existing staff from new positions. Record when those positions are filled and how many additional patrol or investigative hours they provide.
-- **Which outcome should change, and by when?** State the offence, area, starting rate and follow-up period in advance. Track incident counts alongside rates, especially where the population is growing.
-- **What would have happened without the change?** Where a program starts in stages, compare similar areas with similar prior trends and different start dates. Check for changes in reporting and for displacement to nearby areas.
+- **What will the increase buy?** Council can ask how much will cover pay and benefit increases for existing staff and how much will fund new positions. EPS can report when it fills those positions and how many extra hours officers spend on patrol or investigations.
+- **Which outcome should change, and by when?** Council can specify the offence, area, starting rate and review date before approving funds. Tracking both incidents and rates helps distinguish changes in crime from population growth.
+- **How will council assess the results?** If a program starts in different areas at different times, analysts can compare areas with similar crime trends before the program began. They should check whether reporting changed or crime shifted to nearby areas.
 
 [Local evaluation evidence](review/context.md) · [Study design](docs/study-protocol.md)
 
 ## Detailed results and checks
 
-**Does the starting year matter?** Real spending per resident fell 5.7% from 2018 to 2025 but rose 3.9% from 2010 to 2025. Comparing the 2017–2019 and 2023–2025 annual averages, real spending per resident fell 8.1% and the violent-crime rate rose 9.3%. The earlier years cross changes in police reporting and service boundaries. [Alternative periods and annual changes](output/tables/baseline_windows.csv) · [Comparison review](review/comparisons.md) · [Verified figures](headlines.txt) · [Calculation records](claims.json)
+**Does the starting year matter?** Real spending per resident fell 5.7% from 2018 to 2025 but rose 3.9% from 2010 to 2025. Average annual spending per resident after inflation was 8.1% lower in 2023–2025 than in 2017–2019. The average violent-crime rate was 9.3% higher. Changes to reporting rules and service boundaries complicate comparisons with earlier years. [Alternative periods and annual changes](output/tables/baseline_windows.csv) · [Comparison review](review/comparisons.md) · [Verified figures](headlines.txt) · [Calculation records](claims.json)
 
-The [full results](output/tables/) include [checks for influential years and fiscal-year alignment](output/tables/additional_checks.csv), the [complete model estimates](output/tables/associations.csv), and the [geographic comparison and pair counts](output/tables/readme_4_geographies.csv). The three Alberta spending series use the same provincial crime rate. Municipal grants are a financing flow already reflected in consolidated accounts. [Provincial accounting scope](docs/sources.md)
+The [full results](output/tables/) include [checks for influential years and fiscal-year alignment](output/tables/additional_checks.csv), the [complete model estimates](output/tables/associations.csv), and the [geographic comparison and pair counts](output/tables/readme_4_geographies.csv). We compare three measures of Alberta spending with the same provincial crime rate. Adding municipal grants to combined government spending would count the same money twice. [Provincial accounting scope](docs/sources.md)
 
 ## Evidence from other studies
 
-A [study of Canadian cities](https://doi.org/10.3138/cpp.2022-050) also found a weak next-year relationship for Edmonton, using the overall Crime Severity Index and an earlier period. Research on hiring and targeted patrols examines more specific interventions than citywide budget changes. The [evidence review](review/literature.md) gives effect estimates, study designs and limits on applying them to Edmonton. [Evidence matrix](data/metadata/literature.csv) · [Search and screening](review/literature-screening.md)
+A [study of Canadian cities](https://doi.org/10.3138/cpp.2022-050) examined Edmonton over an earlier period. It found little relationship between police spending and the following year’s overall Crime Severity Index. Research on hiring and targeted patrols examines more specific interventions than citywide budget changes. The [evidence review](review/literature.md) gives effect estimates, study designs and limits on applying them to Edmonton. [Evidence matrix](data/metadata/literature.csv) · [Search and screening](review/literature-screening.md)
 
 ## Limits of the annual records
 
-- **The recorded crime rate depends on reporting and coverage.** Recording rules changed in 2018, EPS took on an annexed area in 2019, and referrals from northern Alberta affected how certain offences were recorded in 2023 and 2024. [Reporting and boundary records](review/context.md)
-- **Spending and crime can affect each other.** Rising crime can trigger funding, and funding can precede deployment. Calgary’s different prior trend makes it difficult to estimate what would have happened under another Edmonton budget. [Comparison evidence](review/comparison.md)
-- **The estimates use a short, overlapping series.** Adjacent years share observations, the intervals are descriptive, and expense definitions vary across financial sources. [Reproduction and sensitivity checks](docs/reproduction.md) · [Independent audit](review/independent-audit.md)
+- **What police record depends on reporting rules and the area they serve.** Recording rules changed in 2018. EPS began serving an annexed area in 2019. Referrals from northern Alberta affected how police recorded certain offences in 2023 and 2024. [Reporting and boundary records](review/context.md)
+- **Crime can influence spending decisions.** A rise in crime may prompt council to approve more funding. Hiring and training can delay when additional officers begin work. [Comparison evidence](review/comparison.md)
+- **The study covers only 16 years.** Consecutive annual comparisons share a year, so the results overlap. An unusual year can affect several estimates. Agencies also differ in which costs they include in police expenses. [Reproduction and sensitivity checks](docs/reproduction.md) · [Independent audit](review/independent-audit.md)
 
 ## Sources and replication
 
-The primary data publishers are the City of Edmonton, Edmonton Police Service and Commission, Calgary Police Service, the Government of Alberta and Statistics Canada. The individual source cells, release dates, definitions and reconciliation notes are linked below. The study uses official data available by **10 December 2026**. No 2026 partial-year crime observations or budget projections enter the models.
+We used official records available by **10 December 2026** from the City of Edmonton, Edmonton Police Service, Edmonton Police Commission, Calgary Police Service, the Government of Alberta and Statistics Canada. We excluded partial crime figures for 2026 and projected budgets.
 
 - [Annual analysis data](data/clean/matched_annual_panel.csv), [clean datasets](data/clean/) and [source register](docs/sources.md).
 - [Notebook 1, source cleaning and validation](notebooks/01-source-cleaning.ipynb), [Notebook 2, trends and offence composition](notebooks/02-levels-and-offences.ipynb) and [Notebook 3, correlations and slowdowns](notebooks/03-associations-and-slowdowns.ipynb).
 - [Reproduction instructions](docs/reproduction.md), [complete results tables](output/tables/), [model code](scripts/analyse.py) and [protocol with dated amendments](docs/study-protocol.md).
-- [Publication and verification plan](docs/publication-plan.md), [independent numerical audit](review/independent-audit.md), [literature verification](review/literature-verification.md) and [Calgary replication](review/comparison.md). AI-assisted research teams prepared the data and evidence review. A separate implementation checked the core calculations against source records. The report has not undergone external peer review.
+- [Publication and verification plan](docs/publication-plan.md), [independent numerical audit](review/independent-audit.md), [literature verification](review/literature-verification.md) and [Calgary replication](review/comparison.md). Research teams used artificial intelligence to prepare the data and review the evidence. Separate code checked the main calculations against the source records. The report has not undergone external peer review.

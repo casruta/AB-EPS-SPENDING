@@ -24,10 +24,10 @@
     }
   },
   "reviewed_files": {
-    "README.md": "603580c3a28949630dbfb3757d34162f92805ef30c78af3f206df00c3adeebd7",
+    "README.md": "6b3b603b9e00516613fdc5c644c6eae120976b6ce0e776ead2e61f8630c3629a",
     "headlines.txt": "b207604f9c9f13ed8080961cdb8a5431823cebafd4fcf339a77bcc62ad6f5ae5",
-    "index.html": "c2c35a53de8ccd803b29f1b4072b13d45937e737b3b3884de23554e5d6185e99",
-    "output/edmonton-police-spending.pdf": "1770665ba09d3f8b9c1d443a3d2a01dd40a1b8ccc240f7479ea75f28a9a5672f",
+    "index.html": "178b9c82374066266edc1ce5eea8d09368b6af4975df67376c7182807461f138",
+    "output/edmonton-police-spending.pdf": "8c2905c39c185d6e59514cbeacb486b3b01b3806dd736319bba83edada9d361d",
     "review/comparisons.md": "d9a458128a785b8b7266ed48754b2976758541895658d0312d07de03a5d0f05c",
     "notebooks/02-levels-and-offences.ipynb": "1db9d2771027bd21c638f36a650083b738fe3127ac9742477036a0d4311e52cf",
     "output/tables/fig0_spending.csv": "8c1607eaa66eba91bff29565c058b0072c08bb91254e80291deabcd8bf94169c",
@@ -46,6 +46,68 @@
     "figures/print/03-crime-after-budget-increases.png": "bfcc5483e49caf3617e9e51445ba218771fc79ecf42fa0cb7061881feb954a5b",
     "figures/print/04-spending-and-violence.png": "1ee90865671650d616fe8e2e514e536b457fafbdb3725a7c99288909f37c28d5",
     "figures/print/05-slowdowns.png": "461a462028388caeda878689b6a115c5c30df627f7bf64d5229a95ffdd63cbb3",
-    "figures/print/06-city-comparison.png": "eeacf7e6aa477a471930bdf90ff6405f83c10d09b666f54c47ec7205f3f56403"
+    "figures/print/06-city-comparison.png": "eeacf7e6aa477a471930bdf90ff6405f83c10d09b666f54c47ec7205f3f56403",
+    "review/reading.md": "0a59d0539bc853338d2045da36b2018b297ecb9ea27ec81f0368e1f61fc8dce4",
+    "output/tables/fig1_trends.csv": "ded558b8278c39aa2bbf2f00ee2966fc7cf4ab1b509cd3956bea1b163e02e15b",
+    "output/tables/budget_and_crime_by_year.csv": "1bdce3a3106c6a716f49e603d2f53fac5363cad93a54d4226619e51d283cf1eb",
+    "output/tables/fig3_pairs.csv": "48dd52538bd042072a537045d8a56fc7d2994fb5a6feb50f77f1d6cb0144b245",
+    "output/tables/readme_3_slowdowns.csv": "1a8317f472f107c82e0171cb7238c681ee40c9d0b089a4881c38bfdc9161f3fc",
+    "output/tables/readme_4_geographies.csv": "32c8fe348829cfa5b05797b2fa94bbf990a5b11ddab1a48d4b1ffdb748a116e3"
+  },
+  "editorial": {
+    "report_sha256": "6b3b603b9e00516613fdc5c644c6eae120976b6ce0e776ead2e61f8630c3629a",
+    "decision": "pass",
+    "record": "review/reading.md",
+    "figures": {
+      "figures/00-spending.png": {
+        "data": "output/tables/fig0_spending.csv",
+        "subject": "sworn staffing",
+        "comparison": "2025 with 2019",
+        "unit": "per 100,000 residents",
+        "reading": "Total spending rose 13.4% after inflation while spending per resident fell 6.3%."
+      },
+      "figures/01-edmonton-trends.png": {
+        "data": "output/tables/fig1_trends.csv",
+        "subject": "violent and nonviolent crime",
+        "comparison": "2019 value",
+        "unit": "per 100,000 residents",
+        "reading": "In 2025 the violent-crime rate was 7.2% above 2019 even though it fell from 2024."
+      },
+      "figures/02-violence-mix.png": {
+        "data": "output/tables/fig2_violence_mix.csv",
+        "subject": "extortion rate",
+        "comparison": "from 2019 to 2025",
+        "unit": "per 100,000 residents",
+        "reading": "Common assault rose by 51.17 incidents per 100,000 residents, or 12.7%."
+      },
+      "figures/03-crime-after-budget-increases.png": {
+        "data": "output/tables/budget_and_crime_by_year.csv",
+        "subject": "approved operating budget",
+        "comparison": "previous year",
+        "unit": "per 100,000 residents",
+        "reading": "In 2022 the budget fell 0.04% before inflation while the violent-crime rate rose 14.37%."
+      },
+      "figures/04-spending-and-violence.png": {
+        "data": "output/tables/fig3_pairs.csv",
+        "subject": "spending per resident",
+        "comparison": "following year",
+        "unit": "per 100,000 residents",
+        "reading": "Spending per resident fell after inflation in 2022 while the violent-crime rate rose in 2022 and 2023."
+      },
+      "figures/05-slowdowns.png": {
+        "data": "output/tables/readme_3_slowdowns.csv",
+        "subject": "violent-crime rate",
+        "comparison": "following year",
+        "unit": "percentage change",
+        "reading": "The violent-crime rate rose 7.2% in 2017 and another 1.2% in 2018."
+      },
+      "figures/06-city-comparison.png": {
+        "data": "output/tables/readme_4_geographies.csv",
+        "subject": "police spending per resident",
+        "comparison": "2025 with 2019",
+        "unit": "per 100,000 residents",
+        "reading": "The violent-crime rate rose 7.2% in Edmonton and fell 2.7% in Calgary."
+      }
+    }
   }
 }
