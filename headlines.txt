@@ -1,0 +1,57 @@
+Edmonton, 2019–2025 | Total EPS operating spending (CAD), current dollars +35.0%
+Edmonton, 2019–2025 | Total EPS operating spending (CAD), 2025 dollars +13.4%
+Edmonton, 2019–2025 | Population served (residents) +21.0%
+Edmonton, 2019–2025 | EPS operating spending per resident (CAD per resident), current dollars +11.6%
+Edmonton, 2019–2025 | EPS operating spending per resident (CAD per resident), 2025 dollars -6.3%
+Edmonton, 2019–2025 | Sworn staffing (full-time equivalents) +9.4%
+Edmonton, 2019–2025 | Sworn staffing per 100,000 residents (full-time equivalents) -9.6%
+Edmonton, 2019–2025 | Violent crime (recorded incidents) +29.7%
+Edmonton, 2019–2025 | Violent crime (incidents per 100,000 residents) +7.2%
+Edmonton, 2019–2025 | Nonviolent crime (recorded incidents) -12.8%
+Edmonton, 2019–2025 | Nonviolent crime (incidents per 100,000 residents) -27.9%
+Edmonton, 2019–2025 | Homicide (recorded incidents) +15.4%
+Edmonton, 2019–2025 | Homicide (incidents per 100,000 residents) -4.7%
+Edmonton, 2019–2025 | Total other violations causing death (recorded incidents) undefined
+Edmonton, 2019–2025 | Total other violations causing death (incidents per 100,000 residents) undefined
+Edmonton, 2019–2025 | Attempted murder (recorded incidents) -7.7%
+Edmonton, 2019–2025 | Attempted murder (incidents per 100,000 residents) -23.6%
+Edmonton, 2019–2025 | Sexual offence which occurred prior to January 4, 1983 (recorded incidents) -30.8%
+Edmonton, 2019–2025 | Sexual offence which occurred prior to January 4, 1983 (incidents per 100,000 residents) -42.5%
+Edmonton, 2019–2025 | Sexual assault, level 3, aggravated (recorded incidents) -57.1%
+Edmonton, 2019–2025 | Sexual assault, level 3, aggravated (incidents per 100,000 residents) -64.7%
+Edmonton, 2019–2025 | Sexual assault, level 2, weapon or bodily harm (recorded incidents) +77.8%
+Edmonton, 2019–2025 | Sexual assault, level 2, weapon or bodily harm (incidents per 100,000 residents) +46.6%
+Edmonton, 2019–2025 | Sexual assault, level 1 (recorded incidents) +11.4%
+Edmonton, 2019–2025 | Sexual assault, level 1 (incidents per 100,000 residents) -8.0%
+Edmonton, 2019–2025 | Total sexual violations against children (recorded incidents) +88.2%
+Edmonton, 2019–2025 | Total sexual violations against children (incidents per 100,000 residents) +55.6%
+Edmonton, 2019–2025 | Assault, level 3, aggravated (recorded incidents) -10.8%
+Edmonton, 2019–2025 | Assault, level 3, aggravated (incidents per 100,000 residents) -26.3%
+Edmonton, 2019–2025 | Assault, level 2, weapon or bodily harm (recorded incidents) +37.9%
+Edmonton, 2019–2025 | Assault, level 2, weapon or bodily harm (incidents per 100,000 residents) +14.0%
+Edmonton, 2019–2025 | Assault, level 1 (recorded incidents) +36.3%
+Edmonton, 2019–2025 | Assault, level 1 (incidents per 100,000 residents) +12.7%
+Edmonton, 2019–2025 | Total assaults against a peace officer (recorded incidents) +56.6%
+Edmonton, 2019–2025 | Total assaults against a peace officer (incidents per 100,000 residents) +29.4%
+Edmonton, 2019–2025 | Total other assaults (recorded incidents) -56.0%
+Edmonton, 2019–2025 | Total other assaults (incidents per 100,000 residents) -63.7%
+Edmonton, 2019–2025 | Total firearms, use of, discharge, pointing (recorded incidents) +168.3%
+Edmonton, 2019–2025 | Total firearms, use of, discharge, pointing (incidents per 100,000 residents) +121.6%
+Edmonton, 2019–2025 | Total robbery (recorded incidents) -4.6%
+Edmonton, 2019–2025 | Total robbery (incidents per 100,000 residents) -21.1%
+Edmonton, 2019–2025 | Total forcible confinement or kidnapping (recorded incidents) -18.3%
+Edmonton, 2019–2025 | Total forcible confinement or kidnapping (incidents per 100,000 residents) -32.5%
+Edmonton, 2019–2025 | Total abduction (recorded incidents) -31.6%
+Edmonton, 2019–2025 | Total abduction (incidents per 100,000 residents) -43.5%
+Edmonton, 2019–2025 | Extortion (recorded incidents) +100.0%
+Edmonton, 2019–2025 | Extortion (incidents per 100,000 residents) +65.2%
+Edmonton, 2019–2025 | Criminal harassment (recorded incidents) +13.3%
+Edmonton, 2019–2025 | Criminal harassment (incidents per 100,000 residents) -6.4%
+Edmonton, 2019–2025 | Uttering threats (recorded incidents) +13.0%
+Edmonton, 2019–2025 | Uttering threats (incidents per 100,000 residents) -6.6%
+Edmonton, 2019–2025 | Indecent/Harassing communications (recorded incidents) +62.4%
+Edmonton, 2019–2025 | Indecent/Harassing communications (incidents per 100,000 residents) +34.2%
+Edmonton, 2019–2025 | Total offences in relation to sexual services (recorded incidents) -57.3%
+Edmonton, 2019–2025 | Total offences in relation to sexual services (incidents per 100,000 residents) -64.7%
+Edmonton, 2019–2025 | Total other violent violations (recorded incidents) +220.2%
+Edmonton, 2019–2025 | Total other violent violations (incidents per 100,000 residents) +164.6%

@@ -97,6 +97,8 @@ def main():
     full = args.from_source or args.notebooks
 
     print("Checking the files as published.", flush=True)
+    run(ROOT, "../docs/tools/check_release.py")
+    run(ROOT, "review_comparisons.py")
     run(ROOT, "validate_deliverables.py")
     run(ROOT, "audit_records.py")
     run(ROOT, "report_tables.py", "--check")
@@ -117,6 +119,11 @@ def main():
         run(built, "budget_and_crime.py", "--write")
         run(built, "report_tables.py")
         run(built, "figures.py")
+        run(built, "review_comparisons.py", "--candidate", str(Path(temp) / "recomputed"))
+        for name in ("claims.json", "headlines.txt", "baseline_windows.csv"):
+            saved = ROOT / ("output/tables" if name.endswith(".csv") else "") / name
+            if (Path(temp) / "recomputed" / name).read_text() != saved.read_text():
+                raise ValueError(f"Rebuilt comparison changed: {name}")
         if full:
             run(built, "analyze_peer.py")
             run(built, "audit_headlines.py")

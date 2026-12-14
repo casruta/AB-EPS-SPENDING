@@ -1,0 +1,3205 @@
+[
+  {
+    "id": "gross_actual_cad",
+    "metric": "Total EPS operating spending",
+    "geography": "Edmonton",
+    "unit": "CAD",
+    "denominator": "none",
+    "prices": "current dollars",
+    "coverage": "EPS operations",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Total EPS operating spending",
+        "unit": "CAD",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "current dollars",
+        "source": "data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "EPS operations",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 450897450
+      },
+      {
+        "metric": "Total EPS operating spending",
+        "unit": "CAD",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "current dollars",
+        "source": "data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "EPS operations",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 608717000
+      }
+    ],
+    "start": 450897450.0,
+    "end": 608717000.0,
+    "difference": 157819550.0,
+    "percent": 35.0012070372099,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | Total EPS operating spending (CAD), current dollars +35.0%"
+  },
+  {
+    "id": "real_total",
+    "metric": "Total EPS operating spending",
+    "geography": "Edmonton",
+    "unit": "CAD",
+    "denominator": "none",
+    "prices": "2025 dollars",
+    "coverage": "EPS operations",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Total EPS operating spending",
+        "unit": "CAD",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "2025 dollars",
+        "source": "data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "EPS operations",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 536857648.21927375
+      },
+      {
+        "metric": "Total EPS operating spending",
+        "unit": "CAD",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "2025 dollars",
+        "source": "data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "EPS operations",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 608717000.0
+      }
+    ],
+    "start": 536857648.21927375,
+    "end": 608717000.0,
+    "difference": 71859351.78072625,
+    "percent": 13.385177992542275,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | Total EPS operating spending (CAD), 2025 dollars +13.4%"
+  },
+  {
+    "id": "population",
+    "metric": "Population served",
+    "geography": "Edmonton",
+    "unit": "residents",
+    "denominator": "none",
+    "prices": "none",
+    "coverage": "EPS operations",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Population served",
+        "unit": "residents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "EPS operations",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 1023307
+      },
+      {
+        "metric": "Population served",
+        "unit": "residents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "EPS operations",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 1238295
+      }
+    ],
+    "start": 1023307.0,
+    "end": 1238295.0,
+    "difference": 214988.0,
+    "percent": 21.009139974611724,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | Population served (residents) +21.0%"
+  },
+  {
+    "id": "nominal_pc",
+    "metric": "EPS operating spending per resident",
+    "geography": "Edmonton",
+    "unit": "CAD per resident",
+    "denominator": "EPS service population",
+    "prices": "current dollars",
+    "coverage": "EPS operations",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "EPS operating spending per resident",
+        "unit": "CAD per resident",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "current dollars",
+        "source": "data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "EPS operations",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 440.6277392805874,
+        "numerator": 450897450,
+        "population": 1023307,
+        "scale": 1,
+        "rounding": 1e-06
+      },
+      {
+        "metric": "EPS operating spending per resident",
+        "unit": "CAD per resident",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "current dollars",
+        "source": "data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "EPS operations",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 491.5767244477285,
+        "numerator": 608717000,
+        "population": 1238295,
+        "scale": 1,
+        "rounding": 1e-06
+      }
+    ],
+    "start": 440.6277392805874,
+    "end": 491.5767244477285,
+    "difference": 50.94898516714113,
+    "percent": 11.562818366888454,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | EPS operating spending per resident (CAD per resident), current dollars +11.6%"
+  },
+  {
+    "id": "real_pc",
+    "metric": "EPS operating spending per resident",
+    "geography": "Edmonton",
+    "unit": "CAD per resident",
+    "denominator": "EPS service population",
+    "prices": "2025 dollars",
+    "coverage": "EPS operations",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "EPS operating spending per resident",
+        "unit": "CAD per resident",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "2025 dollars",
+        "source": "data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "EPS operations",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 524.6300946043306,
+        "numerator": 536857648.21927375,
+        "population": 1023307,
+        "scale": 1,
+        "rounding": 1e-06
+      },
+      {
+        "metric": "EPS operating spending per resident",
+        "unit": "CAD per resident",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "2025 dollars",
+        "source": "data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "EPS operations",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 491.5767244477285,
+        "numerator": 608717000.0,
+        "population": 1238295,
+        "scale": 1,
+        "rounding": 1e-06
+      }
+    ],
+    "start": 524.6300946043306,
+    "end": 491.5767244477285,
+    "difference": -33.05337015660206,
+    "percent": -6.300319119422704,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | EPS operating spending per resident (CAD per resident), 2025 dollars -6.3%"
+  },
+  {
+    "id": "staff",
+    "metric": "Sworn staffing",
+    "geography": "Edmonton",
+    "unit": "full-time equivalents",
+    "denominator": "none",
+    "prices": "none",
+    "coverage": "EPS operations",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/context_staff.csv#Edmonton/2019 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/context_staff.csv#Edmonton/2025 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Sworn staffing",
+        "unit": "full-time equivalents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/context_staff.csv#Edmonton/2019 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "EPS operations",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 1885
+      },
+      {
+        "metric": "Sworn staffing",
+        "unit": "full-time equivalents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/context_staff.csv#Edmonton/2025 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "EPS operations",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 2062
+      }
+    ],
+    "start": 1885.0,
+    "end": 2062.0,
+    "difference": 177.0,
+    "percent": 9.389920424403183,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | Sworn staffing (full-time equivalents) +9.4%"
+  },
+  {
+    "id": "officers_per_100k",
+    "metric": "Sworn staffing per 100,000 residents",
+    "geography": "Edmonton",
+    "unit": "full-time equivalents",
+    "denominator": "EPS service population",
+    "prices": "none",
+    "coverage": "EPS operations",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/context_staff.csv#Edmonton/2019 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/context_staff.csv#Edmonton/2025 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Sworn staffing per 100,000 residents",
+        "unit": "full-time equivalents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/context_staff.csv#Edmonton/2019 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "EPS operations",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 184.20669456966482,
+        "numerator": 1885,
+        "population": 1023307,
+        "scale": 100000,
+        "rounding": 0.005
+      },
+      {
+        "metric": "Sworn staffing per 100,000 residents",
+        "unit": "full-time equivalents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/context_staff.csv#Edmonton/2025 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "EPS operations",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 166.51928659971978,
+        "numerator": 2062,
+        "population": 1238295,
+        "scale": 100000,
+        "rounding": 0.005
+      }
+    ],
+    "start": 184.20669456966482,
+    "end": 166.51928659971978,
+    "difference": -17.687407969945042,
+    "percent": -9.601935484085173,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | Sworn staffing per 100,000 residents (full-time equivalents) -9.6%"
+  },
+  {
+    "id": "violent_count",
+    "metric": "Violent crime",
+    "geography": "Edmonton",
+    "unit": "recorded incidents",
+    "denominator": "none",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Violent crime",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 13227
+      },
+      {
+        "metric": "Violent crime",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 17156
+      }
+    ],
+    "start": 13227.0,
+    "end": 17156.0,
+    "difference": 3929.0,
+    "percent": 29.70439253043018,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | Violent crime (recorded incidents) +29.7%"
+  },
+  {
+    "id": "violent_rate",
+    "metric": "Violent crime",
+    "geography": "Edmonton",
+    "unit": "incidents per 100,000 residents",
+    "denominator": "EPS service population",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Violent crime",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 1292.57,
+        "numerator": 13227,
+        "population": 1023307,
+        "scale": 100000,
+        "rounding": 0.005
+      },
+      {
+        "metric": "Violent crime",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 1385.45,
+        "numerator": 17156,
+        "population": 1238295,
+        "scale": 100000,
+        "rounding": 0.005
+      }
+    ],
+    "start": 1292.57,
+    "end": 1385.45,
+    "difference": 92.88000000000011,
+    "percent": 7.185684334310722,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | Violent crime (incidents per 100,000 residents) +7.2%"
+  },
+  {
+    "id": "nonviolent_count",
+    "metric": "Nonviolent crime",
+    "geography": "Edmonton",
+    "unit": "recorded incidents",
+    "denominator": "none",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Nonviolent crime",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 91511
+      },
+      {
+        "metric": "Nonviolent crime",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 79836
+      }
+    ],
+    "start": 91511.0,
+    "end": 79836.0,
+    "difference": -11675.0,
+    "percent": -12.75802908939909,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | Nonviolent crime (recorded incidents) -12.8%"
+  },
+  {
+    "id": "nonviolent_rate",
+    "metric": "Nonviolent crime",
+    "geography": "Edmonton",
+    "unit": "incidents per 100,000 residents",
+    "denominator": "EPS service population",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Nonviolent crime",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 8942.67,
+        "numerator": 91511,
+        "population": 1023307,
+        "scale": 100000,
+        "rounding": 0.005
+      },
+      {
+        "metric": "Nonviolent crime",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 6447.25,
+        "numerator": 79836,
+        "population": 1238295,
+        "scale": 100000,
+        "rounding": 0.005
+      }
+    ],
+    "start": 8942.67,
+    "end": 6447.25,
+    "difference": -2495.42,
+    "percent": -27.904641454956963,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | Nonviolent crime (incidents per 100,000 residents) -27.9%"
+  },
+  {
+    "id": "110_count",
+    "metric": "Homicide",
+    "geography": "Edmonton",
+    "unit": "recorded incidents",
+    "denominator": "none",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/crime_violent_composition.csv#Edmonton/2019/110 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/crime_violent_composition.csv#Edmonton/2025/110 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Homicide",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2019/110 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 26
+      },
+      {
+        "metric": "Homicide",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2025/110 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 30
+      }
+    ],
+    "start": 26.0,
+    "end": 30.0,
+    "difference": 4.0,
+    "percent": 15.384615384615385,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | Homicide (recorded incidents) +15.4%"
+  },
+  {
+    "id": "110_rate",
+    "metric": "Homicide",
+    "geography": "Edmonton",
+    "unit": "incidents per 100,000 residents",
+    "denominator": "EPS service population",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/crime_violent_composition.csv#Edmonton/2019/110 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/crime_violent_composition.csv#Edmonton/2025/110 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Homicide",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2019/110 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 2.54,
+        "numerator": 26,
+        "population": 1023307,
+        "scale": 100000,
+        "rounding": 0.005
+      },
+      {
+        "metric": "Homicide",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2025/110 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 2.42,
+        "numerator": 30,
+        "population": 1238295,
+        "scale": 100000,
+        "rounding": 0.005
+      }
+    ],
+    "start": 2.54,
+    "end": 2.42,
+    "difference": -0.1200000000000001,
+    "percent": -4.724409448818902,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | Homicide (incidents per 100,000 residents) -4.7%"
+  },
+  {
+    "id": "120_count",
+    "metric": "Total other violations causing death",
+    "geography": "Edmonton",
+    "unit": "recorded incidents",
+    "denominator": "none",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/crime_violent_composition.csv#Edmonton/2019/120 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/crime_violent_composition.csv#Edmonton/2025/120 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Total other violations causing death",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2019/120 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 0
+      },
+      {
+        "metric": "Total other violations causing death",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2025/120 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 0
+      }
+    ],
+    "start": 0.0,
+    "end": 0.0,
+    "difference": 0.0,
+    "percent": null,
+    "flags": [
+      "undefined growth",
+      "small baseline"
+    ],
+    "headline": "Edmonton, 2019–2025 | Total other violations causing death (recorded incidents) undefined"
+  },
+  {
+    "id": "120_rate",
+    "metric": "Total other violations causing death",
+    "geography": "Edmonton",
+    "unit": "incidents per 100,000 residents",
+    "denominator": "EPS service population",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/crime_violent_composition.csv#Edmonton/2019/120 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/crime_violent_composition.csv#Edmonton/2025/120 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Total other violations causing death",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2019/120 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 0.0,
+        "numerator": 0,
+        "population": 1023307,
+        "scale": 100000,
+        "rounding": 0.005
+      },
+      {
+        "metric": "Total other violations causing death",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2025/120 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 0.0,
+        "numerator": 0,
+        "population": 1238295,
+        "scale": 100000,
+        "rounding": 0.005
+      }
+    ],
+    "start": 0.0,
+    "end": 0.0,
+    "difference": 0.0,
+    "percent": null,
+    "flags": [
+      "undefined growth"
+    ],
+    "headline": "Edmonton, 2019–2025 | Total other violations causing death (incidents per 100,000 residents) undefined"
+  },
+  {
+    "id": "1210_count",
+    "metric": "Attempted murder",
+    "geography": "Edmonton",
+    "unit": "recorded incidents",
+    "denominator": "none",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/crime_violent_composition.csv#Edmonton/2019/1210 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/crime_violent_composition.csv#Edmonton/2025/1210 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Attempted murder",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2019/1210 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 13
+      },
+      {
+        "metric": "Attempted murder",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2025/1210 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 12
+      }
+    ],
+    "start": 13.0,
+    "end": 12.0,
+    "difference": -1.0,
+    "percent": -7.6923076923076925,
+    "flags": [
+      "small baseline"
+    ],
+    "headline": "Edmonton, 2019–2025 | Attempted murder (recorded incidents) -7.7%"
+  },
+  {
+    "id": "1210_rate",
+    "metric": "Attempted murder",
+    "geography": "Edmonton",
+    "unit": "incidents per 100,000 residents",
+    "denominator": "EPS service population",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/crime_violent_composition.csv#Edmonton/2019/1210 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/crime_violent_composition.csv#Edmonton/2025/1210 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Attempted murder",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2019/1210 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 1.27,
+        "numerator": 13,
+        "population": 1023307,
+        "scale": 100000,
+        "rounding": 0.005
+      },
+      {
+        "metric": "Attempted murder",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2025/1210 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 0.97,
+        "numerator": 12,
+        "population": 1238295,
+        "scale": 100000,
+        "rounding": 0.005
+      }
+    ],
+    "start": 1.27,
+    "end": 0.97,
+    "difference": -0.30000000000000004,
+    "percent": -23.62204724409449,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | Attempted murder (incidents per 100,000 residents) -23.6%"
+  },
+  {
+    "id": "1300_count",
+    "metric": "Sexual offence which occurred prior to January 4, 1983",
+    "geography": "Edmonton",
+    "unit": "recorded incidents",
+    "denominator": "none",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/crime_violent_composition.csv#Edmonton/2019/1300 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/crime_violent_composition.csv#Edmonton/2025/1300 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Sexual offence which occurred prior to January 4, 1983",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2019/1300 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 13
+      },
+      {
+        "metric": "Sexual offence which occurred prior to January 4, 1983",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2025/1300 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 9
+      }
+    ],
+    "start": 13.0,
+    "end": 9.0,
+    "difference": -4.0,
+    "percent": -30.76923076923077,
+    "flags": [
+      "small baseline"
+    ],
+    "headline": "Edmonton, 2019–2025 | Sexual offence which occurred prior to January 4, 1983 (recorded incidents) -30.8%"
+  },
+  {
+    "id": "1300_rate",
+    "metric": "Sexual offence which occurred prior to January 4, 1983",
+    "geography": "Edmonton",
+    "unit": "incidents per 100,000 residents",
+    "denominator": "EPS service population",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/crime_violent_composition.csv#Edmonton/2019/1300 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/crime_violent_composition.csv#Edmonton/2025/1300 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Sexual offence which occurred prior to January 4, 1983",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2019/1300 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 1.27,
+        "numerator": 13,
+        "population": 1023307,
+        "scale": 100000,
+        "rounding": 0.005
+      },
+      {
+        "metric": "Sexual offence which occurred prior to January 4, 1983",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2025/1300 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 0.73,
+        "numerator": 9,
+        "population": 1238295,
+        "scale": 100000,
+        "rounding": 0.005
+      }
+    ],
+    "start": 1.27,
+    "end": 0.73,
+    "difference": -0.54,
+    "percent": -42.51968503937008,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | Sexual offence which occurred prior to January 4, 1983 (incidents per 100,000 residents) -42.5%"
+  },
+  {
+    "id": "1310_count",
+    "metric": "Sexual assault, level 3, aggravated",
+    "geography": "Edmonton",
+    "unit": "recorded incidents",
+    "denominator": "none",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/crime_violent_composition.csv#Edmonton/2019/1310 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/crime_violent_composition.csv#Edmonton/2025/1310 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Sexual assault, level 3, aggravated",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2019/1310 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 7
+      },
+      {
+        "metric": "Sexual assault, level 3, aggravated",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2025/1310 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 3
+      }
+    ],
+    "start": 7.0,
+    "end": 3.0,
+    "difference": -4.0,
+    "percent": -57.14285714285714,
+    "flags": [
+      "small baseline"
+    ],
+    "headline": "Edmonton, 2019–2025 | Sexual assault, level 3, aggravated (recorded incidents) -57.1%"
+  },
+  {
+    "id": "1310_rate",
+    "metric": "Sexual assault, level 3, aggravated",
+    "geography": "Edmonton",
+    "unit": "incidents per 100,000 residents",
+    "denominator": "EPS service population",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/crime_violent_composition.csv#Edmonton/2019/1310 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/crime_violent_composition.csv#Edmonton/2025/1310 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Sexual assault, level 3, aggravated",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2019/1310 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 0.68,
+        "numerator": 7,
+        "population": 1023307,
+        "scale": 100000,
+        "rounding": 0.005
+      },
+      {
+        "metric": "Sexual assault, level 3, aggravated",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2025/1310 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 0.24,
+        "numerator": 3,
+        "population": 1238295,
+        "scale": 100000,
+        "rounding": 0.005
+      }
+    ],
+    "start": 0.68,
+    "end": 0.24,
+    "difference": -0.44000000000000006,
+    "percent": -64.70588235294117,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | Sexual assault, level 3, aggravated (incidents per 100,000 residents) -64.7%"
+  },
+  {
+    "id": "1320_count",
+    "metric": "Sexual assault, level 2, weapon or bodily harm",
+    "geography": "Edmonton",
+    "unit": "recorded incidents",
+    "denominator": "none",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/crime_violent_composition.csv#Edmonton/2019/1320 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/crime_violent_composition.csv#Edmonton/2025/1320 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Sexual assault, level 2, weapon or bodily harm",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2019/1320 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 18
+      },
+      {
+        "metric": "Sexual assault, level 2, weapon or bodily harm",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2025/1320 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 32
+      }
+    ],
+    "start": 18.0,
+    "end": 32.0,
+    "difference": 14.0,
+    "percent": 77.77777777777779,
+    "flags": [
+      "small baseline"
+    ],
+    "headline": "Edmonton, 2019–2025 | Sexual assault, level 2, weapon or bodily harm (recorded incidents) +77.8%"
+  },
+  {
+    "id": "1320_rate",
+    "metric": "Sexual assault, level 2, weapon or bodily harm",
+    "geography": "Edmonton",
+    "unit": "incidents per 100,000 residents",
+    "denominator": "EPS service population",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/crime_violent_composition.csv#Edmonton/2019/1320 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/crime_violent_composition.csv#Edmonton/2025/1320 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Sexual assault, level 2, weapon or bodily harm",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2019/1320 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 1.76,
+        "numerator": 18,
+        "population": 1023307,
+        "scale": 100000,
+        "rounding": 0.005
+      },
+      {
+        "metric": "Sexual assault, level 2, weapon or bodily harm",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2025/1320 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 2.58,
+        "numerator": 32,
+        "population": 1238295,
+        "scale": 100000,
+        "rounding": 0.005
+      }
+    ],
+    "start": 1.76,
+    "end": 2.58,
+    "difference": 0.8200000000000001,
+    "percent": 46.59090909090909,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | Sexual assault, level 2, weapon or bodily harm (incidents per 100,000 residents) +46.6%"
+  },
+  {
+    "id": "1330_count",
+    "metric": "Sexual assault, level 1",
+    "geography": "Edmonton",
+    "unit": "recorded incidents",
+    "denominator": "none",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/crime_violent_composition.csv#Edmonton/2019/1330 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/crime_violent_composition.csv#Edmonton/2025/1330 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Sexual assault, level 1",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2019/1330 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 1045
+      },
+      {
+        "metric": "Sexual assault, level 1",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2025/1330 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 1164
+      }
+    ],
+    "start": 1045.0,
+    "end": 1164.0,
+    "difference": 119.0,
+    "percent": 11.38755980861244,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | Sexual assault, level 1 (recorded incidents) +11.4%"
+  },
+  {
+    "id": "1330_rate",
+    "metric": "Sexual assault, level 1",
+    "geography": "Edmonton",
+    "unit": "incidents per 100,000 residents",
+    "denominator": "EPS service population",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/crime_violent_composition.csv#Edmonton/2019/1330 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/crime_violent_composition.csv#Edmonton/2025/1330 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Sexual assault, level 1",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2019/1330 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 102.12,
+        "numerator": 1045,
+        "population": 1023307,
+        "scale": 100000,
+        "rounding": 0.005
+      },
+      {
+        "metric": "Sexual assault, level 1",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2025/1330 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 94.0,
+        "numerator": 1164,
+        "population": 1238295,
+        "scale": 100000,
+        "rounding": 0.005
+      }
+    ],
+    "start": 102.12,
+    "end": 94.0,
+    "difference": -8.120000000000005,
+    "percent": -7.95142969056013,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | Sexual assault, level 1 (incidents per 100,000 residents) -8.0%"
+  },
+  {
+    "id": "130_count",
+    "metric": "Total sexual violations against children",
+    "geography": "Edmonton",
+    "unit": "recorded incidents",
+    "denominator": "none",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/crime_violent_composition.csv#Edmonton/2019/130 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/crime_violent_composition.csv#Edmonton/2025/130 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Total sexual violations against children",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2019/130 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 289
+      },
+      {
+        "metric": "Total sexual violations against children",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2025/130 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 544
+      }
+    ],
+    "start": 289.0,
+    "end": 544.0,
+    "difference": 255.0,
+    "percent": 88.23529411764706,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | Total sexual violations against children (recorded incidents) +88.2%"
+  },
+  {
+    "id": "130_rate",
+    "metric": "Total sexual violations against children",
+    "geography": "Edmonton",
+    "unit": "incidents per 100,000 residents",
+    "denominator": "EPS service population",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/crime_violent_composition.csv#Edmonton/2019/130 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/crime_violent_composition.csv#Edmonton/2025/130 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Total sexual violations against children",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2019/130 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 28.24,
+        "numerator": 289,
+        "population": 1023307,
+        "scale": 100000,
+        "rounding": 0.005
+      },
+      {
+        "metric": "Total sexual violations against children",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2025/130 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 43.93,
+        "numerator": 544,
+        "population": 1238295,
+        "scale": 100000,
+        "rounding": 0.005
+      }
+    ],
+    "start": 28.24,
+    "end": 43.93,
+    "difference": 15.690000000000001,
+    "percent": 55.55949008498584,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | Total sexual violations against children (incidents per 100,000 residents) +55.6%"
+  },
+  {
+    "id": "1410_count",
+    "metric": "Assault, level 3, aggravated",
+    "geography": "Edmonton",
+    "unit": "recorded incidents",
+    "denominator": "none",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/crime_violent_composition.csv#Edmonton/2019/1410 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/crime_violent_composition.csv#Edmonton/2025/1410 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Assault, level 3, aggravated",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2019/1410 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 380
+      },
+      {
+        "metric": "Assault, level 3, aggravated",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2025/1410 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 339
+      }
+    ],
+    "start": 380.0,
+    "end": 339.0,
+    "difference": -41.0,
+    "percent": -10.789473684210527,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | Assault, level 3, aggravated (recorded incidents) -10.8%"
+  },
+  {
+    "id": "1410_rate",
+    "metric": "Assault, level 3, aggravated",
+    "geography": "Edmonton",
+    "unit": "incidents per 100,000 residents",
+    "denominator": "EPS service population",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/crime_violent_composition.csv#Edmonton/2019/1410 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/crime_violent_composition.csv#Edmonton/2025/1410 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Assault, level 3, aggravated",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2019/1410 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 37.13,
+        "numerator": 380,
+        "population": 1023307,
+        "scale": 100000,
+        "rounding": 0.005
+      },
+      {
+        "metric": "Assault, level 3, aggravated",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2025/1410 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 27.38,
+        "numerator": 339,
+        "population": 1238295,
+        "scale": 100000,
+        "rounding": 0.005
+      }
+    ],
+    "start": 37.13,
+    "end": 27.38,
+    "difference": -9.750000000000004,
+    "percent": -26.25908968489093,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | Assault, level 3, aggravated (incidents per 100,000 residents) -26.3%"
+  },
+  {
+    "id": "1420_count",
+    "metric": "Assault, level 2, weapon or bodily harm",
+    "geography": "Edmonton",
+    "unit": "recorded incidents",
+    "denominator": "none",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/crime_violent_composition.csv#Edmonton/2019/1420 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/crime_violent_composition.csv#Edmonton/2025/1420 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Assault, level 2, weapon or bodily harm",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2019/1420 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 2517
+      },
+      {
+        "metric": "Assault, level 2, weapon or bodily harm",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2025/1420 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 3471
+      }
+    ],
+    "start": 2517.0,
+    "end": 3471.0,
+    "difference": 954.0,
+    "percent": 37.902264600715135,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | Assault, level 2, weapon or bodily harm (recorded incidents) +37.9%"
+  },
+  {
+    "id": "1420_rate",
+    "metric": "Assault, level 2, weapon or bodily harm",
+    "geography": "Edmonton",
+    "unit": "incidents per 100,000 residents",
+    "denominator": "EPS service population",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/crime_violent_composition.csv#Edmonton/2019/1420 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/crime_violent_composition.csv#Edmonton/2025/1420 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Assault, level 2, weapon or bodily harm",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2019/1420 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 245.97,
+        "numerator": 2517,
+        "population": 1023307,
+        "scale": 100000,
+        "rounding": 0.005
+      },
+      {
+        "metric": "Assault, level 2, weapon or bodily harm",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2025/1420 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 280.3,
+        "numerator": 3471,
+        "population": 1238295,
+        "scale": 100000,
+        "rounding": 0.005
+      }
+    ],
+    "start": 245.97,
+    "end": 280.3,
+    "difference": 34.33000000000001,
+    "percent": 13.956986624385092,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | Assault, level 2, weapon or bodily harm (incidents per 100,000 residents) +14.0%"
+  },
+  {
+    "id": "1430_count",
+    "metric": "Assault, level 1",
+    "geography": "Edmonton",
+    "unit": "recorded incidents",
+    "denominator": "none",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/crime_violent_composition.csv#Edmonton/2019/1430 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/crime_violent_composition.csv#Edmonton/2025/1430 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Assault, level 1",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2019/1430 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 4138
+      },
+      {
+        "metric": "Assault, level 1",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2025/1430 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 5641
+      }
+    ],
+    "start": 4138.0,
+    "end": 5641.0,
+    "difference": 1503.0,
+    "percent": 36.321894635089414,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | Assault, level 1 (recorded incidents) +36.3%"
+  },
+  {
+    "id": "1430_rate",
+    "metric": "Assault, level 1",
+    "geography": "Edmonton",
+    "unit": "incidents per 100,000 residents",
+    "denominator": "EPS service population",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/crime_violent_composition.csv#Edmonton/2019/1430 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/crime_violent_composition.csv#Edmonton/2025/1430 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Assault, level 1",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2019/1430 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 404.38,
+        "numerator": 4138,
+        "population": 1023307,
+        "scale": 100000,
+        "rounding": 0.005
+      },
+      {
+        "metric": "Assault, level 1",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2025/1430 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 455.55,
+        "numerator": 5641,
+        "population": 1238295,
+        "scale": 100000,
+        "rounding": 0.005
+      }
+    ],
+    "start": 404.38,
+    "end": 455.55,
+    "difference": 51.170000000000016,
+    "percent": 12.653939363964591,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | Assault, level 1 (incidents per 100,000 residents) +12.7%"
+  },
+  {
+    "id": "135_count",
+    "metric": "Total assaults against a peace officer",
+    "geography": "Edmonton",
+    "unit": "recorded incidents",
+    "denominator": "none",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/crime_violent_composition.csv#Edmonton/2019/135 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/crime_violent_composition.csv#Edmonton/2025/135 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Total assaults against a peace officer",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2019/135 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 447
+      },
+      {
+        "metric": "Total assaults against a peace officer",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2025/135 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 700
+      }
+    ],
+    "start": 447.0,
+    "end": 700.0,
+    "difference": 253.0,
+    "percent": 56.59955257270693,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | Total assaults against a peace officer (recorded incidents) +56.6%"
+  },
+  {
+    "id": "135_rate",
+    "metric": "Total assaults against a peace officer",
+    "geography": "Edmonton",
+    "unit": "incidents per 100,000 residents",
+    "denominator": "EPS service population",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/crime_violent_composition.csv#Edmonton/2019/135 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/crime_violent_composition.csv#Edmonton/2025/135 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Total assaults against a peace officer",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2019/135 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 43.68,
+        "numerator": 447,
+        "population": 1023307,
+        "scale": 100000,
+        "rounding": 0.005
+      },
+      {
+        "metric": "Total assaults against a peace officer",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2025/135 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 56.53,
+        "numerator": 700,
+        "population": 1238295,
+        "scale": 100000,
+        "rounding": 0.005
+      }
+    ],
+    "start": 43.68,
+    "end": 56.53,
+    "difference": 12.850000000000001,
+    "percent": 29.418498168498168,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | Total assaults against a peace officer (incidents per 100,000 residents) +29.4%"
+  },
+  {
+    "id": "140_count",
+    "metric": "Total other assaults",
+    "geography": "Edmonton",
+    "unit": "recorded incidents",
+    "denominator": "none",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/crime_violent_composition.csv#Edmonton/2019/140 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/crime_violent_composition.csv#Edmonton/2025/140 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Total other assaults",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2019/140 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 100
+      },
+      {
+        "metric": "Total other assaults",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2025/140 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 44
+      }
+    ],
+    "start": 100.0,
+    "end": 44.0,
+    "difference": -56.0,
+    "percent": -56.00000000000001,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | Total other assaults (recorded incidents) -56.0%"
+  },
+  {
+    "id": "140_rate",
+    "metric": "Total other assaults",
+    "geography": "Edmonton",
+    "unit": "incidents per 100,000 residents",
+    "denominator": "EPS service population",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/crime_violent_composition.csv#Edmonton/2019/140 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/crime_violent_composition.csv#Edmonton/2025/140 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Total other assaults",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2019/140 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 9.77,
+        "numerator": 100,
+        "population": 1023307,
+        "scale": 100000,
+        "rounding": 0.005
+      },
+      {
+        "metric": "Total other assaults",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2025/140 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 3.55,
+        "numerator": 44,
+        "population": 1238295,
+        "scale": 100000,
+        "rounding": 0.005
+      }
+    ],
+    "start": 9.77,
+    "end": 3.55,
+    "difference": -6.22,
+    "percent": -63.66427840327533,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | Total other assaults (incidents per 100,000 residents) -63.7%"
+  },
+  {
+    "id": "150_count",
+    "metric": "Total firearms, use of, discharge, pointing",
+    "geography": "Edmonton",
+    "unit": "recorded incidents",
+    "denominator": "none",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/crime_violent_composition.csv#Edmonton/2019/150 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/crime_violent_composition.csv#Edmonton/2025/150 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Total firearms, use of, discharge, pointing",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2019/150 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 63
+      },
+      {
+        "metric": "Total firearms, use of, discharge, pointing",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2025/150 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 169
+      }
+    ],
+    "start": 63.0,
+    "end": 169.0,
+    "difference": 106.0,
+    "percent": 168.25396825396825,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | Total firearms, use of, discharge, pointing (recorded incidents) +168.3%"
+  },
+  {
+    "id": "150_rate",
+    "metric": "Total firearms, use of, discharge, pointing",
+    "geography": "Edmonton",
+    "unit": "incidents per 100,000 residents",
+    "denominator": "EPS service population",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/crime_violent_composition.csv#Edmonton/2019/150 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/crime_violent_composition.csv#Edmonton/2025/150 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Total firearms, use of, discharge, pointing",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2019/150 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 6.16,
+        "numerator": 63,
+        "population": 1023307,
+        "scale": 100000,
+        "rounding": 0.005
+      },
+      {
+        "metric": "Total firearms, use of, discharge, pointing",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2025/150 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 13.65,
+        "numerator": 169,
+        "population": 1238295,
+        "scale": 100000,
+        "rounding": 0.005
+      }
+    ],
+    "start": 6.16,
+    "end": 13.65,
+    "difference": 7.49,
+    "percent": 121.59090909090908,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | Total firearms, use of, discharge, pointing (incidents per 100,000 residents) +121.6%"
+  },
+  {
+    "id": "160_count",
+    "metric": "Total robbery",
+    "geography": "Edmonton",
+    "unit": "recorded incidents",
+    "denominator": "none",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/crime_violent_composition.csv#Edmonton/2019/160 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/crime_violent_composition.csv#Edmonton/2025/160 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Total robbery",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2019/160 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 1484
+      },
+      {
+        "metric": "Total robbery",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2025/160 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 1416
+      }
+    ],
+    "start": 1484.0,
+    "end": 1416.0,
+    "difference": -68.0,
+    "percent": -4.5822102425876015,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | Total robbery (recorded incidents) -4.6%"
+  },
+  {
+    "id": "160_rate",
+    "metric": "Total robbery",
+    "geography": "Edmonton",
+    "unit": "incidents per 100,000 residents",
+    "denominator": "EPS service population",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/crime_violent_composition.csv#Edmonton/2019/160 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/crime_violent_composition.csv#Edmonton/2025/160 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Total robbery",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2019/160 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 145.02,
+        "numerator": 1484,
+        "population": 1023307,
+        "scale": 100000,
+        "rounding": 0.005
+      },
+      {
+        "metric": "Total robbery",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2025/160 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 114.35,
+        "numerator": 1416,
+        "population": 1238295,
+        "scale": 100000,
+        "rounding": 0.005
+      }
+    ],
+    "start": 145.02,
+    "end": 114.35,
+    "difference": -30.670000000000016,
+    "percent": -21.14880706109503,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | Total robbery (incidents per 100,000 residents) -21.1%"
+  },
+  {
+    "id": "510_count",
+    "metric": "Total forcible confinement or kidnapping",
+    "geography": "Edmonton",
+    "unit": "recorded incidents",
+    "denominator": "none",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/crime_violent_composition.csv#Edmonton/2019/510 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/crime_violent_composition.csv#Edmonton/2025/510 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Total forcible confinement or kidnapping",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2019/510 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 115
+      },
+      {
+        "metric": "Total forcible confinement or kidnapping",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2025/510 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 94
+      }
+    ],
+    "start": 115.0,
+    "end": 94.0,
+    "difference": -21.0,
+    "percent": -18.26086956521739,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | Total forcible confinement or kidnapping (recorded incidents) -18.3%"
+  },
+  {
+    "id": "510_rate",
+    "metric": "Total forcible confinement or kidnapping",
+    "geography": "Edmonton",
+    "unit": "incidents per 100,000 residents",
+    "denominator": "EPS service population",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/crime_violent_composition.csv#Edmonton/2019/510 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/crime_violent_composition.csv#Edmonton/2025/510 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Total forcible confinement or kidnapping",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2019/510 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 11.24,
+        "numerator": 115,
+        "population": 1023307,
+        "scale": 100000,
+        "rounding": 0.005
+      },
+      {
+        "metric": "Total forcible confinement or kidnapping",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2025/510 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 7.59,
+        "numerator": 94,
+        "population": 1238295,
+        "scale": 100000,
+        "rounding": 0.005
+      }
+    ],
+    "start": 11.24,
+    "end": 7.59,
+    "difference": -3.6500000000000004,
+    "percent": -32.47330960854093,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | Total forcible confinement or kidnapping (incidents per 100,000 residents) -32.5%"
+  },
+  {
+    "id": "170_count",
+    "metric": "Total abduction",
+    "geography": "Edmonton",
+    "unit": "recorded incidents",
+    "denominator": "none",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/crime_violent_composition.csv#Edmonton/2019/170 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/crime_violent_composition.csv#Edmonton/2025/170 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Total abduction",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2019/170 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 19
+      },
+      {
+        "metric": "Total abduction",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2025/170 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 13
+      }
+    ],
+    "start": 19.0,
+    "end": 13.0,
+    "difference": -6.0,
+    "percent": -31.57894736842105,
+    "flags": [
+      "small baseline"
+    ],
+    "headline": "Edmonton, 2019–2025 | Total abduction (recorded incidents) -31.6%"
+  },
+  {
+    "id": "170_rate",
+    "metric": "Total abduction",
+    "geography": "Edmonton",
+    "unit": "incidents per 100,000 residents",
+    "denominator": "EPS service population",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/crime_violent_composition.csv#Edmonton/2019/170 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/crime_violent_composition.csv#Edmonton/2025/170 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Total abduction",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2019/170 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 1.86,
+        "numerator": 19,
+        "population": 1023307,
+        "scale": 100000,
+        "rounding": 0.005
+      },
+      {
+        "metric": "Total abduction",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2025/170 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 1.05,
+        "numerator": 13,
+        "population": 1238295,
+        "scale": 100000,
+        "rounding": 0.005
+      }
+    ],
+    "start": 1.86,
+    "end": 1.05,
+    "difference": -0.81,
+    "percent": -43.54838709677419,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | Total abduction (incidents per 100,000 residents) -43.5%"
+  },
+  {
+    "id": "1620_count",
+    "metric": "Extortion",
+    "geography": "Edmonton",
+    "unit": "recorded incidents",
+    "denominator": "none",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/crime_violent_composition.csv#Edmonton/2019/1620 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/crime_violent_composition.csv#Edmonton/2025/1620 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Extortion",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2019/1620 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 141
+      },
+      {
+        "metric": "Extortion",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2025/1620 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 282
+      }
+    ],
+    "start": 141.0,
+    "end": 282.0,
+    "difference": 141.0,
+    "percent": 100.0,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | Extortion (recorded incidents) +100.0%"
+  },
+  {
+    "id": "1620_rate",
+    "metric": "Extortion",
+    "geography": "Edmonton",
+    "unit": "incidents per 100,000 residents",
+    "denominator": "EPS service population",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/crime_violent_composition.csv#Edmonton/2019/1620 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/crime_violent_composition.csv#Edmonton/2025/1620 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Extortion",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2019/1620 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 13.78,
+        "numerator": 141,
+        "population": 1023307,
+        "scale": 100000,
+        "rounding": 0.005
+      },
+      {
+        "metric": "Extortion",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2025/1620 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 22.77,
+        "numerator": 282,
+        "population": 1238295,
+        "scale": 100000,
+        "rounding": 0.005
+      }
+    ],
+    "start": 13.78,
+    "end": 22.77,
+    "difference": 8.99,
+    "percent": 65.23947750362845,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | Extortion (incidents per 100,000 residents) +65.2%"
+  },
+  {
+    "id": "1625_count",
+    "metric": "Criminal harassment",
+    "geography": "Edmonton",
+    "unit": "recorded incidents",
+    "denominator": "none",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/crime_violent_composition.csv#Edmonton/2019/1625 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/crime_violent_composition.csv#Edmonton/2025/1625 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Criminal harassment",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2019/1625 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 270
+      },
+      {
+        "metric": "Criminal harassment",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2025/1625 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 306
+      }
+    ],
+    "start": 270.0,
+    "end": 306.0,
+    "difference": 36.0,
+    "percent": 13.333333333333334,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | Criminal harassment (recorded incidents) +13.3%"
+  },
+  {
+    "id": "1625_rate",
+    "metric": "Criminal harassment",
+    "geography": "Edmonton",
+    "unit": "incidents per 100,000 residents",
+    "denominator": "EPS service population",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/crime_violent_composition.csv#Edmonton/2019/1625 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/crime_violent_composition.csv#Edmonton/2025/1625 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Criminal harassment",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2019/1625 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 26.39,
+        "numerator": 270,
+        "population": 1023307,
+        "scale": 100000,
+        "rounding": 0.005
+      },
+      {
+        "metric": "Criminal harassment",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2025/1625 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 24.71,
+        "numerator": 306,
+        "population": 1238295,
+        "scale": 100000,
+        "rounding": 0.005
+      }
+    ],
+    "start": 26.39,
+    "end": 24.71,
+    "difference": -1.6799999999999997,
+    "percent": -6.366047745358089,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | Criminal harassment (incidents per 100,000 residents) -6.4%"
+  },
+  {
+    "id": "1627_count",
+    "metric": "Uttering threats",
+    "geography": "Edmonton",
+    "unit": "recorded incidents",
+    "denominator": "none",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/crime_violent_composition.csv#Edmonton/2019/1627 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/crime_violent_composition.csv#Edmonton/2025/1627 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Uttering threats",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2019/1627 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 1436
+      },
+      {
+        "metric": "Uttering threats",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2025/1627 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 1623
+      }
+    ],
+    "start": 1436.0,
+    "end": 1623.0,
+    "difference": 187.0,
+    "percent": 13.022284122562674,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | Uttering threats (recorded incidents) +13.0%"
+  },
+  {
+    "id": "1627_rate",
+    "metric": "Uttering threats",
+    "geography": "Edmonton",
+    "unit": "incidents per 100,000 residents",
+    "denominator": "EPS service population",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/crime_violent_composition.csv#Edmonton/2019/1627 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/crime_violent_composition.csv#Edmonton/2025/1627 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Uttering threats",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2019/1627 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 140.33,
+        "numerator": 1436,
+        "population": 1023307,
+        "scale": 100000,
+        "rounding": 0.005
+      },
+      {
+        "metric": "Uttering threats",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2025/1627 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 131.07,
+        "numerator": 1623,
+        "population": 1238295,
+        "scale": 100000,
+        "rounding": 0.005
+      }
+    ],
+    "start": 140.33,
+    "end": 131.07,
+    "difference": -9.26000000000002,
+    "percent": -6.5987315613197595,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | Uttering threats (incidents per 100,000 residents) -6.6%"
+  },
+  {
+    "id": "1626_count",
+    "metric": "Indecent/Harassing communications",
+    "geography": "Edmonton",
+    "unit": "recorded incidents",
+    "denominator": "none",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/crime_violent_composition.csv#Edmonton/2019/1626 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/crime_violent_composition.csv#Edmonton/2025/1626 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Indecent/Harassing communications",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2019/1626 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 426
+      },
+      {
+        "metric": "Indecent/Harassing communications",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2025/1626 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 692
+      }
+    ],
+    "start": 426.0,
+    "end": 692.0,
+    "difference": 266.0,
+    "percent": 62.441314553990615,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | Indecent/Harassing communications (recorded incidents) +62.4%"
+  },
+  {
+    "id": "1626_rate",
+    "metric": "Indecent/Harassing communications",
+    "geography": "Edmonton",
+    "unit": "incidents per 100,000 residents",
+    "denominator": "EPS service population",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/crime_violent_composition.csv#Edmonton/2019/1626 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/crime_violent_composition.csv#Edmonton/2025/1626 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Indecent/Harassing communications",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2019/1626 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 41.63,
+        "numerator": 426,
+        "population": 1023307,
+        "scale": 100000,
+        "rounding": 0.005
+      },
+      {
+        "metric": "Indecent/Harassing communications",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2025/1626 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 55.88,
+        "numerator": 692,
+        "population": 1238295,
+        "scale": 100000,
+        "rounding": 0.005
+      }
+    ],
+    "start": 41.63,
+    "end": 55.88,
+    "difference": 14.25,
+    "percent": 34.23012250780687,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | Indecent/Harassing communications (incidents per 100,000 residents) +34.2%"
+  },
+  {
+    "id": "190_count",
+    "metric": "Total offences in relation to sexual services",
+    "geography": "Edmonton",
+    "unit": "recorded incidents",
+    "denominator": "none",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/crime_violent_composition.csv#Edmonton/2019/190 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/crime_violent_composition.csv#Edmonton/2025/190 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Total offences in relation to sexual services",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2019/190 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 117
+      },
+      {
+        "metric": "Total offences in relation to sexual services",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2025/190 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 50
+      }
+    ],
+    "start": 117.0,
+    "end": 50.0,
+    "difference": -67.0,
+    "percent": -57.26495726495726,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | Total offences in relation to sexual services (recorded incidents) -57.3%"
+  },
+  {
+    "id": "190_rate",
+    "metric": "Total offences in relation to sexual services",
+    "geography": "Edmonton",
+    "unit": "incidents per 100,000 residents",
+    "denominator": "EPS service population",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/crime_violent_composition.csv#Edmonton/2019/190 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/crime_violent_composition.csv#Edmonton/2025/190 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Total offences in relation to sexual services",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2019/190 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 11.43,
+        "numerator": 117,
+        "population": 1023307,
+        "scale": 100000,
+        "rounding": 0.005
+      },
+      {
+        "metric": "Total offences in relation to sexual services",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2025/190 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 4.04,
+        "numerator": 50,
+        "population": 1238295,
+        "scale": 100000,
+        "rounding": 0.005
+      }
+    ],
+    "start": 11.43,
+    "end": 4.04,
+    "difference": -7.39,
+    "percent": -64.65441819772528,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | Total offences in relation to sexual services (incidents per 100,000 residents) -64.7%"
+  },
+  {
+    "id": "180_count",
+    "metric": "Total other violent violations",
+    "geography": "Edmonton",
+    "unit": "recorded incidents",
+    "denominator": "none",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/crime_violent_composition.csv#Edmonton/2019/180 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/crime_violent_composition.csv#Edmonton/2025/180 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Total other violent violations",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2019/180 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 163
+      },
+      {
+        "metric": "Total other violent violations",
+        "unit": "recorded incidents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2025/180 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "none",
+        "value": 522
+      }
+    ],
+    "start": 163.0,
+    "end": 522.0,
+    "difference": 359.0,
+    "percent": 220.24539877300614,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | Total other violent violations (recorded incidents) +220.2%"
+  },
+  {
+    "id": "180_rate",
+    "metric": "Total other violent violations",
+    "geography": "Edmonton",
+    "unit": "incidents per 100,000 residents",
+    "denominator": "EPS service population",
+    "prices": "none",
+    "coverage": "UCR",
+    "period_basis": "calendar",
+    "years": [
+      2019,
+      2025
+    ],
+    "sources": [
+      "data/clean/crime_violent_composition.csv#Edmonton/2019/180 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+      "data/clean/crime_violent_composition.csv#Edmonton/2025/180 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025"
+    ],
+    "observations": [
+      {
+        "metric": "Total other violent violations",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2019,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2019/180 and data/clean/matched_annual_panel.csv#Edmonton EPS/2019",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 15.93,
+        "numerator": 163,
+        "population": 1023307,
+        "scale": 100000,
+        "rounding": 0.005
+      },
+      {
+        "metric": "Total other violent violations",
+        "unit": "incidents per 100,000 residents",
+        "geography": "Edmonton",
+        "year": 2025,
+        "prices": "none",
+        "source": "data/clean/crime_violent_composition.csv#Edmonton/2025/180 and data/clean/matched_annual_panel.csv#Edmonton EPS/2025",
+        "coverage": "UCR",
+        "period_basis": "calendar",
+        "status": "observed",
+        "denominator": "EPS service population",
+        "value": 42.15,
+        "numerator": 522,
+        "population": 1238295,
+        "scale": 100000,
+        "rounding": 0.005
+      }
+    ],
+    "start": 15.93,
+    "end": 42.15,
+    "difference": 26.22,
+    "percent": 164.5951035781544,
+    "flags": [],
+    "headline": "Edmonton, 2019–2025 | Total other violent violations (incidents per 100,000 residents) +164.6%"
+  }
+]

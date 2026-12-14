@@ -1,0 +1,51 @@
+{
+  "decisions": {
+    "120_count": {
+      "undefined growth": "Both rates and counts were zero. Growth is undefined.",
+      "small baseline": "Both rates and counts were zero. Growth is undefined."
+    },
+    "120_rate": {
+      "undefined growth": "Both rates and counts were zero. Growth is undefined."
+    },
+    "1210_count": {
+      "small baseline": "Show 13 versus 12 incidents in the linked chart data. See review/comparisons.md for sensitivity."
+    },
+    "1300_count": {
+      "small baseline": "Show 13 versus 9 incidents in the linked chart data. See review/comparisons.md for sensitivity."
+    },
+    "1310_count": {
+      "small baseline": "Show 7 versus 3 incidents in the linked chart data. See review/comparisons.md for sensitivity."
+    },
+    "1320_count": {
+      "small baseline": "Show 18 versus 32 incidents in the linked chart data. See review/comparisons.md for sensitivity."
+    },
+    "170_count": {
+      "small baseline": "Show 19 versus 13 incidents in the linked chart data. See review/comparisons.md for sensitivity."
+    }
+  },
+  "reviewed_files": {
+    "README.md": "603580c3a28949630dbfb3757d34162f92805ef30c78af3f206df00c3adeebd7",
+    "headlines.txt": "b207604f9c9f13ed8080961cdb8a5431823cebafd4fcf339a77bcc62ad6f5ae5",
+    "index.html": "c2c35a53de8ccd803b29f1b4072b13d45937e737b3b3884de23554e5d6185e99",
+    "output/edmonton-police-spending.pdf": "1770665ba09d3f8b9c1d443a3d2a01dd40a1b8ccc240f7479ea75f28a9a5672f",
+    "review/comparisons.md": "d9a458128a785b8b7266ed48754b2976758541895658d0312d07de03a5d0f05c",
+    "notebooks/02-levels-and-offences.ipynb": "1db9d2771027bd21c638f36a650083b738fe3127ac9742477036a0d4311e52cf",
+    "output/tables/fig0_spending.csv": "8c1607eaa66eba91bff29565c058b0072c08bb91254e80291deabcd8bf94169c",
+    "output/tables/fig2_violence_mix.csv": "9a8cc65382bce02e720604f3bb4620203daee8c8470425e57f20185c7bbdafc7",
+    "output/tables/baseline_windows.csv": "61d2c0c59e44ccdf03f1eef9618e31525297caf48133f8034a2d3a75b832c169",
+    "figures/00-spending.png": "9270737161f200edadab1142de0b125569d1e989af461b197d08d8a220557f7f",
+    "figures/01-edmonton-trends.png": "e8e95f6a8e11883a4d2b14ff5970557e15b30f1c865fc9a3abab6b7d053460ab",
+    "figures/02-violence-mix.png": "90b4f561434a77657c6b9a1b1718e53d61b63bb32317deaaa497d1a4c7b156c3",
+    "figures/03-crime-after-budget-increases.png": "d12455aec79cae27bf28e2cbf76db8178ad0c769f33327ec029790afe2ce5ccf",
+    "figures/04-spending-and-violence.png": "3bf5d3ffafd4b5069c4f37a360feffb5616edc9ee499ba2f3569446fbab2e984",
+    "figures/05-slowdowns.png": "a859086817b8a423938b40e21b6591f0e7ee597088fb4ee0c7461c1240c1d9b9",
+    "figures/06-city-comparison.png": "bc801aa7c21e2d24909367c3c5760f9a5700015870770dbcf5ccc68dba5ad928",
+    "figures/print/00-spending.png": "af31a1917de417ae22ebdf7de373b0f207b1c4cd0f1a6930f8908c0e10db0229",
+    "figures/print/01-edmonton-trends.png": "a178e2dca69f9c5311d83d5d028bb28262ff6e348b0290f48aad324117e609dd",
+    "figures/print/02-violence-mix.png": "77100d83989de3192acef775c130690dcabb3b8c6ad9cf87ed720a6778914f7f",
+    "figures/print/03-crime-after-budget-increases.png": "bfcc5483e49caf3617e9e51445ba218771fc79ecf42fa0cb7061881feb954a5b",
+    "figures/print/04-spending-and-violence.png": "1ee90865671650d616fe8e2e514e536b457fafbdb3725a7c99288909f37c28d5",
+    "figures/print/05-slowdowns.png": "461a462028388caeda878689b6a115c5c30df627f7bf64d5229a95ffdd63cbb3",
+    "figures/print/06-city-comparison.png": "eeacf7e6aa477a471930bdf90ff6405f83c10d09b666f54c47ec7205f3f56403"
+  }
+}

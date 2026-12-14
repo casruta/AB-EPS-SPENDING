@@ -76,7 +76,7 @@ def value_bar(ax, y, value, color, theme, *, percent=True, height=.56, hatch=Non
 
 def spending_table(annual):
     staff = benchmarks()
-    endpoints = annual.loc[[2019, 2025], ["gross_actual_cad", "real_total", "population", "real_pc"]].copy()
+    endpoints = annual.loc[[2019, 2025], ["gross_actual_cad", "real_total", "population", "nominal_pc", "real_pc"]].copy()
     endpoints["officers_per_100k"] = [float(staff[f"officers_per_100k_{year}"]) for year in endpoints.index]
     result = endpoints.T.rename(columns={2019: "year_2019", 2025: "year_2025"})
     result["change_pct"] = 100 * (result.year_2025 / result.year_2019 - 1)
@@ -84,19 +84,20 @@ def spending_table(annual):
 
 
 def spending(data, theme):
-    fig, ax = plt.subplots(figsize=(6.4, 4.2))
-    fig.subplots_adjust(left=.37, right=.965, bottom=.2, top=.76)
+    fig, ax = plt.subplots(figsize=(6.4, 5.1))
+    fig.subplots_adjust(left=.385, right=.965, bottom=.21, top=.78)
     header(fig, "Spending per person fell after inflation",
-           "Edmonton police operating expenses and staffing, 2019 to 2025.", theme)
+           "Edmonton police operating expenses and staffing, 2019 to 2025.\nInflation adjustments use Edmonton prices in 2025 dollars.", theme)
     labels = ["Total spending", "Total after inflation", "Population served",
-              "Inflation-adjusted\nspending per person", "Officers per 100,000"]
+              "Spending per person\nbefore inflation adjustment",
+              "Inflation-adjusted\nspending per person", "Sworn officers\nper 100,000 residents"]
     horizontal_bars(ax, theme, labels, (-21, 47), [-20, -10, 0, 10, 20, 30, 40])
     for i, value in enumerate(data.change_pct):
-        color = theme["colors"][1] if i in (0, 1, 3) else theme["muted"]
+        color = theme["colors"][1] if i in (0, 1, 3, 4) else theme["muted"]
         value_bar(ax, i, value, color, theme)
     ax.xaxis.set_major_formatter(PercentFormatter(decimals=0))
     ax.set_xlabel("Change since 2019")
-    footer(fig, "Sources  ·  EPS accounts and Statistics Canada", theme)
+    footer(fig, "Staffing uses full-time equivalents and same-year populations.\n" + MUNICIPAL_SOURCE, theme)
     return fig
 
 
@@ -152,21 +153,45 @@ def offence_table(annual):
         assert abs(rates[year].sum() - annual.loc[year, "violent_rate"]) <= .005 * (len(rates) + 1)
     rates["group"] = rates.index.map(OFFENCES)
     rates["change"] = (rates[2025] - rates[2019]).round(2)
+    counts = selected.pivot(index="ucr_code", columns="year", values="count")
+    for year in (2019, 2025):
+        rates[f"count_{year}"] = counts[year]
+    rates["count_change"] = counts[2025] - counts[2019]
+    rates["count_change_pct"] = 100 * rates.count_change / counts[2019].where(counts[2019] > 0)
+    rates["rate_change_pct"] = 100 * rates.change / rates[2019].where(rates[2019] > 0)
     return rates.rename(columns={2019: "rate_2019", 2025: "rate_2025"}).sort_values(
         "change", ascending=False)
 
 
 def composition(bar, theme):
-    fig, ax = plt.subplots(figsize=(6.4, 8.7))
-    fig.subplots_adjust(left=.438, right=.965, bottom=.115, top=.885)
-    header(fig, "Two assault categories rose the most",
-           "Edmonton, 2019 to 2025. Change in reported incidents per 100,000.", theme)
-    horizontal_bars(ax, theme, bar.group, (-59, 74), [-40, -20, 0, 20, 40, 60])
-    ax.set_ylim(len(bar) - .5, -.5)
-    for i, value in enumerate(bar.change):
-        value_bar(ax, i, value, theme["colors"][0 if value >= 0 else 1], theme, percent=False)
-    ax.set_xlabel("Change per 100,000 residents")
-    footer(fig, "Source  ·  Statistics Canada, Uniform Crime Reporting Survey", theme)
+    fig, ax = plt.subplots(figsize=(6.4, 9.2))
+    header(fig, "Assaults led the violent crime increase",
+           "Edmonton police reports per 100,000 residents, 2019 to 2025.\n"
+           "Bars show the difference in rates. The last column shows growth.", theme)
+    fig.subplots_adjust(left=.035, right=.965, bottom=.145, top=.855)
+    ax.set(xlim=(0, 600), ylim=(len(bar)-.5, -1.5))
+    ax.axis("off")
+    def cell(x, y, text, align="right", bold=False):
+        ax.text(x, y, text, ha=align, va="center", size=NOTE,
+                weight="bold" if bold else "normal", color=theme["text"])
+    cell(0, -1, "Offence", "left", True)
+    for x, title in [(288, "2019"), (348, "2025"), (510, "Difference"), (599, "Growth")]:
+        cell(x, -1, title, bold=True)
+    ax.vlines(402, -.45, len(bar)-.5, color=theme["muted"], lw=.75)
+    factor = min(82 / max(bar.change.max(), 1), 50 / max(-bar.change.min(), 1))
+    for i, row in enumerate(bar.itertuples()):
+        ax.axhline(i-.5, color=theme["grid"], lw=.55)
+        cell(0, i, row.group, "left")
+        cell(288, i, f"{row.rate_2019:.2f}")
+        cell(348, i, f"{row.rate_2025:.2f}")
+        ax.barh(i, row.change * factor, left=402, height=.53,
+                color=theme["colors"][int(row.change < 0)], linewidth=0)
+        cell(528, i, signed(row.change, 2))
+        cell(599, i, "n/a" if pd.isna(row.rate_change_pct) else signed(row.rate_change_pct) + "%")
+    footer(fig, "Level 1 is common assault. Level 2 covers assault involving a\n"
+           "weapon, bodily harm, choking, suffocation or strangulation.\n"
+           "Growth is n/a when the starting rate is zero.\n"
+           "Source  ·  Statistics Canada, Uniform Crime Reporting Survey", theme)
     return fig
 
 

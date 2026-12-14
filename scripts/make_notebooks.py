@@ -76,10 +76,11 @@ display(ed.loc[[2010,2019,2025], ["gross_actual_cad","cpi","population","real_pc
 md("### Counts and rates can move at different speeds"),
 code("""compare = changes[(changes.series==BASE) & (changes.from_year==2019) & (changes.to_year==2025)]
 print(compare[["metric","start","end","percent_change"]].round(2).to_string(index=False))"""),
-md("### Additive change within the violent total\n\nRates are per 100,000 residents. Summing the 23 disjoint source categories in counts reproduces each annual total. Small rounding differences apply to the published rates."),
+md("### Additive change within the violent total\n\nRates are per 100,000 residents. Summing the 23 disjoint source categories in counts reproduces each annual total. Small rounding differences apply to the published rates. The last column measures relative growth. A zero starting rate leaves growth undefined (NaN)."),
 code("""viol = pd.read_csv(clean / "crime_violent_composition.csv")
 x = viol[viol.city.eq("Edmonton") & viol.year.isin([2019,2025])].pivot(index="violation",columns="year",values="rate_per_100k")
 x["change"] = x[2025] - x[2019]
+x["rate_change_pct"] = 100 * x["change"] / x[2019].where(x[2019] > 0)
 print(x.sort_values("change",ascending=False).round(2).to_string())"""),
 md("### Figures and their data\n\nThe lines compare crime rates and spending with their 2019 levels. By 2025, violent crime was higher, while real spending per resident and nonviolent crime were lower. The bars show that level 1 and level 2 assaults made the largest positive contributions among the individually named offences. Download the [trend data](../output/tables/fig1_trends.csv) and [offence data](../output/tables/fig2_violence_mix.csv)."),
 code("""chart("00-spending.png", "Spending increased overall but fell per resident after inflation, as did the number of officers per resident.")
