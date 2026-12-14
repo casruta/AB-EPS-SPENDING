@@ -6,7 +6,7 @@ import pandas as pd
 import statsmodels.api as sm
 
 matplotlib.use("Agg")
-from matplotlib import pyplot as plt
+from matplotlib import font_manager, pyplot as plt
 from matplotlib.ticker import PercentFormatter
 
 from analyse import BASE, OUT, ROOT, prep
@@ -14,14 +14,14 @@ from budget_and_crime import benchmarks, make
 from report_tables import build
 
 FIG = ROOT / "figures"
-STYLE = ROOT / "docs/styles/github-dark.mplstyle"
-DARK = dict(background="#0D1117", text="#E6EDF3", muted="#8B949E", grid="#30363D",
-            colors=("#58A6FF", "#E3B341", "#56D4DD"))
-LIGHT = dict(background="#FFFFFF", text="#172332", muted="#4C5B68", grid="#DCE2E6",
-             colors=("#075A9F", "#8A5400", "#00716F"))
+STYLE = ROOT / "docs/styles/velocity.mplstyle"
+SCREEN = dict(background="#F7F4ED", text="#0B0C0F", muted="#5E5F66", grid="#D8D1C2",
+            colors=("#1A3A6E", "#B23F15", "#356B4F"))
+LIGHT = dict(background="#FFFFFF", text="#0B0C0F", muted="#5E5F66", grid="#D8D1C2",
+             colors=("#1A3A6E", "#B23F15", "#356B4F"))
 # Type roles match the 640-pixel design canvas in the harness.
 TITLE, SUBTITLE, LABEL, NOTE = 18.72, 11.52, 10.8, 9.36
-MUNICIPAL_SOURCE = "Sources  ·  EPS financial records and Statistics Canada crime and price data"
+MUNICIPAL_SOURCE = "Sources  ·  EPS accounts and Statistics Canada"
 
 
 def header(fig, title, subtitle, theme):
@@ -32,7 +32,7 @@ def header(fig, title, subtitle, theme):
 
 
 def footer(fig, text, theme):
-    fig.text(.035, 14/(fig.get_figheight()*100), text, size=NOTE, va="bottom", color=theme["muted"])
+    fig.text(.035, 14/(fig.get_figheight()*100), text, size=NOTE, family="monospace", va="bottom", color=theme["muted"])
 
 
 def axis(ax, theme, grid="y"):
@@ -96,7 +96,7 @@ def spending(data, theme):
         value_bar(ax, i, value, color, theme)
     ax.xaxis.set_major_formatter(PercentFormatter(decimals=0))
     ax.set_xlabel("Change since 2019")
-    footer(fig, "Sources  ·  EPS accounts, Statistics Canada prices, population and officer counts", theme)
+    footer(fig, "Sources  ·  EPS accounts and Statistics Canada", theme)
     return fig
 
 
@@ -123,7 +123,7 @@ def trends(tr, theme):
     ax.set(xlim=(2009.7, 2025.3), xticks=[2010, 2015, 2019, 2022, 2025],
            ylim=(-41, 20), xlabel="Calendar year", ylabel="Change from 2019")
     ax.yaxis.set_major_formatter(PercentFormatter(decimals=0))
-    footer(fig, "Shading marks the first two pandemic years. Real spending adjusts for inflation.\n" +
+    footer(fig, "Shading marks 2020–21. Real spending adjusts for inflation.\n" +
            MUNICIPAL_SOURCE, theme)
     return fig
 
@@ -189,7 +189,7 @@ def annual_budget_and_crime(rows, theme):
                                             "violent_same_change_pct"]):
             ax.text(x, i, signed(float(row[field]), 2) + "%", ha="center", va="center", size=LABEL)
     footer(fig, "The approved gross operating budget is adjusted using Edmonton CPI.\n"
-           "The violent-crime rate is police-reported incidents per 100,000 residents.\n"
+           "Violent crime counts reported incidents per 100,000 residents.\n"
            "Sources  ·  EPS budgets and Statistics Canada price and crime data", theme)
     return fig
 
@@ -238,7 +238,7 @@ def timing(pairs, theme):
             fig.text(offset+.055, ypos, f"{description}   r = {signed(r, 2)}", size=LABEL, va="center")
     axes[0].set_ylabel("Change in violent-crime rate")
     fig.text(.545, .22, "Change in real spending per person", ha="center", size=SUBTITLE)
-    footer(fig, "Right of zero, spending rose. Above zero, the crime rate rose. Both axes use\n"
+    footer(fig, "Right of zero, spending rose. Above zero, crime rose. Axes use\n"
            "100 × log changes, approximately percentages. Shading shows the\n"
            "approximate 95% interval for the full-sample fitted mean.\n" +
            MUNICIPAL_SOURCE, theme)
@@ -273,7 +273,7 @@ def slowdowns(data, theme):
                             textcoords="offset points", ha="left" if direction > 0 else "right",
                             va="center", size=LABEL, annotation_clip=False,
                             bbox=dict(facecolor=theme["background"], edgecolor="none", pad=.35))
-    footer(fig, "Circle = first year. Triangle = next year. Below 0%, the rate fell. Groups use\n"
+    footer(fig, "Circle = first year. Triangle = next year. Groups use\n"
            "inflation-adjusted spending per resident in the first year.\n" + MUNICIPAL_SOURCE, theme)
     return fig
 
@@ -305,11 +305,15 @@ def comparison(data, theme):
     prov.xaxis.set_major_formatter(PercentFormatter(decimals=0))
     for i, item in enumerate(programs):
         value_bar(prov, i, data.loc[item, metrics[0]], theme["colors"][1], theme)
-    footer(fig, "Sources  ·  EPS, Calgary Police Service, Alberta accounts and Statistics Canada", theme)
+    footer(fig, "Sources  ·  EPS, Calgary police, Alberta and Statistics Canada", theme)
     return fig
 
 
 def render():
+    for font in sorted((ROOT / "docs/fonts").glob("*.ttf")):
+        font_manager.fontManager.addfont(font)
+    for family in ("Inter", "JetBrains Mono"):
+        font_manager.findfont(family, fallback_to_default=False)
     panel = pd.read_csv(ROOT / "data/clean/matched_annual_panel.csv")
     edmonton = panel[panel.series == BASE].sort_values("year")
     annual = edmonton.set_index("year")
@@ -344,7 +348,7 @@ def render():
         (slowdowns, episodes, "05-slowdowns.png"),
         (comparison, geos, "06-city-comparison.png"),
     ]
-    for out, theme in ((FIG, DARK), (FIG / "print", LIGHT)):
+    for out, theme in ((FIG, SCREEN), (FIG / "print", LIGHT)):
         out.mkdir(parents=True, exist_ok=True)
         with plt.style.context(STYLE), plt.rc_context({
             "figure.constrained_layout.use": False,

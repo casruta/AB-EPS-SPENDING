@@ -84,14 +84,14 @@ def markdown_inventory(body):
 def figure_files(root=ROOT):
     names = {name for name, _ in FIGURES}
     original_size = {}
-    for folder, background in [(root / "figures", (13, 17, 23)), (root / "figures/print", (255, 255, 255))]:
+    for folder, background in [(root / "figures", (247, 244, 237)), (root / "figures/print", (255, 255, 255))]:
         require({f.name for f in folder.glob("*.png")} == names, f"Unexpected figure inventory in {folder}")
         for name in sorted(names):
             with Image.open(folder / name) as im:
                 im.load()
                 require(im.format == "PNG" and im.width == 1280 and im.height >= 840, f"PNG or 2× size: {name}")
                 if folder.name == "print":
-                    require(im.size == original_size[name], f"Light and dark sizes differ: {name}")
+                    require(im.size == original_size[name], f"Print and screen sizes differ: {name}")
                 else:
                     original_size[name] = im.size
                 rgba = im.convert("RGBA")
