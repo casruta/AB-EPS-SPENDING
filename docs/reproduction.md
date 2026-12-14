@@ -2,6 +2,16 @@
 
 Run commands from the project root. The reference environment used Python 3.12.16. Install [the pinned analysis dependencies](../requirements.txt) in a virtual environment. All analysis CSVs, executed notebooks and figures are versioned. No API key is required.
 
+## Repository layout
+
+| Path | Purpose |
+| --- | --- |
+| `scripts/source/` | Download Statistics Canada and Calgary inputs and prepare selected municipal financial extracts. |
+| `scripts/` | Run source verification, cleaning, analysis, report generation and release checks. |
+| `data/raw/`, `data/metadata/`, `data/clean/` | Browse retained source records, provenance and validation metadata, and analysis-ready inputs. |
+| `notebooks/`, `review/` | Follow the executable analysis walkthroughs and inspect the source and methods reviews. |
+| `figures/`, `output/` | Find the published charts, tables and PDF. |
+
 ## Re-run the analysis from the clean data
 
 ```sh

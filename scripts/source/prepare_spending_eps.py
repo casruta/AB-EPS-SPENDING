@@ -5,7 +5,7 @@ from pathlib import Path
 from urllib.request import Request,urlopen
 from lxml import html
 
-ROOT=Path(__file__).resolve().parents[1]
+ROOT=Path(__file__).resolve().parents[2]
 RAW=ROOT/'data/raw/spending'; META=ROOT/'data/metadata/spending'
 COE='https://www.edmonton.ca/sites/default/files/public-files/assets/PDF/'
 EPC='https://edmontonpolicecommission.com/wp-content/uploads/'

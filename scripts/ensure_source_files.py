@@ -21,5 +21,5 @@ def main():
     ap=argparse.ArgumentParser();ap.add_argument('--province-only',action='store_true');ap.add_argument('--cache',type=Path,default=Path(os.getenv('EDM_RAW_CACHE',ROOT/'work'/'source-cache')));a=ap.parse_args()
     ensure_province()
     if not a.province_only and any(not (ROOT/'data/raw/crime'/f).is_file() for f in ['ucr_extract.csv.gz','csi_extract.csv.gz']):
-        subprocess.run([sys.executable,str(ROOT/'scripts/fetch_crime.py'),'--cache',str(a.cache)],check=True)
+        subprocess.run([sys.executable,str(ROOT/'scripts/source/fetch_crime.py'),'--cache',str(a.cache)],check=True)
 if __name__=='__main__':main()

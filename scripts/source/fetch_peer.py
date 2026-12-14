@@ -7,7 +7,7 @@ import argparse, csv, hashlib, json, re, subprocess, urllib.request
 from pathlib import Path
 from lxml import html
 
-ROOT=Path(__file__).resolve().parents[1]
+ROOT=Path(__file__).resolve().parents[2]
 SOURCES=[
  ('review','https://edmontonpolicecommission.com/wp-content/uploads/2024/08/Police-Budgeting-Final-Report_June-2022-002.pdf','Community Safety Knowledge Alliance; commissioned by Edmonton Police Commission and Peel Regional Police Board','Appendix D, printed p. 71 (PDF page 75), Actual Gross Expenditures, Calgary row','pdf',75),
  ('2021','https://www.calgary.ca/content/dam/www/cfod/finance/documents/plans-budgets-and-financial-reports/2023-2026-service-plans-budgets/2023-2026-service-plans-budgets-supplemental-information.pdf','City of Calgary','C2022-1051, revised attachment 8, Figure 3, printed p. 14 (PDF page 15), Police Services Expenditures, 2021 actuals','pdf',15),
