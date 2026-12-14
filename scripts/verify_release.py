@@ -99,6 +99,7 @@ def main():
     print("Checking the files as published.", flush=True)
     run(ROOT, "../docs/tools/check_release.py")
     run(ROOT, "review_comparisons.py")
+    run(ROOT, "verify_captions.py")
     run(ROOT, "validate_deliverables.py")
     run(ROOT, "audit_records.py")
     run(ROOT, "report_tables.py", "--check")
