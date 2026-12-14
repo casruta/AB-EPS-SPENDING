@@ -98,3 +98,9 @@ The [benchmarks](../output/tables/eps_benchmarks.csv) apply the unrounded 2019 r
 Run `python scripts/audit_finance.py`. For 2010–2025 it reads both gross cells from the selected annual source, applies each cell’s dollar multiplier and checks the approved budget and actual expenses separately. It multiplies each total by the ratio of 2025 Edmonton CPI to that year's CPI, then divides by the service population. Year-over-year change uses the previous year's value as the denominator.
 
 The [reconciliation table](../data/clean/spending_reconciliations.csv) preserves alternative figures. In 2024 the variance report lists $563.871 million in actual expenses. The two annual reports agree on $564.376 million, the study value. The $505,000 difference does not affect approved budgets.
+
+### Testing the timing of changes
+
+Run `python scripts/audit_timing.py` to reproduce violent-crime declines in the budget year, the next year, both, either, and over the full two years. Only 2011–2024 have both neighbours. Comparing 2011–2024 with the subset of years with nominal increases leaves just one year outside the subset. The full set gives context and shares observations with the subset. It cannot estimate the effect of a budget decision.
+
+The independent calculation also checks 55 correlations in each city using annual log changes. It tests alternate price and population measures, reversed ordering, pandemic exclusions and year omissions. Removing a raw year invalidates both changes touching it. Removing a single spending change leaves adjacent changes available. Calgary’s missing 2022 expense stays missing.

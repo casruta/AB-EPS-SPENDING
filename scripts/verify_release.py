@@ -102,6 +102,7 @@ def main():
     run(ROOT, "report_tables.py", "--check")
     run(ROOT, "budget_and_crime.py")
     run(ROOT, "audit_finance.py")
+    run(ROOT, "audit_timing.py")
     with tempfile.TemporaryDirectory(prefix="edmonton-report-") as temp:
         built = Path(temp) / "study"
         shutil.copytree(ROOT, built, ignore=shutil.ignore_patterns(
