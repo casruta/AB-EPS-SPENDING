@@ -1,6 +1,6 @@
 # Edmonton police spending study
 
-Before editing or regenerating any writing, apply [Protect my words](docs/data-analysis-harness.md#protect-my-words). Respect author-marked passages and human-written front matter even when a general rewrite is requested.
+Before editing or regenerating any writing, apply [Protect my words](docs/data-analysis-harness.md#protect-my-words). Respect passages between `#!#` and `\#!#` and human-written front matter even when a general rewrite is requested.
 
 Use the [research harness](docs/data-analysis-harness.md), its [tool selection workflow](docs/TOOL_SELECTION.md), the [approved and amended protocol](docs/study-protocol.md) and the [reproduction instructions](docs/reproduction.md). The empirical question concerns overall recorded violent crime, with nonviolent crime as a separate comparison. Keep public municipal accounts, provincial accounts, transfers, police personnel and scholarly estimates distinct. Document any new vintage or definition. The main report is README.md. Put cleaned analysis tables under data/clean and commit no download cache.
 
@@ -13,6 +13,6 @@ Use the [research harness](docs/data-analysis-harness.md), its [tool selection w
 
 ## Applying the harness
 
-This study uses [the pinned harness](https://github.com/casruta/data-analysis-harness/tree/3ed4ac982f843058fe20fc129d730293e4d5139c) under docs. Follow its [public records checks](docs/PUBLIC_RECORDS.md) and [chart guide](docs/DATA_VISUALIZATION_STYLE.md). The study protocol takes precedence on jurisdiction. Use municipal primary records for police budgets and accounts, Statistics Canada for service crime rates and prices, and Alberta records for provincial context. Keep research literature separate from observed data. Never substitute a provincial total for a police service.
+This study uses [the pinned harness](https://github.com/casruta/data-analysis-harness/tree/b060d5377baee7f234b2b7e739c6b9d2d7bb5b0d) under docs. Follow its [public records checks](docs/PUBLIC_RECORDS.md) and [chart guide](docs/DATA_VISUALIZATION_STYLE.md). The study protocol takes precedence on jurisdiction. Use municipal primary records for police budgets and accounts, Statistics Canada for service crime rates and prices, and Alberta records for provincial context. Keep research literature separate from observed data. Never substitute a provincial total for a police service.
 
 Use the existing Python pipeline for the matched panel and independent arithmetic checks for the report. Preserve source manifests and SHA-256 values. Investigate changes before refreshing data. Run `python scripts/verify_release.py` on each change and the full source and notebook checks before release. Review the rendered report for legibility and unsupported causal claims.
