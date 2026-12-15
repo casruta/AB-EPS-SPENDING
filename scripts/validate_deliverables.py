@@ -73,11 +73,24 @@ def markdown_inventory(body):
         require(f"output/tables/{data}" in links, f"Missing linked results CSV: {data}")
     require(len(re.findall(r"^# ", body, re.M)) == 1, "Expected a single report title")
     headings = re.findall(r"^## (.+)$", body, re.M)
-    for title in ("Abstract", "Executive summary", "How to read the numbers", "Sources and replication"):
-        require(title in headings, f"Missing report section: {title}")
-    questions = re.findall(r"^## (\d+)\. .+\?$", body, re.M)
-    require(questions == [str(i) for i in range(1, len(FIGURES) + 1)],
-            "Expected seven numbered research questions in order")
+    expected = [
+        "Abstract",
+        "Executive summary",
+        "Key measures",
+        "1. Spending per resident",
+        "2. Crime rates, 2019–2025",
+        "3. Offences driving the increase",
+        "4. Crime after budget increases",
+        "5. Spending and next-year crime",
+        "6. Slower violent crime growth",
+        "7. Edmonton and Calgary",
+        "Council’s budget decisions",
+        "Detailed results and checks",
+        "Other studies",
+        "Data limitations",
+        "Sources and replication",
+    ]
+    require(headings == expected, "Expected the complete report outline with seven numbered sections in order")
     return headings, sum(block.lstrip().startswith("|") for block in blocks)
 
 

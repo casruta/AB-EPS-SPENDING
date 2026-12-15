@@ -24,9 +24,9 @@
     }
   },
   "reviewed_files": {
-    "README.md": "6c3a83b9d9106a79e875a1561ecc587d3a33bb3e03f17419463a9ed138c5f675",
+    "README.md": "c5d6671b0af5edf49783812fbdeec37f57d16377a57373f16b4f74087346fb58",
     "headlines.txt": "b207604f9c9f13ed8080961cdb8a5431823cebafd4fcf339a77bcc62ad6f5ae5",
-    "index.html": "ac2ceb847ec4f51d6af5f148966db53cb838141eb3535614542a28e64c726014",
+    "index.html": "2fc6e07a735834a2175a5c0511c26f1990420fbc3c35a9312094c723280aba4d",
     "output/edmonton-police-spending.pdf": "8b84e4ed1cfe22b2fff55b9f1028fce0099d3a47d03c41a6cf83665e2cfb996e",
     "review/comparisons.md": "d9a458128a785b8b7266ed48754b2976758541895658d0312d07de03a5d0f05c",
     "notebooks/02-levels-and-offences.ipynb": "616ed006e34ed5301a690aa7c5878e4ed93ce193d2516369fedd62a83a6ad952",
@@ -57,7 +57,7 @@
     "review/openings.txt": "431009f2c320f05804c84515d72769b9918ae1c1fdc5679e0aae04e8022d9f4f"
   },
   "editorial": {
-    "report_sha256": "6c3a83b9d9106a79e875a1561ecc587d3a33bb3e03f17419463a9ed138c5f675",
+    "report_sha256": "c5d6671b0af5edf49783812fbdeec37f57d16377a57373f16b4f74087346fb58",
     "decision": "pass",
     "record": "review/reading.md",
     "figures": {
