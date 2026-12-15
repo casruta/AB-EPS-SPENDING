@@ -10,6 +10,9 @@ from matplotlib import font_manager, pyplot as plt
 from matplotlib.ticker import PercentFormatter
 
 from analyse import BASE, OUT, ROOT, prep
+import sys
+sys.path.insert(0, str(ROOT / "docs/tools"))
+from chart_labels import aligned_values, check_labels
 from budget_and_crime import benchmarks, make
 from report_tables import build
 
@@ -45,6 +48,7 @@ def axis(ax, theme, grid="y"):
 
 
 def save(fig, out, filename, theme):
+    check_labels(fig, [t for ax in fig.axes for t in ax.texts if t.get_gid() == "bar-value"])
     fig.savefig(out / filename, dpi=200, facecolor=theme["background"],
                 edgecolor=theme["background"], transparent=False)
     plt.close(fig)
@@ -68,10 +72,9 @@ def horizontal_bars(ax, theme, labels, limits, ticks):
 def value_bar(ax, y, value, color, theme, *, percent=True, height=.56, hatch=None):
     ax.barh(y, value, color=color, height=height, hatch=hatch,
             edgecolor=theme["background"], linewidth=0)
-    label = signed(value) + "%" if percent else signed(value, 2)
-    ax.annotate(label, (value, y), xytext=(4 if value >= 0 else -4, 0),
-                textcoords="offset points", ha="left" if value >= 0 else "right",
-                va="center", size=LABEL)
+    labels = aligned_values(ax, [y], [value], horizontal=True, offset=53,
+                            decimals=1 if percent else 2, suffix="%" if percent else "")
+    labels[0].set_gid("bar-value")
 
 
 def spending_table(annual):
@@ -85,7 +88,7 @@ def spending_table(annual):
 
 def spending(data, theme):
     fig, ax = plt.subplots(figsize=(6.4, 5.1))
-    fig.subplots_adjust(left=.385, right=.965, bottom=.21, top=.78)
+    fig.subplots_adjust(left=.385, right=.85, bottom=.21, top=.78)
     header(fig, "Spending per person fell after inflation",
            "Edmonton police operating expenses and staffing, 2019 to 2025.\nInflation adjustments use Edmonton prices in 2025 dollars.", theme)
     labels = ["Total spending", "Total after inflation", "Population served",
@@ -308,7 +311,7 @@ def comparison(data, theme):
     header(fig, "Cities saw opposite violent-crime trends",
            "Edmonton and Calgary, 2019 to 2025. Real spending adjusts for inflation.\n"
            "Crime rates measure reported incidents per 100,000 residents.", theme)
-    ax = fig.add_axes([.42, .5, .54, .32])
+    ax = fig.add_axes([.42, .5, .43, .32])
     labels = ["Real police spending\nper resident", "Violent-crime rate", "Nonviolent-crime rate"]
     metrics = ["real_spending_per_resident_change_pct", "violent_rate_change_pct", "nonviolent_rate_change_pct"]
     horizontal_bars(ax, theme, labels, (-44, 20), [-40, -20, 0, 20])
@@ -323,7 +326,7 @@ def comparison(data, theme):
     ax.tick_params(axis="y", pad=68)
     fig.text(.035, .397, "Alberta spending per resident", size=SUBTITLE, weight="bold")
     fig.text(.035, .355, "These three measures overlap and cannot be added together.", size=LABEL)
-    prov = fig.add_axes([.42, .124, .54, .199])
+    prov = fig.add_axes([.42, .124, .43, .199])
     programs = ["Alberta provincial and local", "Alberta government contract program", "Alberta municipal grant"]
     labels = ["Provincial and local total", "Contract policing and oversight", "Municipal grants"]
     horizontal_bars(prov, theme, labels, (-44, 20), [-40, -20, 0, 20])
