@@ -111,7 +111,7 @@ def make_html(source,repo,branch,breaks,css,private=False):
   if el.tag in ('h2','h3'):
    label=el.get('id') or re.sub(r'[^a-z0-9]+','-',el.text_content().lower()).strip('-')
    el.set('id',label)
-   classes=(['standalone-section'] if label in breaks else [])+(['sources'] if label=='reproducibility' else [])
+   classes=(['standalone-section'] if label in breaks else [])
    parent=root if el.tag=='h2' else chapter
    sec=etree.SubElement(parent,'section',{'class':' '.join(classes),'data-id':label})
    if el.tag=='h2':chapter=sec
