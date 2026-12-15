@@ -15,7 +15,7 @@ from urllib.parse import quote,urlsplit,urlunsplit
 from lxml import etree,html
 
 ROOT=Path(__file__).resolve().parents[1]
-REPO='https://github.com/casruta/AB-Police-Spending'
+REPO='https://github.com/casruta/AB-EPS-SPENDING'
 REF='main'
 DEFAULT_BREAKS=()
 def repopath(p):
@@ -106,12 +106,15 @@ def make_html(source,repo,branch,breaks,css,private=False):
  title=h1.text_content().strip()
  root=html.Element('main'); sec=etree.SubElement(root,'section',{'class':'front'})
  kicker=etree.SubElement(sec,'div',{'class':'kicker'});kicker.text='RESEARCH REPORT   /   ALBERTA'
+ chapter=sec
  for el in list(doc):
-  if el.tag=='h2':
+  if el.tag in ('h2','h3'):
    label=el.get('id') or re.sub(r'[^a-z0-9]+','-',el.text_content().lower()).strip('-')
    el.set('id',label)
-   classes=(['standalone-section'] if label in breaks else [])+(['sources'] if label=='sources-and-replication' else [])
-   sec=etree.SubElement(root,'section',{'class':' '.join(classes),'data-id':label})
+   classes=(['standalone-section'] if label in breaks else [])+(['sources'] if label=='reproducibility' else [])
+   parent=root if el.tag=='h2' else chapter
+   sec=etree.SubElement(parent,'section',{'class':' '.join(classes),'data-id':label})
+   if el.tag=='h2':chapter=sec
   sec.append(el)
  return title,f'<!doctype html><html lang="en-CA"><head><meta charset="utf-8"><title>{h.escape(title)}</title><style>{embed_fonts()}\n{css}</style></head><body>'+html.tostring(root,encoding='unicode',method='html')+'</body></html>'
 def make_index(source,dest):

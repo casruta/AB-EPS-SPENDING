@@ -72,25 +72,30 @@ def markdown_inventory(body):
     for data in RESULT_CSVS:
         require(f"output/tables/{data}" in links, f"Missing linked results CSV: {data}")
     require(len(re.findall(r"^# ", body, re.M)) == 1, "Expected a single report title")
-    headings = re.findall(r"^## (.+)$", body, re.M)
+    headings = re.findall(r"^#{2,3} (.+)$", body, re.M)
     expected = [
         "Abstract",
-        "Executive summary",
-        "Key measures",
-        "1. Spending per resident",
-        "2. Crime rates, 2019–2025",
-        "3. Offences driving the increase",
-        "4. Crime after budget increases",
-        "5. Spending and next-year crime",
-        "6. Slower violent crime growth",
-        "7. Edmonton and Calgary",
-        "Council’s budget decisions",
-        "Detailed results and checks",
-        "Other studies",
-        "Data limitations",
-        "Sources and replication",
+        "Key findings",
+        "Introduction",
+        "Data sources",
+        "Statistical methods",
+        "Results",
+        "Reproducibility",
+        "Disclosures",
     ]
-    require(headings == expected, "Expected the complete report outline with seven numbered sections in order")
+    results = [
+        "Spending per resident",
+        "Crime rates, 2019–2025",
+        "Offences driving the increase",
+        "Crime after budget increases",
+        "Spending and next-year crime",
+        "Slower violent crime growth",
+        "Edmonton and Calgary",
+        "Alternative comparison periods",
+    ]
+    require(re.findall(r"^## (.+)$", body, re.M) == expected, "Unexpected report sections or order")
+    require(headings == expected[:6] + results + expected[6:], "Unexpected results headings or order")
+    require(not re.search(r"^#{4,} ", body, re.M), "Use at most three heading levels")
     return headings, sum(block.lstrip().startswith("|") for block in blocks)
 
 
@@ -123,7 +128,7 @@ class ReportHTML(HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
-        if tag == "h2":
+        if tag in ("h2", "h3"):
             self.heading = []
         elif tag == "a" and a.get("href"):
             self.links.add(a["href"])
@@ -135,7 +140,7 @@ class ReportHTML(HTMLParser):
             self.tables += 1
 
     def handle_endtag(self, tag):
-        if tag == "h2" and self.heading is not None:
+        if tag in ("h2", "h3") and self.heading is not None:
             self.headings.append(" ".join("".join(self.heading).split()))
             self.heading = None
 

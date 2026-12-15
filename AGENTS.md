@@ -11,8 +11,10 @@ Use the [research harness](docs/data-analysis-harness.md), its [tool selection w
 
 ## Applying the harness
 
-This study uses [the pinned harness](https://github.com/casruta/data-analysis-harness/tree/0954af473a047c609f1c22851d4a66c99f756716) under docs. Follow its [public records checks](docs/PUBLIC_RECORDS.md) and [chart guide](docs/DATA_VISUALIZATION_STYLE.md). The study protocol takes precedence on jurisdiction. Use municipal primary records for police budgets and accounts, Statistics Canada for service crime rates and prices, and Alberta records for provincial context. Keep research literature separate from observed data. Never substitute a provincial total for a police service.
+This study uses [the pinned harness](https://github.com/casruta/DATA-HARNESS/tree/2bb18c03008df3d5050ce65520161edcb7715290) under docs. Follow its [public records checks](docs/PUBLIC_RECORDS.md) and [chart guide](docs/DATA_VISUALIZATION_STYLE.md). The study protocol takes precedence on jurisdiction. Use municipal primary records for police budgets and accounts, Statistics Canada for service crime rates and prices, and Alberta records for provincial context. Keep research literature separate from observed data. Never substitute a provincial total for a police service.
 
 Use the existing Python pipeline for the matched panel and independent arithmetic checks for the report. Preserve source manifests and SHA-256 values. Investigate changes before refreshing data. Run `python scripts/verify_release.py` on each change and the full source and notebook checks before release. Review the rendered report for legibility and unsupported causal claims.
 
 Lead each report paragraph and caption with its finding or limitation. Review the numbered openings independently before updating the publication record.
+
+Follow the [data report standard](docs/PLAIN_LANGUAGE.md#data-report-structure) for the research README. Preserve its length and explain calculations under Statistical methods. Run `python -B docs/tools/check_structure.py README.md` before publishing.
