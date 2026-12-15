@@ -1,4 +1,4 @@
-# How did police spending per resident and violent crime rates change in Edmonton?
+# How does police spending relate to violent crime in Edmonton?
 
 **In Edmonton from 2010 to 2025, annual changes in police spending per resident after inflation showed little relationship with changes in the violent-crime rate a year later.**
 We examined spending and recorded crime from 2010 to 2025. We compare the area served by the Edmonton Police Service (EPS) with Calgary and Alberta. We published this report on 14 December 2026.
