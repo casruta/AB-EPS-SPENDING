@@ -24,10 +24,10 @@
     }
   },
   "reviewed_files": {
-    "README.md": "c5d6671b0af5edf49783812fbdeec37f57d16377a57373f16b4f74087346fb58",
+    "README.md": "b2af1daccb77a846142f6710c95b93dccbcecac2becd4ceb19ae9e61d3091854",
     "headlines.txt": "b207604f9c9f13ed8080961cdb8a5431823cebafd4fcf339a77bcc62ad6f5ae5",
-    "index.html": "2fc6e07a735834a2175a5c0511c26f1990420fbc3c35a9312094c723280aba4d",
-    "output/edmonton-police-spending.pdf": "8b84e4ed1cfe22b2fff55b9f1028fce0099d3a47d03c41a6cf83665e2cfb996e",
+    "index.html": "a67d403bbe236a9a68f1970c3ccc549a3f1acecb2c8e38a9641ddddad28f2a1b",
+    "output/edmonton-police-spending.pdf": "f950f3ae36aa3ba7575aa866ba5edd07f7e7b5c4eba28b637f6cf41a1eab4b62",
     "review/comparisons.md": "d9a458128a785b8b7266ed48754b2976758541895658d0312d07de03a5d0f05c",
     "notebooks/02-levels-and-offences.ipynb": "616ed006e34ed5301a690aa7c5878e4ed93ce193d2516369fedd62a83a6ad952",
     "output/tables/fig0_spending.csv": "8c1607eaa66eba91bff29565c058b0072c08bb91254e80291deabcd8bf94169c",
@@ -47,17 +47,17 @@
     "figures/print/04-spending-and-violence.png": "1ee90865671650d616fe8e2e514e536b457fafbdb3725a7c99288909f37c28d5",
     "figures/print/05-slowdowns.png": "461a462028388caeda878689b6a115c5c30df627f7bf64d5229a95ffdd63cbb3",
     "figures/print/06-city-comparison.png": "5c8489747754145ff0112229c532f102a2e685b0ac5e96d148e9968890c9213f",
-    "review/reading.md": "6fc4b70f5ecf02f402592749ca4d900663281e637f4313745bce36f39b8884da",
+    "review/reading.md": "91b8fd3f7cfe1296c274f84e139f193a982eb289d2fa75029e4ac5bba5985f27",
     "output/tables/fig1_trends.csv": "ded558b8278c39aa2bbf2f00ee2966fc7cf4ab1b509cd3956bea1b163e02e15b",
     "output/tables/budget_and_crime_by_year.csv": "1bdce3a3106c6a716f49e603d2f53fac5363cad93a54d4226619e51d283cf1eb",
     "output/tables/fig3_pairs.csv": "48dd52538bd042072a537045d8a56fc7d2994fb5a6feb50f77f1d6cb0144b245",
     "output/tables/readme_3_slowdowns.csv": "1a8317f472f107c82e0171cb7238c681ee40c9d0b089a4881c38bfdc9161f3fc",
     "output/tables/readme_4_geographies.csv": "32c8fe348829cfa5b05797b2fa94bbf990a5b11ddab1a48d4b1ffdb748a116e3",
     "notebooks/03-associations-and-slowdowns.ipynb": "5a1bcd43f989c77a9d4d40e2d4400d46abba83e7d1f0258bc40dde2c9d821472",
-    "review/openings.txt": "431009f2c320f05804c84515d72769b9918ae1c1fdc5679e0aae04e8022d9f4f"
+    "review/openings.txt": "ea5cfd0b642dcabb8de1d4b4c812c0ad44ea405c8944f659749a3d35ba068042"
   },
   "editorial": {
-    "report_sha256": "c5d6671b0af5edf49783812fbdeec37f57d16377a57373f16b4f74087346fb58",
+    "report_sha256": "b2af1daccb77a846142f6710c95b93dccbcecac2becd4ceb19ae9e61d3091854",
     "decision": "pass",
     "record": "review/reading.md",
     "figures": {
