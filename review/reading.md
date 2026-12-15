@@ -23,3 +23,13 @@ A fresh reading of Figures 3, 5 and 7 confirmed the distinction between counts a
 After reading the full report, the second reader distinguished the four cases with two annual declines from the seven cases with a net decline. The reader explained that only one small budget cut, overlapping years and changes in reporting make causal conclusions unreliable.
 
 We checked the web layout at 375 and 1,280 pixels and reviewed the 11-page print layout. Each chart stays with its caption. Figure 3 contains 23 categories, so readers may need to enlarge the image or open its linked table on a phone. The English readability estimate is approximately Grade 9. The original draft also scored near Grade 9 despite the unclear comparison in Figure 2.
+
+## First-sentence review of the revised report
+
+An independent reviewer who had seen the earlier report received only the [numbered openings](openings.txt) of the revision. This was a new editorial reading with prior knowledge of the evidence. The first response was:
+
+> From 2019 to 2025, inflation-adjusted police spending per resident fell 6.3% in Edmonton and 13.8% across Alberta, while recorded violent-crime rates rose 7.2% and 5.3%, respectively. In Calgary both measures fell. Edmonton’s annual changes in real spending per resident showed little relationship with the next year’s change in violent crime across 14 comparisons (r = −0.05). The short series, sensitivity to the starting year and differences between cities prevent a causal conclusion.
+
+The reader flagged line 119 because the previous geographic comparison concerned Alberta. We specified Edmonton, checked the alternative starting years against [the spending series](../output/tables/baseline_windows.csv), added both cities’ spending changes at line 99 and converted the link lists at lines 139–142 to sentences. The [geographic comparisons](../output/tables/readme_4_geographies.csv) support the revised city figures, the three provincial measures remain separate, and the 14 Edmonton pairs yield a correlation of −0.0454 before rounding. The reviewer confirmed that the revised outline resolved the concerns and returned this reading:
+
+> From 2019 to 2025, real police spending per resident fell 6.3% in Edmonton, 9.6% in Calgary and 13.8% across Alberta. Recorded violent-crime rates rose 7.2% in Edmonton and 5.3% across Alberta but fell 2.7% in Calgary. Edmonton’s changes in real spending per resident had little correlation with changes in the violent-crime rate the next year (−0.05 across 14 comparisons). The short series, sensitivity to the comparison years and different city trends prevent a causal conclusion.
