@@ -24,6 +24,8 @@ We used official records available by **10 December 2026** from the City of Edmo
 
 We matched the police service records to Statistics Canada’s annual crime rates by service and year. For each comparison we used the population of the area the service covered that year. EPS began policing an annexed area in 2019. [Reporting and boundary records](review/context.md)
 
+[Printable report](output/edmonton-police-spending.pdf)
+
 ## Statistical methods
 
 The **budget** is what Edmonton approved for police operations, while **spending** is what the Edmonton Police Service (EPS) actually spent. To calculate **real spending per resident**, we use Edmonton consumer prices to express each year’s spending in 2025 Canadian dollars. We then divide by the population EPS served that year.
@@ -134,17 +136,6 @@ Adding municipal grants to combined government spending would count the same mon
 ### Alternative comparison periods
 
 In Edmonton, real police spending per resident fell 5.7% from 2018 to 2025 but rose 3.9% from 2010 to 2025. Average annual spending per resident after inflation was 8.1% lower in 2023–2025 than in 2017–2019. The average violent-crime rate was 9.3% higher. Changes to reporting rules and service boundaries complicate comparisons with earlier years. [Alternative periods and annual changes](output/tables/baseline_windows.csv) · [Comparison review](review/comparisons.md) · [Verified figures](headlines.txt) · [Calculation records](claims.json)
-
-## Reproducibility
-
-[Printable report](output/edmonton-police-spending.pdf) · [Clean data](data/clean/) · [Executed Jupyter notebooks](notebooks/) · [Research protocol](docs/study-protocol.md)
-
-The [full results](output/tables/) include [checks for influential years and fiscal-year alignment](output/tables/additional_checks.csv), the [complete model estimates](output/tables/associations.csv), and the [geographic comparison and pair counts](output/tables/readme_4_geographies.csv).
-
-- Readers can check the [annual analysis data](data/clean/matched_annual_panel.csv), [clean datasets](data/clean/) and [source register](docs/sources.md).
-- The analysis runs in [Notebook 1, source cleaning and validation](notebooks/01-source-cleaning.ipynb), [Notebook 2, trends and offence composition](notebooks/02-levels-and-offences.ipynb) and [Notebook 3, correlations and slowdowns](notebooks/03-associations-and-slowdowns.ipynb).
-- Reproducing the results requires the [reproduction instructions](docs/reproduction.md), [complete results tables](output/tables/), [model code](scripts/analyse.py) and [protocol with dated amendments](docs/study-protocol.md).
-- Readers can consult the [publication and verification plan](docs/publication-plan.md), [independent numerical audit](review/independent-audit.md) and [Calgary replication](review/comparison.md).
 
 ## Disclosures
 

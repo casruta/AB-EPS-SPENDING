@@ -80,7 +80,6 @@ def markdown_inventory(body):
         "Data sources",
         "Statistical methods",
         "Results",
-        "Reproducibility",
         "Disclosures",
     ]
     results = [
