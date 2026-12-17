@@ -37,3 +37,13 @@ The reader flagged line 119 because the previous geographic comparison concerned
 ## Data report review
 
 The revised methods distinguish budget changes from inflation-adjusted spending per resident. In four of the 13 comparisons with a budget increase, the rate fell in both years. Annual changes in actual spending per resident and the next year’s violent-crime rate had little linear association (r = −0.05). The review checked the opening sentences, section order and explanation of the calculations against the reported results.
+
+## Attribution and author voice
+
+I revised the article to distinguish Edmonton City Council’s municipal funding decision from the Edmonton Police Service’s total operating budget and actual expenses. An independent AI reader reviewed the [numbered openings](openings.txt) before reading the report and gave this interpretation.
+
+> Changes in Edmonton’s real police spending per resident showed almost no correlation with changes in the reported violent-crime rate a year later across 14 pairs, which cannot establish how policing affects crime or be read as a result about approved budgets.
+
+I used the [finance record](spending.md) and checked the original [Police Budgeting Review](https://edmontonpolicecommission.com/wp-content/uploads/2024/08/Police-Budgeting-Final-Report_June-2022-002.pdf) against the SHA-256 digest in the [EPS manifest](../data/metadata/spending/eps_manifest.csv). Its title page and opening summary identify the study team and commissioning bodies. Pages 13–14 describe municipal funding, and pages 70–71 distinguish gross budgets from actual expenditures. EPS reports supply the later financial summaries. The [boundary records](context.md) identify the police services involved in the 2019 transfer and the [provincial definitions](../data/metadata/province_dictionary.md) identify the government paying municipal grants. An independent AI verifier checked the attributions.
+
+The English Markdown grew from 2,735 to 2,795 whitespace-separated words. I checked numbers and link destinations against both previous language editions and used the existing caption checker to compare the seven examples with their CSVs and offline HTML. Figure 5 now uses the author’s singular voice. Figure 7 specifies that Alberta pays the grants to municipalities. The comparison, data and plots are unchanged. I inspected all 11 print pages. The renderer loaded its self-contained print HTML directly into Chromium because this environment blocks local file URLs. All seven charts remain with their captions and the PDF retains 41 distinct clickable URLs.

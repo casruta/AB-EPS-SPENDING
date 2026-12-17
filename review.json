@@ -24,10 +24,10 @@
     }
   },
   "reviewed_files": {
-    "README.md": "cf85019ec1e84c0f0a43e9b6eecbf7c7ea97165116c5ed5c73d5d7ee6f6e98b4",
+    "README.md": "fc23c94122ae4b1a88c59a8de36ffc6b2fe960ef9aeaa365f8e819fd7271c4a9",
     "headlines.txt": "b207604f9c9f13ed8080961cdb8a5431823cebafd4fcf339a77bcc62ad6f5ae5",
-    "index.html": "24322221e39997518c70fa69371bb8be64d6f5c92c315b78e35eceb3c5d73c54",
-    "output/edmonton-police-spending.pdf": "de47928aaf1a13d878d4e0caa341af0be3cd5972a61a80de2582bbafa05e42bd",
+    "index.html": "0430d06e1c1c59c7b35e0a0d96ee399745ed50b7cacdb8bf3e86e25ff9549bf2",
+    "output/edmonton-police-spending.pdf": "84aec9a5486602e99c892cae9c5f4f8b5d1913252bf78262905d831ea6926bb3",
     "review/comparisons.md": "d9a458128a785b8b7266ed48754b2976758541895658d0312d07de03a5d0f05c",
     "notebooks/02-levels-and-offences.ipynb": "616ed006e34ed5301a690aa7c5878e4ed93ce193d2516369fedd62a83a6ad952",
     "output/tables/fig0_spending.csv": "8c1607eaa66eba91bff29565c058b0072c08bb91254e80291deabcd8bf94169c",
@@ -47,17 +47,17 @@
     "figures/print/04-spending-and-violence.png": "1ee90865671650d616fe8e2e514e536b457fafbdb3725a7c99288909f37c28d5",
     "figures/print/05-slowdowns.png": "461a462028388caeda878689b6a115c5c30df627f7bf64d5229a95ffdd63cbb3",
     "figures/print/06-city-comparison.png": "5c8489747754145ff0112229c532f102a2e685b0ac5e96d148e9968890c9213f",
-    "review/reading.md": "91b8fd3f7cfe1296c274f84e139f193a982eb289d2fa75029e4ac5bba5985f27",
+    "review/reading.md": "b0d4ee23ade9d4292cdbde7353d17012c776276b319f7eb99d7976e5c12d63f1",
     "output/tables/fig1_trends.csv": "ded558b8278c39aa2bbf2f00ee2966fc7cf4ab1b509cd3956bea1b163e02e15b",
     "output/tables/budget_and_crime_by_year.csv": "1bdce3a3106c6a716f49e603d2f53fac5363cad93a54d4226619e51d283cf1eb",
     "output/tables/fig3_pairs.csv": "48dd52538bd042072a537045d8a56fc7d2994fb5a6feb50f77f1d6cb0144b245",
     "output/tables/readme_3_slowdowns.csv": "1a8317f472f107c82e0171cb7238c681ee40c9d0b089a4881c38bfdc9161f3fc",
     "output/tables/readme_4_geographies.csv": "32c8fe348829cfa5b05797b2fa94bbf990a5b11ddab1a48d4b1ffdb748a116e3",
     "notebooks/03-associations-and-slowdowns.ipynb": "5a1bcd43f989c77a9d4d40e2d4400d46abba83e7d1f0258bc40dde2c9d821472",
-    "review/openings.txt": "aaf9454f5ca442834317342efbc75dc80b43b25b63fd9b8559161a84d9c3fa1c"
+    "review/openings.txt": "db79f58f7da721856496687d0c02d3cab40cf76762fc7cefdee062365619f479"
   },
   "editorial": {
-    "report_sha256": "cf85019ec1e84c0f0a43e9b6eecbf7c7ea97165116c5ed5c73d5d7ee6f6e98b4",
+    "report_sha256": "fc23c94122ae4b1a88c59a8de36ffc6b2fe960ef9aeaa365f8e819fd7271c4a9",
     "decision": "pass",
     "record": "review/reading.md",
     "figures": {
@@ -114,7 +114,7 @@
     "point_first": {
       "outline": "review/openings.txt",
       "decision": "pass",
-      "reading": "From 2019 to 2025, real police spending per resident fell 6.3% in Edmonton, 9.6% in Calgary and 13.8% across Alberta. Recorded violent-crime rates rose 7.2% in Edmonton and 5.3% across Alberta but fell 2.7% in Calgary. Edmonton’s changes in real spending per resident had little correlation with changes in the violent-crime rate the next year (−0.05 across 14 comparisons). The short series, sensitivity to the comparison years and different city trends prevent a causal conclusion."
+      "reading": "Changes in Edmonton’s real police spending per resident showed almost no correlation with changes in the reported violent-crime rate a year later across 14 pairs, which cannot establish how policing affects crime or be read as a result about approved budgets."
     }
   }
 }
