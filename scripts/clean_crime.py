@@ -112,8 +112,8 @@ def main():
                 components.append(int(count['VALUE']))
                 composition.append({'city':city,'year':year,'ucr_code':code,'violation':measure,'count':count['VALUE'],'rate_per_100k':rate['VALUE'],'count_vector':count['VECTOR'],'rate_vector':rate['VECTOR']})
             assert sum(components)==record['violent_count']
-    save(CLEAN/'crime_violent_composition.csv',composition)
-    save(CLEAN/'crime_service_year.csv',wide)
+    save(CLEAN/'violent_crime_by_offence.csv',composition)
+    save(CLEAN/'crime_by_year.csv',wide)
     save(CLEAN/'crime_selected_offences.csv',detail)
     save(META/'population_rounding_audit.csv',audits)
     print(f'{len(wide)} complete service/province-years; {len(detail)} offence rows. Compatible population multiplicities {dict(sorted(Counter(r["compatible_integer_populations"] for r in audits).items()))}')

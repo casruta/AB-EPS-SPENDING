@@ -70,7 +70,7 @@ def check_examples(captions):
 
 
 def verify():
-    annual = {int(r['year']):r for r in data('data/clean/matched_annual_panel.csv')
+    annual = {int(r['year']):r for r in data('data/clean/spending_and_crime_panel.csv')
               if r['series'] == 'Edmonton EPS'}
     trend = data('output/tables/fig1_trends.csv')
     if [int(r['year']) for r in trend] != list(range(2010, 2026)):

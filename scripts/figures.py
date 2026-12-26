@@ -147,7 +147,7 @@ OFFENCES = {
 
 
 def offence_table(annual):
-    source = pd.read_csv(ROOT / "data/clean/crime_violent_composition.csv")
+    source = pd.read_csv(ROOT / "data/clean/violent_crime_by_offence.csv")
     selected = source[(source.city == "Edmonton") & source.year.isin([2019, 2025])]
     rates = selected.pivot(index="ucr_code", columns="year", values="rate_per_100k")
     assert set(rates.index) == OFFENCES.keys() and rates.notna().all().all()
@@ -342,7 +342,7 @@ def render():
         font_manager.fontManager.addfont(font)
     for family in ("Inter", "JetBrains Mono"):
         font_manager.findfont(family, fallback_to_default=False)
-    panel = pd.read_csv(ROOT / "data/clean/matched_annual_panel.csv")
+    panel = pd.read_csv(ROOT / "data/clean/spending_and_crime_panel.csv")
     edmonton = panel[panel.series == BASE].sort_values("year")
     annual = edmonton.set_index("year")
     resources = spending_table(annual)

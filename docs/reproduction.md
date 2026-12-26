@@ -8,7 +8,8 @@ Run commands from the project root. The reference environment used Python 3.12.1
 | --- | --- |
 | `scripts/source/` | Download Statistics Canada and Calgary inputs and prepare selected municipal financial extracts. |
 | `scripts/` | Run source verification, cleaning, analysis, report generation and release checks. |
-| `data/raw/`, `data/metadata/`, `data/clean/` | Browse retained source records, provenance and validation metadata, and analysis-ready inputs. |
+| `data/raw/`, `data/metadata/`, `data/clean/` | Browse retained source records, provenance and validation metadata, and analysis-ready inputs. Start with the [data guide](../data/README.md). |
+| `data/exploration/` | Read ranges, large changes, gaps and cautions in the clean data. |
 | `notebooks/`, `review/` | Follow the executable analysis walkthroughs and inspect the source and methods reviews. |
 | `figures/`, `output/` | Find the published charts, tables and PDF. |
 
@@ -55,6 +56,8 @@ python scripts/report_tables.py
 python scripts/figures.py
 python scripts/analyze_peer.py
 python scripts/verify_peer.py
+python scripts/explore_data.py
+python scripts/check_data.py
 python scripts/audit_headlines.py
 python scripts/validate_deliverables.py
 ```
@@ -97,7 +100,7 @@ The [benchmarks](../output/tables/eps_benchmarks.csv) apply the unrounded 2019 r
 
 Run `python scripts/audit_finance.py`. For 2010–2025 it reads both gross cells from the selected annual source, applies each cell’s dollar multiplier and checks the approved budget and actual expenses separately. It multiplies each total by the ratio of 2025 Edmonton CPI to that year's CPI, then divides by the service population. Year-over-year change uses the previous year's value as the denominator.
 
-The [reconciliation table](../data/clean/spending_reconciliations.csv) preserves alternative figures. In 2024 the variance report lists $563.871 million in actual expenses. The two annual reports agree on $564.376 million, the study value. The $505,000 difference does not affect approved budgets.
+The [reconciliation table](../data/clean/edmonton_police_spending_source_check.csv) preserves alternative figures. In 2024 the variance report lists $563.871 million in actual expenses. The two annual reports agree on $564.376 million, the study value. The $505,000 difference does not affect approved budgets.
 
 ### Testing the timing of changes
 

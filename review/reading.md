@@ -55,3 +55,7 @@ An independent AI reader read the openings first and then checked the complete E
 > From 2019 to 2025, Edmonton’s police spending per resident fell 6.3% after inflation and its violent-crime rate rose 7.2%. Over the longer period, annual spending changes showed little correlation with the next year’s rate changes. The comparison cannot establish cause.
 
 A separate AI verifier checked the wording against the retained records. The annual panel and budget tables show two consecutive rate declines after 4 of 13 increases in the total approved budget in current dollars, counting the budget year as the first year. The corresponding count for the inflation-adjusted budget per resident is 4 of 9. Actual spending enters a separate comparison.
+
+## Link check after the data files were renamed
+
+On 25 December 2026 the clean data files received descriptive names. The README, web page and PDF changed only in the addresses of four data links and one new link to the [data guide](../data/README.md). The wording, figures and values are unchanged, so the reading answers above still apply. A comparison of 55 CSV files found no changed value.

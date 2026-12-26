@@ -12,8 +12,8 @@ OUTCOMES=('violent','nonviolent','robbery')
 BASE='Edmonton EPS'
 MODES=('levels','same year','next year','two years later','next growth change')
 def load_inputs():
-    c=pd.read_csv(CLEAN/'crime_service_year.csv')
-    cpi=pd.read_csv(CLEAN/'context_cpi.csv').rename(columns={'geography':'city','cpi_2002_100':'cpi'})
+    c=pd.read_csv(CLEAN/'crime_by_year.csv')
+    cpi=pd.read_csv(CLEAN/'consumer_price_index.csv').rename(columns={'cpi_2002_100':'cpi'})
     ac=cpi.query("city=='Alberta'").set_index('year').cpi
     ms=(c.merge(cpi[['city','year','cpi']],on=['city','year'],validate='1:1')
           .assign(ab_cpi=lambda x:x.year.map(ac)))
@@ -128,7 +128,7 @@ def calc(p):
 def main():
     OUT.mkdir(parents=True,exist_ok=True)
     p=load_inputs(); a,d,e,s=calc(p)
-    p.to_csv(CLEAN/'matched_annual_panel.csv',index=False,float_format='%.10g')
+    p.to_csv(CLEAN/'spending_and_crime_panel.csv',index=False,float_format='%.10g')
     for f,df in [('associations',a),('period_changes',d),('growth_episodes',e),('sensitivity',s)]:
         df.to_csv(OUT/(f+'.csv'),index=False,float_format='%.10g')
     return p,a,d,e,s

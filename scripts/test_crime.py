@@ -9,7 +9,7 @@ def records(name,base='data/clean'):
 class CrimeChecks(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.wide={(r['city'],int(r['year'])):r for r in records('crime_service_year.csv')}
+        cls.wide={(r['city'],int(r['year'])):r for r in records('crime_by_year.csv')}
     def test_keys(self):
         self.assertEqual(set(self.wide),{(c,y) for c in ('Edmonton','Calgary','Alberta') for y in range(1998,2026)})
     def test_count_partition_and_rates(self):
@@ -30,7 +30,7 @@ class CrimeChecks(unittest.TestCase):
             self.assertEqual(((D(b[k])/D(a[k])-1)*100).quantize(D('.1')),D(target))
     def test_partitions_of_violent(self):
         cc={}
-        for r in records('crime_violent_composition.csv'):
+        for r in records('violent_crime_by_offence.csv'):
             key=(r['city'],int(r['year'])); grp=cc.setdefault(key,{})
             self.assertNotIn(r['ucr_code'],grp)
             grp[r['ucr_code']]=int(r['count'])

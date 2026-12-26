@@ -65,7 +65,7 @@ class Table:
 
 
 def build():
-    panel = by(read(ROOT / "data/clean/matched_annual_panel.csv"), "series", "year")
+    panel = by(read(ROOT / "data/clean/spending_and_crime_panel.csv"), "series", "year")
     period = by((r for r in read(OUTPUT / "period_changes.csv")
                  if (r["from_year"], r["to_year"]) == (str(START), str(END))),
                 "series", "metric")

@@ -4,7 +4,7 @@ import numpy as np
 import pandas as pd
 from analyse import CLEAN, OUT, OUTCOMES, prep, statistics, xy
 def main():
-    panel=pd.read_csv(CLEAN/'matched_annual_panel.csv')
+    panel=pd.read_csv(CLEAN/'spending_and_crime_panel.csv')
     prior=[]; probes=[]; omissions=[]
     for name,g in panel.groupby('series'):
         for k in OUTCOMES:
@@ -27,7 +27,7 @@ def main():
                 if name=='Alberta government contract program':
                     # Alberta Justice and Solicitor General 2021/22, PDF p139, distinct contingency vote.
                     adj=g.sort_values('year').copy()
-                    named=pd.read_csv(CLEAN/'province_contract_contingency.csv').set_index('year').named_contingency_actual_cad
+                    named=pd.read_csv(CLEAN/'alberta_contract_policing_contingency.csv').set_index('year').named_contingency_actual_cad
                     assert list(named.index)==[2021]
                     amount=adj.gross_actual_cad+adj.year.map(named).fillna(0)
                     adj['real_pc']=amount*adj.loc[adj.year==2025,'cpi'].iloc[0]/adj.cpi/adj.population

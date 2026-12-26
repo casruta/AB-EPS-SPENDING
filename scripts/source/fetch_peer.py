@@ -65,5 +65,5 @@ def get(cache,out,metadata):
   w=csv.DictWriter(f,fieldnames=FIELDS,lineterminator='\n');w.writeheader();w.writerows(rows)
  metadata.write_text(json.dumps(dict(verified_as_of='2026-12-10',sources=manifest,excluded_2022=dict(url=NET22,reason='Net operating expenditure $433.1m; unavailable on gross service basis in reviewed publication. No substitution.')),indent=2)+'\n')
 if __name__=='__main__':
- p=argparse.ArgumentParser(description=__doc__);p.add_argument('--cache',type=Path,required=True);p.add_argument('--extract',type=Path,default=ROOT/'data/raw/peer/source_cells.csv');p.add_argument('--metadata',type=Path,default=ROOT/'data/metadata/peer_sources.json')
+ p=argparse.ArgumentParser(description=__doc__);p.add_argument('--cache',type=Path,required=True);p.add_argument('--extract',type=Path,default=ROOT/'data/raw/calgary_spending/source_cells.csv');p.add_argument('--metadata',type=Path,default=ROOT/'data/metadata/calgary_spending_sources.json')
  a=p.parse_args();get(a.cache,a.extract,a.metadata)

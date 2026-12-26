@@ -1,3 +1,5 @@
 # Preserve byte-for-byte hashes of the archived CPI and personnel extracts.
-data/raw/context_*_rows.csv text eol=lf
-data/metadata/context_*_cube_metadata.csv text eol=lf
+data/raw/prices/*.csv text eol=lf
+data/raw/staffing/*.csv text eol=lf
+data/metadata/consumer_price_index_table_metadata.csv text eol=lf
+data/metadata/police_staffing_table_metadata.csv text eol=lf

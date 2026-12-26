@@ -14,9 +14,9 @@ from metrics import constant_dollars, ratio, window
 
 YEARS = (2019, 2025)
 OUT = ROOT / 'output/tables'
-PANEL = 'data/clean/matched_annual_panel.csv'
-MIX = 'data/clean/crime_violent_composition.csv'
-STAFF = 'data/clean/context_staff.csv'
+PANEL = 'data/clean/spending_and_crime_panel.csv'
+MIX = 'data/clean/violent_crime_by_offence.csv'
+STAFF = 'data/clean/police_staffing.csv'
 
 
 def read(path):
@@ -34,7 +34,7 @@ def same(actual, expected):
 
 def build():
     annual = {int(r['year']): r for r in read(PANEL) if r['series'] == 'Edmonton EPS'}
-    staff = {int(r['year']): int(r['actual_officers']) for r in read(STAFF) if r['geography'] == 'Edmonton' and int(r['year']) in YEARS}
+    staff = {int(r['year']): int(r['actual_officers']) for r in read(STAFF) if r['city'] == 'Edmonton' and int(r['year']) in YEARS}
     pairs = {}
     for y in YEARS:
         r = annual[y]

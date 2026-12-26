@@ -36,6 +36,8 @@ SOURCES = {
               "2026-05-21", "2026-08-05"),
 }
 FIELDS = list(STATISTICS.values())
+EXTRACTS = {"cpi": "prices/consumer_price_index_rows.csv", "staff": "staffing/police_staffing_rows.csv"}
+TABLE_METADATA = {"cpi": "consumer_price_index_table_metadata.csv", "staff": "police_staffing_table_metadata.csv"}
 
 
 def require(value, message):
@@ -44,7 +46,7 @@ def require(value, message):
 
 
 def original(name):
-    return RAW / f"context_{name}_rows.csv"
+    return RAW / EXTRACTS[name]
 
 
 def write_csv(path, fields, rows):
@@ -82,7 +84,7 @@ def make_raw(name, local_zip_dir=None):
             rows = csv.DictReader(io.TextIOWrapper(raw, encoding="utf-8-sig", newline=""))
             write_csv(original(name), rows.fieldnames, (r for r in rows if relevant(r, name)))
         # Metadata retains dimension identifiers, units, footnotes, and correction records.
-        metadata = META / f"context_{name}_cube_metadata.csv"
+        metadata = META / TABLE_METADATA[name]
         metadata.write_bytes(z.read(f"{pid}_MetaData.csv"))
     return {
         "dataset": pid, "title_url": f"https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid={pid}01",
@@ -109,13 +111,13 @@ def clean_cpi():
         require(r["GEO"] == (m if m == "Alberta" else m + ", Alberta"), "CPI geography mismatch")
         y = int(r["REF_DATE"])
         require((m, y) not in data and float(r["VALUE"]) > 0, "invalid or duplicate price observation")
-        data[m, y] = dict(year=y, geography=m, cpi_2002_100=r["VALUE"], vector=r["VECTOR"])
+        data[m, y] = dict(year=y, city=m, cpi_2002_100=r["VALUE"], vector=r["VECTOR"])
     require(set(data) == {(m, y) for m in PRICES.values() for y in YEARS}, "incomplete CPI")
     # Historical column, City Spring 2025 Outlook (revised), and realized Q4 2025 City report.
     ref = lambda y: float(data["Edmonton", y]["cpi_2002_100"])
     require((ref(2023), ref(2024)) == (162.9, 167.4), "Edmonton historical index benchmark")
     require(round(100 * (ref(2025) / ref(2024) - 1), 1) == 1.9, "Edmonton 2025 inflation benchmark")
-    write_csv(CLEAN / "context_cpi.csv", ("year", "geography", "cpi_2002_100", "vector"),
+    write_csv(CLEAN / "consumer_price_index.csv", ("year", "city", "cpi_2002_100", "vector"),
               (data[m, y] for y in YEARS for m in PRICES.values()))
 
 
@@ -152,8 +154,8 @@ def clean_staff():
                 max_rounding_error = .051 + 50_000 / int(r["pas_published_population"])
                 require(abs(ratio - float(r["published_officers_per_100k"])) <= max_rounding_error,
                         f"inconsistent PAS rate for {m} {y}")
-            clean.append(dict(year=y, geography=m, status=SKIPPED_PAS.get(y, "reported"), **r))
-    write_csv(CLEAN / "context_staff.csv", ("year", "geography", *FIELDS, "status"), clean)
+            clean.append(dict(year=y, city=m, status=SKIPPED_PAS.get(y, "reported"), **r))
+    write_csv(CLEAN / "police_staffing.csv", ("year", "city", *FIELDS, "status"), clean)
 
 
 
@@ -184,7 +186,7 @@ def verify_vector_api():
                    note="The two delivery channels share underlying data.")
     # This receipt documents the original project verification. Future rechecks
     # print their result; they do not rewrite the date on the historical receipt.
-    path = META / "context_api_verification.json"
+    path = META / "prices_and_staffing_api_check.json"
     if not path.exists():
         from datetime import date
         receipt["checked_on"] = date.today().isoformat()
@@ -198,8 +200,8 @@ def main():
     p.add_argument("--zip-dir", type=Path, help="use already-downloaded official releases to regenerate extracts")
     p.add_argument("--verify-api", action="store_true", help="cross-check archived values via the separate StatCan vector endpoint")
     args = p.parse_args()
-    for path in (RAW, CLEAN, META): path.mkdir(parents=True, exist_ok=True)
-    manifest = META / "context_sources.json"
+    for path in (RAW / "prices", RAW / "staffing", CLEAN, META): path.mkdir(parents=True, exist_ok=True)
+    manifest = META / "prices_and_staffing_sources.json"
     if args.fetch or args.zip_dir:
         info = {name:make_raw(name, args.zip_dir) for name in SOURCES}
         manifest.write_text(json.dumps(info, indent=2) + "\n")
@@ -207,7 +209,7 @@ def main():
     for name in SOURCES:
         require(hashlib.sha256(original(name).read_bytes()).hexdigest() == info[name]["retained_rows_sha256"],
                 f"archived rows for {name} were modified")
-        require(hashlib.sha256((META / f"context_{name}_cube_metadata.csv").read_bytes()).hexdigest() == info[name]["metadata_sha256"],
+        require(hashlib.sha256((META / TABLE_METADATA[name]).read_bytes()).hexdigest() == info[name]["metadata_sha256"],
                 f"archived metadata for {name} were modified")
     clean_cpi()
     clean_staff()

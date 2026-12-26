@@ -7,7 +7,7 @@ from audit_finance import by_year, read, verify
 
 def outcomes():
     years = range(2010, 2026)
-    rates = by_year("data/clean/crime_service_year.csv", years, city="Edmonton")
+    rates = by_year("data/clean/crime_by_year.csv", years, city="Edmonton")
     rate = {y: float(r["violent_rate"]) for y, r in rates.items()}
     changes = by_year("output/tables/budget_and_crime_by_year.csv", years[1:])
     events = {}
@@ -40,7 +40,7 @@ def outcomes():
 
 
 def associations(series):
-    panel = by_year("data/clean/matched_annual_panel.csv", range(2010, 2026), series=series)
+    panel = by_year("data/clean/spending_and_crime_panel.csv", range(2010, 2026), series=series)
 
     def growth(field, excluded):
         levels = {y: float(r[field]) for y, r in panel.items() if r[field] and y not in excluded}

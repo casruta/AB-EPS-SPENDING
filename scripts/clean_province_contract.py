@@ -36,7 +36,7 @@ def parse_money(cell):
 
 def write_table(path, fields, rows):
     with path.open("w", newline="", encoding="utf-8") as stream:
-        writer = csv.DictWriter(stream, fieldnames=fields)
+        writer = csv.DictWriter(stream, fieldnames=fields, lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
 
@@ -99,8 +99,8 @@ def main():
             verified = sorted(job.result() for job in jobs)
         require(verified == sorted(entries), "Missing remote year")
     CLEAN.mkdir(parents=True, exist_ok=True)
-    write_table(CLEAN/"province_contract_actual.csv", list(regular[0]), regular)
-    write_table(CLEAN/"province_contract_contingency.csv", list(exceptional[0]), exceptional)
+    write_table(CLEAN/"alberta_contract_policing_spending.csv", list(regular[0]), regular)
+    write_table(CLEAN/"alberta_contract_policing_contingency.csv", list(exceptional[0]), exceptional)
     mode = " Verified all 16 originals online." if args.verify_online else ""
     print(f"Verified {len(regular)} regular votes, one named contingency, 17 image checksums and 17 signed budget variances.{mode}")
 

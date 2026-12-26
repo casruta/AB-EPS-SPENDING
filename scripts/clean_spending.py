@@ -58,7 +58,7 @@ def clean():
     for a,b in [('eps2022','eps2022alt'),('eps2024','eps2024pdf'),('eps2024','eps2025')]:
         keys={(y,k,t) for s,y,k,t in xs if s==a}&{(y,k,t) for s,y,k,t in xs if s==b}
         assert len(keys)>=6 and all(xs[a,*key]==xs[b,*key] for key in keys)
-    write(CLEAN/'spending_annual.csv',vals);write(CLEAN/'spending_operating_details.csv',details);write(CLEAN/'spending_reconciliations.csv',check)
+    write(CLEAN/'edmonton_police_spending.csv',vals);write(CLEAN/'edmonton_police_budget_and_funding.csv',details);write(CLEAN/'edmonton_police_spending_source_check.csv',check)
     hist=[]
     for y in range(1999,2007):
         if y<=2004:
@@ -73,7 +73,7 @@ def clean():
             src='budget2008';eps='';epc='';whole=''
             source_note='Police Service summary value; Commission scope not separable from this source'
         hist.append(dict(year=y,service_excluding_commission_cad=eps,commission_cad=epc,program_including_commission_cad=whole,source_summary_scope_uncertain_cad=xs.get(('budget2008',y,'historical_summary','actual'),''),source_id=src,scope_note=source_note))
-    write(CLEAN/'spending_archival.csv',hist)
+    write(CLEAN/'edmonton_police_spending_1999_2006.csv',hist)
     cells=read(RAW/'fir_cells.csv');rows=defaultdict(dict)
     for r in cells:
         k=(int(r['year']),r['municipality']);field=r['measure']+'_cad'
@@ -84,9 +84,9 @@ def clean():
     for (y,m),v in sorted(rows.items()):
         e,rv,am=[v[k] for k in ('police_expense_cad','police_revenue_cad','police_amortization_cad')]
         assert 0<rv<e and 0<=am<e
-        fir.append(dict(year=y,municipality=m.title(),consolidated_police_expense_cad=e,police_function_revenue_cad=rv,police_amortization_cad=am))
+        fir.append(dict(year=y,city=m.title(),consolidated_police_expense_cad=e,police_function_revenue_cad=rv,police_amortization_cad=am))
     # City of Edmonton 2025 Financial Annual Report, p. 64, Protective Services / Police.
     assert rows[2025,'EDMONTON']['police_expense_cad']==631478000 and rows[2024,'EDMONTON']['police_expense_cad']==587580000
-    write(CLEAN/'spending_fir_comparator.csv',fir)
+    write(CLEAN/'municipal_returns_police_spending.csv',fir)
     print(f'Validated {len(vals)} EPS operating years, {len(hist)} historical records, {len(check)} comparisons and {len(fir)} FIR city-years.')
 if __name__=='__main__': clean()
