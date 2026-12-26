@@ -1,0 +1,139 @@
+file,column,type,unit,description,blank_means
+alberta_contract_policing_contingency.csv,year,integer,year,Year the April to March fiscal year starts.,
+alberta_contract_policing_contingency.csv,named_contingency_actual_cad,integer,current dollars,Separate contingency spending for the program in 2021/22.,
+alberta_contract_policing_contingency.csv,regular_plus_named_contingency_cad,integer,current dollars,Regular program spending plus the contingency.,
+alberta_contract_policing_contingency.csv,source_pdf_page,integer,page,PDF page in the 2021/22 annual report.,
+alberta_contract_policing_spending.csv,year,integer,year,Year the April to March fiscal year starts.,
+alberta_contract_policing_spending.csv,provincial_contract_policing_actual_cad,integer,current dollars,Alberta government spending on Contract Policing and Policing Oversight.,
+alberta_contract_policing_spending.csv,program_code,text,,Program number in that year’s ministry annual report. Changes between reports.,
+alberta_contract_policing_spending.csv,source_pdf_page,integer,page,PDF page in the annual report listed in data/metadata/province_contract_sources.json.,
+alberta_police_spending_and_grants.csv,year,integer,year,"Statistics Canada reference year. For grants, the year the April to March fiscal year starts.",
+alberta_police_spending_and_grants.csv,consolidated_police_services_cad,integer,current dollars,"Combined provincial and local government spending on police services, published to the nearest million.",
+alberta_police_spending_and_grants.csv,consolidated_status,text,,revised or preliminary.,"No symbol published."
+alberta_police_spending_and_grants.csv,provincial_municipal_policing_grants_cad,decimal,current dollars,"Provincial policing grants paid to municipalities. Do not add to the combined spending, which already includes what the grants paid for.",The province’s grant disclosures start in 2014/15.
+calgary_police_spending.csv,year,integer,year,Calendar year.,
+calgary_police_spending.csv,gross_actual_cad,integer,current dollars,What the Calgary Police Service spent on operations from all funding sources.,"2022 only. The city published net spending, which is not comparable."
+calgary_police_spending.csv,gross_source_id,text,identifier,Source ID. Look it up in data/metadata/calgary_spending_sources.json. net22 is described there under excluded_2022.,
+calgary_police_spending.csv,source_reporting_increment_cad,integer,current dollars,How finely the source reports the amount. 1000000 means rounded to the nearest million.,The amount is blank.
+calgary_police_spending.csv,availability,text,,Whether an actual gross amount was available.,
+consumer_price_index.csv,year,integer,year,Calendar year.,
+consumer_price_index.csv,city,text,,"Edmonton, Calgary or Alberta. City prices cover the wider metropolitan area.",
+consumer_price_index.csv,cpi_2002_100,decimal,"index, 2002 = 100","Annual average Consumer Price Index, all items.",
+consumer_price_index.csv,vector,text,identifier,Statistics Canada series number.,
+crime_by_year.csv,city,text,,"Edmonton, Calgary or Alberta. A city means the area its municipal police service covers. Alberta means the whole province, including both cities.",
+crime_by_year.csv,year,integer,year,Calendar year.,
+crime_by_year.csv,population,integer,residents,"July 1 residents of the police service area, recovered from Statistics Canada’s published counts and rates. Exact for every Edmonton year.",
+crime_by_year.csv,population_low,integer,residents,Lowest whole-number population consistent with the published counts and rates.,
+crime_by_year.csv,population_high,integer,residents,Highest whole-number population consistent with the published counts and rates.,
+crime_by_year.csv,total_count,integer,incidents,Police-reported incidents: all Criminal Code offences excluding traffic [50].,
+crime_by_year.csv,total_rate,decimal,"incidents per 100,000 residents",Rate for total_count.,
+crime_by_year.csv,violent_count,integer,incidents,Police-reported incidents: all violent Criminal Code offences [100].,
+crime_by_year.csv,violent_rate,decimal,"incidents per 100,000 residents",Rate for violent_count.,
+crime_by_year.csv,robbery_count,integer,incidents,"Police-reported incidents: robbery [160], already included in violent_count.",
+crime_by_year.csv,robbery_rate,decimal,"incidents per 100,000 residents",Rate for robbery_count.,
+crime_by_year.csv,property_count,integer,incidents,Police-reported incidents: property crime [200].,
+crime_by_year.csv,property_rate,decimal,"incidents per 100,000 residents",Rate for property_count.,
+crime_by_year.csv,other_count,integer,incidents,Police-reported incidents: other Criminal Code offences [300].,
+crime_by_year.csv,other_rate,decimal,"incidents per 100,000 residents",Rate for other_count.,
+crime_by_year.csv,nonviolent_count,integer,incidents,"Police-reported incidents: property plus other Criminal Code offences, excluding traffic and drugs.",
+crime_by_year.csv,nonviolent_rate,decimal,"incidents per 100,000 residents",Rate for nonviolent_count.,
+crime_by_year.csv,csi,decimal,"index, Canada 2006 = 100",Crime Severity Index. Weights serious offences more and includes traffic and drug offences.,
+crime_by_year.csv,violent_csi,decimal,"index, Canada 2006 = 100",Violent Crime Severity Index.,
+crime_by_year.csv,nonviolent_csi,decimal,"index, Canada 2006 = 100",Non-violent Crime Severity Index. Covers more offences than nonviolent_rate.,
+crime_selected_offences.csv,city,text,,"Edmonton, Calgary or Alberta. A city means the area its municipal police service covers. Alberta means the whole province, including both cities.",
+crime_selected_offences.csv,year,integer,year,Calendar year.,
+crime_selected_offences.csv,ucr_code,integer,code,Statistics Canada’s Uniform Crime Reporting code for the offence.,
+crime_selected_offences.csv,violation,text,,Offence name for the code.,
+crime_selected_offences.csv,count,integer,incidents,Police-reported incidents.,No row in the source for that offence and year. Not zero.
+crime_selected_offences.csv,rate_per_100k,decimal,"incidents per 100,000 residents",Published rate.,As for count.
+crime_selected_offences.csv,count_vector,text,identifier,Statistics Canada series number for the count.,As for count.
+crime_selected_offences.csv,rate_vector,text,identifier,Statistics Canada series number for the rate.,As for count.
+crime_selected_offences.csv,source_status,text,symbol,Statistics Canada’s status symbol for the count.,No symbol published. Blank in every current row.
+crime_selected_offences.csv,comparability_note,text,,"Known reason a year cannot be compared directly with others, or why the value is blank.",No note.
+edmonton_police_budget_and_funding.csv,year,integer,year,Calendar year.,
+edmonton_police_budget_and_funding.csv,main_gross_source_id,text,identifier,"Source ID used for the budget and, unless another ID is given, the other amounts. Look it up in data/metadata/spending/eps_manifest.csv.",
+edmonton_police_budget_and_funding.csv,gross_budget_cad,integer,current dollars,Approved gross operating budget.,Not collected for 2007 to 2009.
+edmonton_police_budget_and_funding.csv,municipal_net_requirement_budget_cad,integer,current dollars,Budgeted amount to be paid by the city after other revenue.,Not collected for 2007 to 2009.
+edmonton_police_budget_and_funding.csv,net_tax_levy_actual_cad,integer,current dollars,City tax support received.,Not published in the sources used for that year.
+edmonton_police_budget_and_funding.csv,net_tax_levy_actual_source_id,text,identifier,Source ID of the document the value came from. Look it up in data/metadata/spending/eps_manifest.csv.,The matching amount is blank.
+edmonton_police_budget_and_funding.csv,provincial_grants_actual_cad,integer,current dollars,"Provincial grants received. Already helps pay for gross spending, so do not add it.",Not published in the sources used for that year.
+edmonton_police_budget_and_funding.csv,provincial_grants_actual_source_id,text,identifier,Source ID of the document the value came from. Look it up in data/metadata/spending/eps_manifest.csv.,The matching amount is blank.
+edmonton_police_budget_and_funding.csv,personnel_actual_cad,integer,current dollars,Spending on personnel.,Not published in the sources used for that year.
+edmonton_police_budget_and_funding.csv,personnel_actual_source_id,text,identifier,Source ID of the document the value came from. Look it up in data/metadata/spending/eps_manifest.csv.,The matching amount is blank.
+edmonton_police_budget_and_funding.csv,total_revenue_actual_cad,integer,current dollars,Operating revenue other than the tax levy.,Not published in the sources used for that year.
+edmonton_police_budget_and_funding.csv,total_revenue_actual_source_id,text,identifier,Source ID of the document the value came from. Look it up in data/metadata/spending/eps_manifest.csv.,The matching amount is blank.
+edmonton_police_budget_and_funding.csv,salary_benefits_actual_cad,integer,current dollars,"Salaries and benefits, part of personnel_actual_cad.","Only the December 2025 variance report separates it, for 2024 and 2025."
+edmonton_police_budget_and_funding.csv,internal_overtime_actual_cad,integer,current dollars,"Overtime paid by EPS, part of personnel_actual_cad.","Only the December 2025 variance report separates it, for 2024 and 2025."
+edmonton_police_budget_and_funding.csv,external_overtime_actual_cad,integer,current dollars,"Overtime paid for by outside parties, part of personnel_actual_cad.","Only the December 2025 variance report separates it, for 2024 and 2025."
+edmonton_police_budget_and_funding.csv,personnel_components_source_id,text,identifier,Source ID of the document the value came from. Look it up in data/metadata/spending/eps_manifest.csv.,The three personnel parts are blank.
+edmonton_police_spending.csv,year,integer,year,Calendar year.,
+edmonton_police_spending.csv,gross_actual_cad,integer,current dollars,What the Edmonton Police Service spent on operations from all funding sources. Excludes the capital budget.,
+edmonton_police_spending.csv,gross_source_id,text,identifier,Source ID of the document the value came from. Look it up in data/metadata/spending/eps_manifest.csv.,
+edmonton_police_spending_1999_2006.csv,year,integer,year,Calendar year.,
+edmonton_police_spending_1999_2006.csv,service_excluding_commission_cad,integer,current dollars,Police Service spending without the Police Commission.,The 2006 source does not separate the Commission.
+edmonton_police_spending_1999_2006.csv,commission_cad,integer,current dollars,Edmonton Police Commission spending.,As above.
+edmonton_police_spending_1999_2006.csv,program_including_commission_cad,integer,current dollars,Service and Commission together.,As above.
+edmonton_police_spending_1999_2006.csv,source_summary_scope_uncertain_cad,integer,current dollars,2006 summary figure. The source does not say whether it includes the Commission.,"Reported separately in the other columns, 1999 to 2005."
+edmonton_police_spending_1999_2006.csv,source_id,text,identifier,Source ID of the document the value came from. Look it up in data/metadata/spending/eps_manifest.csv.,
+edmonton_police_spending_1999_2006.csv,scope_note,text,,What the year’s amounts cover.,
+edmonton_police_spending_source_check.csv,year,integer,year,Calendar year.,
+edmonton_police_spending_source_check.csv,primary_source_id,text,identifier,Source used in edmonton_police_spending.csv.,
+edmonton_police_spending_source_check.csv,other_source_id,text,identifier,Second publication reporting the same year.,
+edmonton_police_spending_source_check.csv,primary_gross_cad,integer,current dollars,Gross operating spending in the source used.,
+edmonton_police_spending_source_check.csv,other_gross_cad,integer,current dollars,Gross operating spending in the second publication.,
+edmonton_police_spending_source_check.csv,difference_cad,integer,current dollars,other_gross_cad minus primary_gross_cad.,
+edmonton_police_spending_source_check.csv,difference_pct,decimal,percent,difference_cad as a percentage of primary_gross_cad.,
+municipal_returns_police_spending.csv,year,integer,year,Calendar year.,
+municipal_returns_police_spending.csv,city,text,,"Edmonton or Calgary, meaning the city government.",
+municipal_returns_police_spending.csv,consolidated_police_expense_cad,integer,current dollars,Police expense in the city’s return to the province. Broader than police service operating spending because it includes amortization.,
+municipal_returns_police_spending.csv,police_function_revenue_cad,integer,current dollars,Revenue the city reported for policing.,
+municipal_returns_police_spending.csv,police_amortization_cad,integer,current dollars,"Amortization of police assets, included in the expense.",
+police_staffing.csv,year,integer,year,Survey year. Staffing is counted on May 15.,
+police_staffing.csv,city,text,,Edmonton or Calgary police service.,
+police_staffing.csv,pas_published_population,integer,residents,Population published with the staffing survey. Can differ from population in crime_by_year.csv.,2020 (survey cancelled) and 2024 (survey now runs every second year).
+police_staffing.csv,actual_officers,integer,full-time equivalents,Sworn officers in place.,2020 (survey cancelled) and 2024 (survey now runs every second year).
+police_staffing.csv,published_officers_per_100k,decimal,"officers per 100,000 residents","Published rate, using the survey’s own population.",2020 (survey cancelled) and 2024 (survey now runs every second year).
+police_staffing.csv,authorized_positions,integer,positions,Sworn positions the service was allowed to fill.,2020 (survey cancelled) and 2024 (survey now runs every second year).
+police_staffing.csv,civilian_other_personnel,integer,full-time equivalents,"Civilian staff, special constables and recruits.",2020 (survey cancelled) and 2024 (survey now runs every second year).
+police_staffing.csv,status,text,,"reported, or why there is no value.",
+spending_and_crime_panel.csv,series,text,,Which spending measure the row uses. Never add the seven series together.,
+spending_and_crime_panel.csv,city,text,,"Edmonton, Calgary or Alberta. A city means the area its municipal police service covers. Alberta means the whole province, including both cities.",
+spending_and_crime_panel.csv,year,integer,year,Calendar year for crime. See period_basis for spending.,
+spending_and_crime_panel.csv,period_basis,text,,Whether spending follows the calendar year or a fiscal year.,
+spending_and_crime_panel.csv,finance_status,text,,"actual, published, revised, preliminary or unavailable.",
+spending_and_crime_panel.csv,nominal_spending_cad,decimal,current dollars,Spending before adjusting for inflation.,"Calgary police service, 2022. No comparable amount published."
+spending_and_crime_panel.csv,real_total,decimal,2025 dollars,Spending adjusted for inflation with the city’s or Alberta’s Consumer Price Index.,As for nominal_spending_cad.
+spending_and_crime_panel.csv,real_pc,decimal,2025 dollars per resident,real_total divided by population.,As for nominal_spending_cad.
+spending_and_crime_panel.csv,population,integer,residents,"July 1 residents of the police service area, recovered from Statistics Canada’s published counts and rates. Exact for every Edmonton year.",
+spending_and_crime_panel.csv,violent_count,integer,incidents,Police-reported incidents: all violent Criminal Code offences [100].,
+spending_and_crime_panel.csv,violent_rate,decimal,"incidents per 100,000 residents",Rate for violent_count.,
+spending_and_crime_panel.csv,nonviolent_count,integer,incidents,"Police-reported incidents: property plus other Criminal Code offences, excluding traffic and drugs.",
+spending_and_crime_panel.csv,nonviolent_rate,decimal,"incidents per 100,000 residents",Rate for nonviolent_count.,
+spending_and_crime_panel.csv,robbery_count,integer,incidents,"Police-reported incidents: robbery [160], already included in violent_count.",
+spending_and_crime_panel.csv,robbery_rate,decimal,"incidents per 100,000 residents",Rate for robbery_count.,
+spending_and_crime_panel.csv,population_low,integer,residents,Lowest whole-number population consistent with the published counts and rates.,
+spending_and_crime_panel.csv,population_high,integer,residents,Highest whole-number population consistent with the published counts and rates.,
+spending_and_crime_panel.csv,total_count,integer,incidents,Police-reported incidents: all Criminal Code offences excluding traffic [50].,
+spending_and_crime_panel.csv,total_rate,decimal,"incidents per 100,000 residents",Rate for total_count.,
+spending_and_crime_panel.csv,property_count,integer,incidents,Police-reported incidents: property crime [200].,
+spending_and_crime_panel.csv,property_rate,decimal,"incidents per 100,000 residents",Rate for property_count.,
+spending_and_crime_panel.csv,other_count,integer,incidents,Police-reported incidents: other Criminal Code offences [300].,
+spending_and_crime_panel.csv,other_rate,decimal,"incidents per 100,000 residents",Rate for other_count.,
+spending_and_crime_panel.csv,csi,decimal,"index, Canada 2006 = 100",Crime Severity Index. Weights serious offences more and includes traffic and drug offences.,
+spending_and_crime_panel.csv,violent_csi,decimal,"index, Canada 2006 = 100",Violent Crime Severity Index.,
+spending_and_crime_panel.csv,nonviolent_csi,decimal,"index, Canada 2006 = 100",Non-violent Crime Severity Index. Covers more offences than nonviolent_rate.,
+spending_and_crime_panel.csv,cpi,decimal,"index, 2002 = 100",Consumer Price Index used for the row.,
+spending_and_crime_panel.csv,ab_cpi,decimal,"index, 2002 = 100",Alberta Consumer Price Index.,
+spending_and_crime_panel.csv,gross_actual_cad,decimal,current dollars,"Same value as nominal_spending_cad, kept because the scripts use this name.",As for nominal_spending_cad.
+spending_and_crime_panel.csv,pc_using_ab_cpi,decimal,2025 dollars per resident,Spending per resident adjusted with the Alberta index instead.,As for nominal_spending_cad.
+spending_and_crime_panel.csv,nominal_pc,decimal,current dollars per resident,Spending per resident before adjusting for inflation.,As for nominal_spending_cad.
+spending_and_crime_panel.csv,real_pc_low,decimal,2025 dollars per resident,real_total divided by population_high.,As for nominal_spending_cad.
+spending_and_crime_panel.csv,real_pc_high,decimal,2025 dollars per resident,real_total divided by population_low.,As for nominal_spending_cad.
+violent_crime_by_offence.csv,city,text,,"Edmonton, Calgary or Alberta. A city means the area its municipal police service covers. Alberta means the whole province, including both cities.",
+violent_crime_by_offence.csv,year,integer,year,Calendar year.,
+violent_crime_by_offence.csv,ucr_code,integer,code,Uniform Crime Reporting code. The 23 codes do not overlap.,
+violent_crime_by_offence.csv,violation,text,,Offence name for the code.,
+violent_crime_by_offence.csv,count,integer,incidents,Police-reported incidents. The 23 counts add up to violent_count in crime_by_year.csv.,
+violent_crime_by_offence.csv,rate_per_100k,decimal,"incidents per 100,000 residents","Published rate, rounded separately for each offence.",
+violent_crime_by_offence.csv,count_vector,text,identifier,Statistics Canada series number for the count.,
+violent_crime_by_offence.csv,rate_vector,text,identifier,Statistics Canada series number for the rate.,

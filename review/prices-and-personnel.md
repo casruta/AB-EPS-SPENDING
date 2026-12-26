@@ -24,14 +24,14 @@ The [revised City Spring 2025 Outlook](https://www.edmonton.ca/sites/default/fil
 
 | Clean file | Field | Unit and interpretation |
 | --- | --- | --- |
-| context_cpi.csv | year, geography, vector | Calendar year, metro or provincial label and official StatCan vector identifier |
-| context_cpi.csv | cpi_2002_100 | Annual average all-items index, 2002=100 |
-| context_staff.csv | year, geography | PAS survey year and municipal police service |
-| context_staff.csv | pas_published_population | Persons in the population estimate accompanying the PAS vintage |
-| context_staff.csv | actual_officers | Actual sworn officer strength on May 15, full-time equivalents |
-| context_staff.csv | published_officers_per_100k | PAS-published actual strength divided by its published population |
-| context_staff.csv | authorized_positions | Authorized fully sworn positions |
-| context_staff.csv | civilian_other_personnel | Civilian staff, special constables and recruits as reported |
-| context_staff.csv | status | Reported, 2020 survey cancelled or 2024 outside biennial cycle |
+| consumer_price_index.csv | year, city, vector | Calendar year, metro or provincial label and official StatCan vector identifier |
+| consumer_price_index.csv | cpi_2002_100 | Annual average all-items index, 2002=100 |
+| police_staffing.csv | year, city | PAS survey year and municipal police service |
+| police_staffing.csv | pas_published_population | Persons in the population estimate accompanying the PAS vintage |
+| police_staffing.csv | actual_officers | Actual sworn officer strength on May 15, full-time equivalents |
+| police_staffing.csv | published_officers_per_100k | PAS-published actual strength divided by its published population |
+| police_staffing.csv | authorized_positions | Authorized fully sworn positions |
+| police_staffing.csv | civilian_other_personnel | Civilian staff, special constables and recruits as reported |
+| police_staffing.csv | status | Reported, 2020 survey cancelled or 2024 outside biennial cycle |
 
-For reproducibility run `python scripts/clean_context.py`. The script runs offline using the original-column extracts in `data/raw/`. It tests units, flags, unique annual keys, continuous CPI coverage, defined staffing gaps, officer rates against their source population, and the independent historical cells above. To reconstruct the extracts from the official zipped tables, add `--fetch`. The zip SHA-256, retained-row and metadata SHA-256, source URLs and revision dates are in `data/metadata/context_sources.json`. Full original StatCan cube metadata are preserved for both products. The source CPI release reports one decimal place and the published PAS counts are rounded. Both retain their original precision in the extracts. The independent delivery-channel check (`python scripts/clean_context.py --verify-api`) compared every retained number to the Statistics Canada Web Data Service's vector endpoint. All 227 values across 13 vectors matched the native CSVs. Both delivery channels use the same underlying surveys. The receipt is in `data/metadata/context_api_verification.json`. The executable uses Python's CSV, HTTP and ZIP standard libraries. No OCR or PDF scraping was needed for these observables.
+For reproducibility run `python scripts/clean_context.py`. The script runs offline using the original-column extracts in `data/raw/`. It tests units, flags, unique annual keys, continuous CPI coverage, defined staffing gaps, officer rates against their source population, and the independent historical cells above. To reconstruct the extracts from the official zipped tables, add `--fetch`. The zip SHA-256, retained-row and metadata SHA-256, source URLs and revision dates are in `data/metadata/prices_and_staffing_sources.json`. Full original StatCan cube metadata are preserved for both products. The source CPI release reports one decimal place and the published PAS counts are rounded. Both retain their original precision in the extracts. The independent delivery-channel check (`python scripts/clean_context.py --verify-api`) compared every retained number to the Statistics Canada Web Data Service's vector endpoint. All 227 values across 13 vectors matched the native CSVs. Both delivery channels use the same underlying surveys. The receipt is in `data/metadata/prices_and_staffing_api_check.json`. The executable uses Python's CSV, HTTP and ZIP standard libraries. No OCR or PDF scraping was needed for these observables.

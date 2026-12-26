@@ -10,7 +10,7 @@ def read(path):
         return list(csv.DictReader(f))
 
 def edmonton_panel():
-    return {int(r['year']): r for r in read('data/clean/matched_annual_panel.csv') if r['series']=='Edmonton EPS'}
+    return {int(r['year']): r for r in read('data/clean/spending_and_crime_panel.csv') if r['series']=='Edmonton EPS'}
 
 
 def change_pct(before, after):
@@ -19,9 +19,9 @@ def change_pct(before, after):
 
 def benchmarks():
     panel = edmonton_panel()
-    staff = {int(r['year']): int(r['actual_officers']) for r in read('data/clean/context_staff.csv')
-             if r['geography'] == 'Edmonton' and r['year'] in ('2019', '2025')}
-    personnel = {int(r['year']): D(r['personnel_actual_cad']) for r in read('data/clean/spending_operating_details.csv')
+    staff = {int(r['year']): int(r['actual_officers']) for r in read('data/clean/police_staffing.csv')
+             if r['city'] == 'Edmonton' and r['year'] in ('2019', '2025')}
+    personnel = {int(r['year']): D(r['personnel_actual_cad']) for r in read('data/clean/edmonton_police_budget_and_funding.csv')
                  if r['year'] in ('2024', '2025')}
     # Match both staffing and expenses to the same-year police-service population.
     pop_2019 = D(panel[2019]['population'])
@@ -50,7 +50,7 @@ def benchmarks():
 
 def make():
     panel = edmonton_panel()
-    budget = {int(r['year']): D(r['gross_budget_cad']) for r in read('data/clean/spending_operating_details.csv') if r['gross_budget_cad']}
+    budget = {int(r['year']): D(r['gross_budget_cad']) for r in read('data/clean/edmonton_police_budget_and_funding.csv') if r['gross_budget_cad']}
     assert sorted(panel)==list(range(2010,2026)) and panel.keys()<=budget.keys()
     # Cross-check the adopted financial series against the separately stored source cells.
     for year in panel:

@@ -179,7 +179,7 @@ def notebooks():
 
 
 def check():
-    p = pd.read_csv(ROOT / "data/clean/matched_annual_panel.csv")
+    p = pd.read_csv(ROOT / "data/clean/spending_and_crime_panel.csv")
     a = pd.read_csv(ROOT / "output/tables/associations.csv")
     require(not p.duplicated(["series", "year"]).any() and len(p) == 108 and p.series.nunique() == 7,
             "Duplicated or incomplete annual panel")
@@ -204,7 +204,8 @@ def check():
     readme = (ROOT / "README.md").read_text(encoding="utf8")
     headings, table_count = markdown_inventory(readme)
     docs = [ROOT / name for name in ("README.md", "AGENTS.md", "docs/sources.md", "docs/reproduction.md",
-                                    "docs/study-protocol.md", "data/clean/README.md")]
+                                    "docs/study-protocol.md", "data/README.md", "data/clean/README.md",
+                                    "data/exploration/README.md")]
     docs += sorted((ROOT / "review").glob("*.md")) + sorted((ROOT / "docs").glob("*publication*.md"))
     links = sum(internal_links(doc, doc.read_text(encoding="utf8")) for doc in docs)
     figure_files()

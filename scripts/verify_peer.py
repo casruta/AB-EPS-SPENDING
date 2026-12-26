@@ -5,9 +5,9 @@ import pandas as pd
 
 ROOT=Path(__file__).resolve().parents[1];C=ROOT/'data/clean';T=ROOT/'output/tables'
 def run():
- di=pd.read_csv(C/'peer_growth_checks.csv'); pp=pd.read_csv(C/'peer_period_changes.csv')
+ di=pd.read_csv(T/'edmonton_calgary_growth_checks.csv'); pp=pd.read_csv(T/'edmonton_calgary_period_changes.csv')
  s=pd.read_csv(T/'associations.csv'); main=pd.read_csv(T/'period_changes.csv')
- episodes=pd.read_csv(T/'growth_episodes.csv'); transitions=pd.read_csv(C/'peer_annual_transitions.csv')
+ episodes=pd.read_csv(T/'growth_episodes.csv'); transitions=pd.read_csv(T/'edmonton_calgary_transitions.csv')
  assert len(di[di.start.eq(2010)])==6
  counts=dict(correlations=0,period_metrics=0,transitions=0)
  for city,name in [('Edmonton','Edmonton EPS'),('Calgary','Calgary CPS')]:

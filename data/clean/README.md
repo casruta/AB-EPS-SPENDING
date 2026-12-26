@@ -1,6 +1,8 @@
 # Clean research data
 
-Start with [matched_annual_panel.csv](matched_annual_panel.csv). Its key is **series, city and year**. Each row describes one named spending exposure, matched to crime in that geography. When two expense definitions refer to the same geography and year, the crime observations repeat. Never sum the seven series or treat those repeats as independent.
+See the [data guide](../README.md) for the full list of tables and the [data dictionary](../data_dictionary.csv) for every column.
+
+Start with [spending_and_crime_panel.csv](spending_and_crime_panel.csv). Its key is **series, city and year**. Each row describes one named spending exposure, matched to crime in that geography. When two expense definitions refer to the same geography and year, the crime observations repeat. Never sum the seven series or treat those repeats as independent.
 
 | Field | Definition |
 | --- | --- |
@@ -12,4 +14,4 @@ Start with [matched_annual_panel.csv](matched_annual_panel.csv). Its key is **se
 | `csi`, `violent_csi`, `nonviolent_csi` | Severity indices, Canada 2006 = 100. Their offence coverage differs from the primary rate. |
 | `cpi`, `ab_cpi`, `pc_using_ab_cpi`, `nominal_pc`, `real_pc_low`, `real_pc_high` | Local (or province) CPI, alternate province CPI and per-resident sensitivity measures for price and denominator assumptions. |
 
-The [crime panel](crime_service_year.csv) has only one row per geography and calendar year. [Violence composition](crime_violent_composition.csv) gives 23 additive categories for 2019–2025. The [selected offences](crime_selected_offences.csv) include overlapping parents and children, which must not be added together. Missing values, including Calgary's gross service expense in 2022 and survey gaps in staffing, are distinct from zero. See the [sources](../../docs/sources.md) and [reproduction guide](../../docs/reproduction.md).
+The [crime panel](crime_by_year.csv) has only one row per geography and calendar year. [Violence composition](violent_crime_by_offence.csv) gives 23 additive categories for 2019–2025. The [selected offences](crime_selected_offences.csv) include overlapping parents and children, which must not be added together. Missing values, including Calgary's gross service expense in 2022 and survey gaps in staffing, are distinct from zero. See the [sources](../../docs/sources.md) and [reproduction guide](../../docs/reproduction.md).

@@ -24,12 +24,12 @@
     }
   },
   "reviewed_files": {
-    "README.md": "09b7b2096827a68e77cf06932785ea3c1651b9871cce73b5c37265506e73811b",
+    "README.md": "8b7e79264667056d987a8c597675ab219c2388a7ce19338b9a96d561a91cc11a",
     "headlines.txt": "b207604f9c9f13ed8080961cdb8a5431823cebafd4fcf339a77bcc62ad6f5ae5",
-    "index.html": "0537fcb8f9556c9914814b2d7b862a54b4664f7892d6a05956ee8bbaf54ab863",
-    "output/edmonton-police-spending.pdf": "93542b941cdc859166d066f1ea6281f955961d54c39a003d195dba7583acf11c",
+    "index.html": "91ff8df2b1f782adb848ca000909667b043e84cc87a013d4834d1e2132a43007",
+    "output/edmonton-police-spending.pdf": "b2398c44f1c1d84f2b784ef82d77dcc4191e8f8ad03da9af1ab36865c2479ed5",
     "review/comparisons.md": "d9a458128a785b8b7266ed48754b2976758541895658d0312d07de03a5d0f05c",
-    "notebooks/02-levels-and-offences.ipynb": "616ed006e34ed5301a690aa7c5878e4ed93ce193d2516369fedd62a83a6ad952",
+    "notebooks/02-levels-and-offences.ipynb": "693f697cc1a7ad374e3c591a9652cb0125fd7c51143c6a212b76ee6d8348383d",
     "output/tables/fig0_spending.csv": "8c1607eaa66eba91bff29565c058b0072c08bb91254e80291deabcd8bf94169c",
     "output/tables/fig2_violence_mix.csv": "9a8cc65382bce02e720604f3bb4620203daee8c8470425e57f20185c7bbdafc7",
     "output/tables/baseline_windows.csv": "61d2c0c59e44ccdf03f1eef9618e31525297caf48133f8034a2d3a75b832c169",
@@ -47,7 +47,7 @@
     "figures/print/04-spending-and-violence.png": "1ee90865671650d616fe8e2e514e536b457fafbdb3725a7c99288909f37c28d5",
     "figures/print/05-slowdowns.png": "461a462028388caeda878689b6a115c5c30df627f7bf64d5229a95ffdd63cbb3",
     "figures/print/06-city-comparison.png": "5c8489747754145ff0112229c532f102a2e685b0ac5e96d148e9968890c9213f",
-    "review/reading.md": "e2aab9b3284944f860588c52f59629e9fea1ffc21ccd4a2b15b7d2b31cf85f41",
+    "review/reading.md": "c39c39934c3f6610cfac1c87bbfd4e6e8a08deb0925e646cf4239f36b6268245",
     "output/tables/fig1_trends.csv": "ded558b8278c39aa2bbf2f00ee2966fc7cf4ab1b509cd3956bea1b163e02e15b",
     "output/tables/budget_and_crime_by_year.csv": "1bdce3a3106c6a716f49e603d2f53fac5363cad93a54d4226619e51d283cf1eb",
     "output/tables/fig3_pairs.csv": "48dd52538bd042072a537045d8a56fc7d2994fb5a6feb50f77f1d6cb0144b245",
@@ -57,7 +57,7 @@
     "review/openings.txt": "5c338badd4b39ec2c8119daa9510870b83a1f72090d74e7cec5fbe165aef23d2"
   },
   "editorial": {
-    "report_sha256": "09b7b2096827a68e77cf06932785ea3c1651b9871cce73b5c37265506e73811b",
+    "report_sha256": "8b7e79264667056d987a8c597675ab219c2388a7ce19338b9a96d561a91cc11a",
     "decision": "pass",
     "record": "review/reading.md",
     "figures": {

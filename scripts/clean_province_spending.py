@@ -16,7 +16,7 @@ from pathlib import Path
 BASE = Path(__file__).resolve().parents[1]
 RAW = BASE / 'data/raw/province'
 META = BASE / 'data/metadata'
-OUT = BASE / 'data/clean/province_annual.csv'
+OUT = BASE / 'data/clean/alberta_police_spending_and_grants.csv'
 TABLE_FILE = 'statcan_10100005_20261126.zip'
 WDS_FILE = 'statcan_v116700235_wds.json'
 GRANT_FILE = 'alberta_government_policing_grant_rows.csv'
@@ -33,6 +33,10 @@ def digest(data: bytes) -> str:
 
 def normalize(label: str) -> str:
     return label.strip().strip('"').strip().upper()
+
+def dollars(amount: Decimal) -> str:
+    """Print whole dollars, or cents where the payments include them."""
+    return str(int(amount)) if amount==int(amount) else str(amount.quantize(Decimal('0.01')))
 
 def retrieve(url: str, file: Path, extra: list[str]|None=None):
     subprocess.run(['curl','--fail','--silent','--show-error','--location','--retry','2','--max-time','180',*(extra or []),url,'-o',str(file)],check=True)
@@ -105,14 +109,14 @@ def clean(folder: Path, manifests):
     for y in sorted(counts):
         assert counts[y]==manifests[str(y)]['records_selected']
         assert amounts[y]==Decimal(manifests[str(y)]['nominal_cash_cad'])
-        years[y]['provincial_municipal_policing_grants_cad']=str(amounts[y])
+        years[y]['provincial_municipal_policing_grants_cad']=dollars(amounts[y])
     assert years[2008]['consolidated_police_services_cad']==820_000_000
     assert years[2025]['consolidated_police_services_cad']==1_885_000_000
     assert amounts[2020]==amounts[2021]==89_760_600
     assert amounts[2025]==Decimal('93006525.47')
     OUT.parent.mkdir(parents=True,exist_ok=True)
     with OUT.open('w',newline='',encoding='utf-8') as f:
-        w=csv.DictWriter(f,fieldnames=list(years[2025])); w.writeheader()
+        w=csv.DictWriter(f,fieldnames=list(years[2025]),lineterminator='\n'); w.writeheader()
         w.writerows(years[y] for y in sorted(years))
     print(f'{len(years)} years of consolidated expense, {len(amounts)} grant fiscal years, {sum(counts.values())} grant records verified.')
 

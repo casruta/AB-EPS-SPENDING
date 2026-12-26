@@ -1,4 +1,4 @@
-year,geography,pas_published_population,actual_officers,published_officers_per_100k,authorized_positions,civilian_other_personnel,status
+year,city,pas_published_population,actual_officers,published_officers_per_100k,authorized_positions,civilian_other_personnel,status
 2007,Edmonton,779209,1364,175.0,1376,423,reported
 2007,Calgary,1052970,1604,152.3,1652,705,reported
 2008,Edmonton,797609,1345,168.6,1375,505,reported

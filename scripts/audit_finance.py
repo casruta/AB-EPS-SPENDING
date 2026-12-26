@@ -27,11 +27,11 @@ def verify(row, key, expected):
 
 def audit():
     years = range(2010, 2026)
-    price = by_year("data/clean/context_cpi.csv", years, geography="Edmonton")
-    crime = by_year("data/clean/crime_service_year.csv", years, city="Edmonton")
-    expense = by_year("data/clean/spending_annual.csv", years)
-    plan = by_year("data/clean/spending_operating_details.csv", years)
-    panel = by_year("data/clean/matched_annual_panel.csv", years, series="Edmonton EPS")
+    price = by_year("data/clean/consumer_price_index.csv", years, city="Edmonton")
+    crime = by_year("data/clean/crime_by_year.csv", years, city="Edmonton")
+    expense = by_year("data/clean/edmonton_police_spending.csv", years)
+    plan = by_year("data/clean/edmonton_police_budget_and_funding.csv", years)
+    panel = by_year("data/clean/spending_and_crime_panel.csv", years, series="Edmonton EPS")
     changes = by_year("output/tables/budget_and_crime_by_year.csv", years[1:])
     cells = read("data/raw/spending/eps_fiscal_cells.csv")
     previous = {}

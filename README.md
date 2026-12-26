@@ -22,7 +22,7 @@ Edmonton City Council approves the city’s contribution to policing. I compared
 
 I used records available by **10 December 2026**. Community Safety Knowledge Alliance and MNP compiled police budgets and expenses for the Edmonton Police Commission and Peel Regional Police Board. I used their review and later EPS annual reports for Edmonton. I also used records from the City of Edmonton, Calgary Police Service, the Government of Alberta and Statistics Canada. I excluded partial crime figures for 2026 and projected budgets.
 
-I matched the police service records to Statistics Canada’s annual crime rates by service and year. For each comparison I used the population of the area the service covered that year. In 2019, EPS took over policing from the Royal Canadian Mounted Police in areas Edmonton annexed from Leduc County and Beaumont. [Reporting and boundary records](review/context.md)
+I matched the police service records to Statistics Canada’s annual crime rates by service and year. For each comparison I used the population of the area the service covered that year. In 2019, EPS took over policing from the Royal Canadian Mounted Police in areas Edmonton annexed from Leduc County and Beaumont. [Reporting and boundary records](review/context.md) · [Data guide and downloads](data/README.md)
 
 [Printable report](output/edmonton-police-spending.pdf)
 
@@ -56,7 +56,7 @@ A **crime rate** is the number of incidents police recorded per 100,000 resident
 
 In 2025, EPS would have needed another **$40.93 million** to match the purchasing power of its 2019 spending per resident. Matching the number of sworn officers per resident would have required the equivalent of about **219 additional full-time officers**. These comparisons do not establish how many officers Edmonton needs. [Calculations](output/tables/eps_benchmarks.csv) · [Population and staffing definitions](review/prices-and-personnel.md)
 
-**Personnel costs accounted for 96.9% of the increase in EPS operating expenses from 2024 to 2025.** [EPS financial summary](https://2025.epsannualreport.ca/) · [Expense detail](data/clean/spending_operating_details.csv)
+**Personnel costs accounted for 96.9% of the increase in EPS operating expenses from 2024 to 2025.** [EPS financial summary](https://2025.epsannualreport.ca/) · [Expense detail](data/clean/edmonton_police_budget_and_funding.csv)
 
 ### Crime rates, 2019–2025
 
@@ -66,7 +66,7 @@ In 2025, EPS would have needed another **$40.93 million** to match the purchasin
 
 **Figure 2. In 2025, Edmonton’s violent-crime rate exceeded its 2019 level while the nonviolent-crime rate and real spending per resident were lower.** The lines track inflation-adjusted police spending per resident and the rates of violent and nonviolent crime per 100,000 residents. For each year from 2010 to 2025, the chart shows the percentage difference from each figure’s 2019 value. At 0%, the value matched its 2019 level. The shading marks the first two years of the pandemic. Edmonton’s violent-crime rate fell from 2024 to 2025 but remained 7.2% above its 2019 level. [Chart data](output/tables/fig1_trends.csv) · [EPS accounts](review/spending.md) · [Crime records](https://doi.org/10.25318/3510018301-eng) · [Prices](https://doi.org/10.25318/1810000501-eng)
 
-The decline in the property-crime rate accounted for about two-thirds of the drop in the nonviolent-crime rate from 2019 to 2025. In the final year, from 2024 to 2025, the nonviolent-crime rate rose. I included property crime and other nonviolent Criminal Code offences. I excluded traffic offences, drug offences and offences under other federal laws. [Annual rates](data/clean/crime_service_year.csv)
+The decline in the property-crime rate accounted for about two-thirds of the drop in the nonviolent-crime rate from 2019 to 2025. In the final year, from 2024 to 2025, the nonviolent-crime rate rose. I included property crime and other nonviolent Criminal Code offences. I excluded traffic offences, drug offences and offences under other federal laws. [Annual rates](data/clean/crime_by_year.csv)
 
 From 2024 to 2025, Edmonton’s violent-crime rate fell, but its Violent Crime Severity Index rose 3.2%. The index gives more weight to serious offences, so the index can rise even when the number of incidents per resident falls. [Severity series](https://doi.org/10.25318/3510019001-eng) · [EPS year-end comparison](https://www.edmontonpolice.ca/News/MediaReleases/2025crimedataJul29)
 
@@ -129,7 +129,7 @@ The correlation was **−0.05** when I compared each year’s change in real spe
 
 Between 2010 and 2019, Calgary’s violent-crime rate grew faster than Edmonton’s. For spending, I compared the two cities in 2019 and 2025 directly, without estimating Calgary’s missing value for 2022. [Comparison evidence](review/comparison.md)
 
-From 2019 to 2025, Alberta’s violent-crime rate rose 5.3% while combined provincial and local police spending per resident fell 13.8% after inflation. Spending per resident on the province’s narrower contract policing and oversight program rose 9.3% after inflation. [Provincial accounts](data/clean/province_annual.csv) · [Contract program](data/clean/province_contract_actual.csv) · [Accounting definitions](docs/sources.md)
+From 2019 to 2025, Alberta’s violent-crime rate rose 5.3% while combined provincial and local police spending per resident fell 13.8% after inflation. Spending per resident on the province’s narrower contract policing and oversight program rose 9.3% after inflation. [Provincial accounts](data/clean/alberta_police_spending_and_grants.csv) · [Contract program](data/clean/alberta_contract_policing_spending.csv) · [Accounting definitions](docs/sources.md)
 
 Alberta’s municipal policing grants help pay for services that municipalities already count in their expenses. Adding the grants to combined provincial and local spending would count the same money twice. I compared the change in the provincial violent-crime rate separately with the change in each of the three spending measures. [Provincial accounting scope](docs/sources.md)
 

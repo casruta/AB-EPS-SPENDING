@@ -22,6 +22,8 @@ The supplementary standardized municipal financial information return (FIR) uses
 
 The source dates are fiscal reference years. The evidence was retrieved on 10 December 2026. The EPS and FIR manifests in data/metadata/spending record the full URLs and SHA-256 digests of original publications. The two raw source extracts are retained in data/raw/spending. Original EPS rows are identified by source, page or HTML table, measure, year and budget/actual status. FIR cells are identified by source, workbook, sheet, row and column. HTML pages can change even when fiscal cells are unchanged. Compare raw cells as well as the manifest before accepting refreshed data.
 
+On 25 December 2026 the ten Alberta workbooks were downloaded again. Nine were identical to the retained record. The province had reissued the 2025 workbook (SHA-256 77b5ee9a321d99af95b406b073bae60761691226a141094b6ec728a423026104), and all 102 extracted police cells were unchanged. The manifest keeps the fingerprint of the edition used in this study.
+
 ## Reproduction
 
 From the study root run **python3 scripts/clean_spending.py** using Python 3.11 or later to rebuild all five clean CSVs offline. The cleaner needs only the standard library. Hashes of the accepted raw extracts are recorded in data/metadata/spending/extract_checksums.sha256. Optional refresh from original URLs uses **python3 scripts/source/prepare_spending_eps.py** (lxml and Poppler pdftotext) and **python3 scripts/source/prepare_spending_fir.py** (openpyxl). Both accept a local directory containing the upstream source files through the option --cache DIR. For a refresh, work on a copy and compare editions, source hashes and regenerated raw cells before replacing the accepted snapshot.

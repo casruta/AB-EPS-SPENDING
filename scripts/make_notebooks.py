@@ -49,11 +49,11 @@ for s in ["clean_crime.py", "clean_context.py", "clean_spending.py", "clean_peer
     run(s)
 run("test_crime.py")"""),
 md("### Coverage and accounting\n\nEPS operating expenses, consolidated provincial and local policing expense, and Alberta's ordinary contract-policing program cover different activities. The contract program is labelled by the start of its April–March fiscal year. The provincial crime series includes residents outside its direct service area. Calgary has one missing service-level gross expense, which remains missing in lag calculations."),
-code("""ucr = pd.read_csv(clean / "crime_service_year.csv")
-eps = pd.read_csv(clean / "spending_annual.csv")
-calgary = pd.read_csv(clean / "peer_spending.csv")
-ab = pd.read_csv(clean / "province_annual.csv")
-contract = pd.read_csv(clean / "province_contract_actual.csv")
+code("""ucr = pd.read_csv(clean / "crime_by_year.csv")
+eps = pd.read_csv(clean / "edmonton_police_spending.csv")
+calgary = pd.read_csv(clean / "calgary_police_spending.csv")
+ab = pd.read_csv(clean / "alberta_police_spending_and_grants.csv")
+contract = pd.read_csv(clean / "alberta_contract_policing_spending.csv")
 print(ucr.groupby("city").year.agg(["min","max","count"]).to_string())
 print("Edmonton expense years", eps.year.min(), "to", eps.year.max())
 print("Calgary service-level gross expense missing in", calgary.loc[calgary.gross_actual_cad.isna(),"year"].tolist())
@@ -77,7 +77,7 @@ md("### Counts and rates can move at different speeds"),
 code("""compare = changes[(changes.series==BASE) & (changes.from_year==2019) & (changes.to_year==2025)]
 print(compare[["metric","start","end","percent_change"]].round(2).to_string(index=False))"""),
 md("### Additive change within the violent total\n\nRates are per 100,000 residents. Summing the 23 disjoint source categories in counts reproduces each annual total. Small rounding differences apply to the published rates. The last column measures relative growth. A zero starting rate leaves growth undefined (NaN)."),
-code("""viol = pd.read_csv(clean / "crime_violent_composition.csv")
+code("""viol = pd.read_csv(clean / "violent_crime_by_offence.csv")
 x = viol[viol.city.eq("Edmonton") & viol.year.isin([2019,2025])].pivot(index="violation",columns="year",values="rate_per_100k")
 x["change"] = x[2025] - x[2019]
 x["rate_change_pct"] = 100 * x["change"] / x[2019].where(x[2019] > 0)

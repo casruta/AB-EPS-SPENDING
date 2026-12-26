@@ -4,7 +4,7 @@ Statistics Canada released the incident and severity series on July 22, 2026. Th
 
 ## Main table
 
-Each row of `data/clean/crime_service_year.csv` represents a geography and a calendar year, with no missing cells. It contains 84 rows covering 1998–2025.
+Each row of `data/clean/crime_by_year.csv` represents a geography and a calendar year, with no missing cells. It contains 84 rows covering 1998–2025.
 
 | Field | Interpretation |
 |---|---|
@@ -24,6 +24,6 @@ Published count columns are whole incidents. All incident rate fields are per 10
 ## Supporting tables
 
 - `crime_selected_offences.csv` preserves 16 named measures across the same 84 area-years. `ucr_code` gives the Canadian UCR violation code. `count_vector` and `rate_vector` are original Statistics Canada identifiers. `source_status` preserves the official symbol. A blank numeric value, if present, stays missing. `comparability_note` flags specially documented breaks. Codes can be parent or child categories. Do not sum this selection.
-- `crime_violent_composition.csv` contains each of the 23 nonoverlapping child categories of UCR [100], for all three areas, 2019–25. The 23 counts sum exactly to the area-year violent total. Source rates are rounded independently, so a sum of the printed rates may differ from the official violent rate by hundredths.
+- `violent_crime_by_offence.csv` contains each of the 23 nonoverlapping child categories of UCR [100], for all three areas, 2019–25. The 23 counts sum exactly to the area-year violent total. Source rates are rounded independently, so a sum of the printed rates may differ from the official violent rate by hundredths.
 - `population_rounding_audit.csv` records lower and upper integer population bounds, count of eligible positive count/rate pairs, and maximum absolute rounding discrepancy per 100,000.
 - `source_archives.json` records official archive URLs, vintage, retrieval date, file sizes, and SHA-256 hashes of archives, extracted rows and original metadata.

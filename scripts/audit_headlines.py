@@ -38,7 +38,7 @@ def relat(curr,prev):return (curr/prev-1)*100
 def labels(growth,next_g):
     return 'outright fall' if next_g<0 else 'flat next year' if next_g==0 else 'slower rise' if next_g<growth else 'same growth' if next_g==growth else 'faster growth'
 def audit_resources(vals):
-    staff = {int(r['REF_DATE']): int(r['VALUE']) for r in table('data/raw/context_staff_rows.csv')
+    staff = {int(r['REF_DATE']): int(r['VALUE']) for r in table('data/raw/staffing/police_staffing_rows.csv')
              if r['VECTOR'] == 'v65812558' and r['REF_DATE'] in ('2019', '2025')}
     budget, personnel = {}, {}
     for r in table('data/raw/spending/eps_fiscal_cells.csv'):
@@ -90,7 +90,7 @@ def main():
             if yr==y:okay={z for z in okay if abs(i['Number']*1e5/z-i['Rate'])<=.00500001}
         assert len(okay)==1,(y,okay)
         pop=next(iter(okay)); vals[y]={'pop':pop,'violent':pair[y,100]['Rate'],'robbery':pair[y,160]['Rate'],'property':pair[y,200]['Rate'],'other':pair[y,300]['Rate'],'nonviolent':round(100000*(pair[y,50]['Number']-pair[y,100]['Number'])/pop,2)}
-    city_cpi={int(r['REF_DATE']):float(r['VALUE']) for r in table('data/raw/context_cpi_rows.csv') if r['GEO']=='Edmonton, Alberta'}
+    city_cpi={int(r['REF_DATE']):float(r['VALUE']) for r in table('data/raw/prices/consumer_price_index_rows.csv') if r['GEO']=='Edmonton, Alberta'}
     alternate={}
     for r in table('data/raw/spending/eps_fiscal_cells.csv'):
         y=int(r['year'])
@@ -166,7 +166,7 @@ def main():
             prov={int(r['REF_DATE']):int(r['VALUE'])*1000000 for r in csv.DictReader(f) if r['GEO']=='Alberta' and r['Public sector components']=='Consolidated provincial-territorial and local governments' and r['Canadian Classification of Functions of Government (CCOFOG)']=='Police services [7031]' and r['SCALAR_FACTOR']=='millions'}
     grants=defaultdict(Decimal)
     for r in table('data/raw/province/alberta_government_policing_grant_rows.csv'):grants[int(r['source_fiscal_start'])]+=Decimal(r['Amount'].replace(',',''))
-    for r in table('data/clean/province_annual.csv'):
+    for r in table('data/clean/alberta_police_spending_and_grants.csv'):
         y=int(r['year']); assert prov[y]==int(r['consolidated_police_services_cad'])
         if r['provincial_municipal_policing_grants_cad']:assert grants[y]==Decimal(r['provincial_municipal_policing_grants_cad'])
     print('All checked source, chart, episode, regression and provincial cells reconciled.')

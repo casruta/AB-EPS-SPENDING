@@ -22,7 +22,7 @@ def panel():
  observed=ucr.pivot(index=['city','REF_DATE'],columns=['Statistics','code'],values='VALUE')
  observed.index=observed.index.set_names(['city','year']);cnt=observed['Actual incidents'];rate=observed['Rate per 100,000 population']
  assert ((cnt[200]+cnt[300]+cnt[100])==cnt[50]).all()
- official=pd.read_csv(CLEAN/'crime_service_year.csv').query('city in ["Edmonton","Calgary"]').set_index(['city','year']).sort_index()
+ official=pd.read_csv(CLEAN/'crime_by_year.csv').query('city in ["Edmonton","Calgary"]').set_index(['city','year']).sort_index()
  assert observed.index.equals(official.index)
  assert np.array_equal(official.violent_count,cnt[100]) and np.array_equal(official.robbery_count,cnt[160]) and np.array_equal(official.nonviolent_count,cnt[200]+cnt[300])
  built=pd.DataFrame({'population':official.population,'violent_rate':rate[100],
@@ -31,15 +31,15 @@ def panel():
  assert np.abs(built.nonviolent_rate-(rate[200]+rate[300])).max()<.015
  assert np.abs(built.nonviolent_rate-(rate[50]-rate[100])).max()<.015
  assert np.allclose(built[OUTCOMES],official[OUTCOMES],rtol=0,atol=.001)
- cpi=pd.read_csv(CLEAN/'context_cpi.csv').rename(columns={'geography':'city'}).set_index(['city','year']).cpi_2002_100
+ cpi=pd.read_csv(CLEAN/'consumer_price_index.csv').set_index(['city','year']).cpi_2002_100
  b=built.join(cpi)
- for c,src in [('Edmonton','spending_annual.csv'),('Calgary','peer_spending.csv')]:
+ for c,src in [('Edmonton','edmonton_police_spending.csv'),('Calgary','calgary_police_spending.csv')]:
   s=pd.read_csv(CLEAN/src).set_index('year').gross_actual_cad.reindex(b.loc[c].index)
   b.loc[(c,s.index),'gross_actual_cad']=s.values
  b['real_per_resident']=b.gross_actual_cad*b.cpi_2002_100.groupby('city').transform(lambda v:v.loc[(v.index.get_level_values('city')[0],2025)])/b.cpi_2002_100/b.population
  return b
 def export(df,name):
- df.to_csv(CLEAN/(name+'.csv'),index=False,float_format='%.8g',lineterminator='\n')
+ df.to_csv(ROOT/'output/tables'/(name+'.csv'),index=False,float_format='%.8g',lineterminator='\n')
 def assemble():
  b=panel()
  per=[];diag=[];ev=[]
@@ -72,6 +72,6 @@ def assemble():
                     pct_spend_growth=100*np.expm1(row.d_spend),pct_rate_growth_current=100*np.expm1(row.current),
                     pct_rate_growth_next=100*np.expm1(row.future),rise_in_real_per_resident_spend=int(row.d_spend>0),
                     lower_rate_next_year=int(row.future<0),slower_rate_growth_next_year=int(row.acceleration<0)))
- export(pd.DataFrame(per),'peer_period_changes'); export(pd.DataFrame(diag),'peer_growth_checks');export(pd.DataFrame(ev),'peer_annual_transitions')
+ export(pd.DataFrame(per),'edmonton_calgary_period_changes'); export(pd.DataFrame(diag),'edmonton_calgary_growth_checks');export(pd.DataFrame(ev),'edmonton_calgary_transitions')
  return b
 if __name__=='__main__':assemble()
